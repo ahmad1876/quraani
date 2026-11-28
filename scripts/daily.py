@@ -85,7 +85,8 @@ def post_one(platform: str, ch: dict, due: dt.datetime, meta: dict, rec: dict, u
     if platform == "facebook" and float(meta.get("duration") or 0) > facebook_api.MAX_SEC:
         raise ValueError(f"longer than the {facebook_api.MAX_SEC} s Facebook allows for a Reel")
     text = captions.build(meta, platform, rec["tag"], credit=cfg.get("credit_footage", True),
-                          handle=cfg.get("handle", ""), ask=cfg.get("comment_prompt", True))
+                          handle=cfg.get("handle", ""), ask=cfg.get("comment_prompt", True),
+                          ig_ask=cfg.get("instagram_ask", "share"))
     if platform == "facebook":
         return facebook_api.schedule_reel(ch, text, url, due)
     post = buffer_api.schedule_video(

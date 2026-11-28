@@ -130,9 +130,14 @@ def follow_line(platform: str, handle: str = "") -> str:
     return f"Follow {h} for a calm ayah every day." if h else "Follow for a calm ayah every day."
 
 
+SHARE_ASK = "Send this to someone who needs to hear it today."
+
+
 def build(meta: dict, platform: str, reciter_tag: str, credit: bool = True, handle: str = "",
-          ask: bool = True) -> str:
-    """ask: add the line asking for a comment (config "comment_prompt")."""
+          ask: bool = True, ig_ask: str = "share") -> str:
+    """ask: add the line asking for a comment (config "comment_prompt").
+    ig_ask: what the Instagram caption asks for (config "instagram_ask"): "share" (sends to a friend are what
+    Instagram weighs most for reaching non-followers; comments stayed at 0 to 4 per reel) or "comment"."""
     if meta.get("lang") == "ar":
         return build_arabic(meta, platform, reciter_tag, ask=ask)
     ref = meta["ref"]
@@ -165,7 +170,7 @@ def build(meta: dict, platform: str, reciter_tag: str, credit: bool = True, hand
     if platform == "instagram":
         # one request only (the comment prompt when it is on), and the words people search for
         lines = [hook, "", f'"{tr}"', f"Quran recitation: Surah {surah} {ref}", f"Recited by {plain(meta['reciter_en'])}",
-                 "", ask_line or "Save this and share it with someone who needs to hear it today.", follow, ""]
+                 "", (SHARE_ASK if ig_ask == "share" else ask_line) or SHARE_ASK, follow, ""]
         if footage:
             lines += [footage, ""]
         lines.append(" ".join(tags[:5]))

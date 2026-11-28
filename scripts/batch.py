@@ -50,7 +50,8 @@ def main() -> None:
             "=== TikTok caption ===", captions.build(meta, "tiktok", rec["tag"], handle=cfg.get("handle", ""),
                                                      ask=cfg.get("comment_prompt", True)), "",
             "=== Instagram caption ===", captions.build(meta, "instagram", rec["tag"], handle=cfg.get("handle", ""),
-                                                        ask=cfg.get("comment_prompt", True)), "",
+                                                        ask=cfg.get("comment_prompt", True),
+                                                        ig_ask=cfg.get("instagram_ask", "share")), "",
         ]
         (out_dir / f"{stem}.txt").write_text("\n".join(txt), encoding="utf-8")
         print(f"   -> {mp4.name} ({meta['duration']}s, {meta['ref']})", flush=True)

@@ -29,6 +29,7 @@ from common import CATALOG, STATE, config, load_json, save_json
 METRICS = STATE / "metrics.json"
 WEIGHTS = STATE / "stats_weights.json"
 REPORT = STATE / "stats.md"
+IG_SEED = STATE / "instagram_seed.json"  # likes read once by hand from Meta, for reels with no numbers yet
 
 WINDOW_DAYS = 21      # fetch posts sent in this window
 REFRESH_HOURS = 20    # re-fetch a post's stats at most this often
@@ -141,7 +142,11 @@ def collect(history: list[dict], chans: dict, gql=None) -> dict:
                               "missing": old.get("missing", 0) + 1}
                 continue
             m = {x["type"]: x["value"] for x in (n.get("metrics") or []) if x.get("type") is not None}
-            store[pid] = {
+            old = store.get(pid, {})
+            keep = {}
+            if not m and old.get("m"):  # Buffer Free gives no numbers: keep the ones read elsewhere
+                m, keep = old["m"], ({"source": old["source"]} if old.get("source") else {})
+            store[pid] = {**keep, 
                 "platform": platform, "due": due.isoformat(), "date": h.get("date"), "slot": h.get("slot"),
                 "passage": h.get("passage"), "theme": themes.get(h.get("passage"), ""), "reciter": h.get("reciter"),
                 "mood": h.get("footage_theme", ""), "duration": h.get("duration"), "link": n.get("externalLink"),
@@ -164,6 +169,7 @@ def collect(history: list[dict], chans: dict, gql=None) -> dict:
             if "(#10)" in str(e) or "permission" in str(e).lower() or "(#100)" in str(e):
                 print("stats: to learn from Instagram, give the Page token instagram_basic and "
                       "instagram_manage_insights (README, Facebook setup, step 6)", flush=True)
+    _instagram_seed(store)
     # forget posts that dropped out of the window long ago
     cutoff = now - dt.timedelta(days=60)
     store = {k: v for k, v in store.items() if (_when(v.get("due")) or now) > cutoff}
@@ -210,6 +216,17 @@ def _youtube_numbers(store: dict, pids: list[str]) -> None:
         print(f"stats: {len(missing)} YouTube post(s) without a link from Buffer"
               + ("" if channel else ' - set "youtube_channel" in config.json (e.g. "@yourhandle") to find them'),
               flush=True)
+
+
+def _instagram_seed(store: dict) -> None:
+    """Reels with no numbers take their likes from state/instagram_seed.json (if it is there)."""
+    seed = (load_json(IG_SEED, {}) or {}).get("likes") or {}
+    for r in store.values():
+        if r.get("platform") != "instagram" or (r.get("m") or {}) or not r.get("link"):
+            continue
+        code = r["link"].rstrip("/").rsplit("/", 1)[-1]
+        if code in seed:
+            r["m"], r["source"] = {"likes": seed[code]}, "instagram"
 
 
 def _instagram_numbers(store: dict, pids: list[str]) -> None:
