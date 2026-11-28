@@ -111,3 +111,60 @@ def _check_processing(vid: str, tok: str, wait: int = 90) -> None:
         if proc == "complete" or proc == "completed":
             return
         time.sleep(10)
+
+
+# ------------------------------------------------------------- Instagram --
+# The Instagram account linked to the Page can be read with the same Page token, once it also has
+# instagram_basic (likes and comments of each reel) and instagram_manage_insights (views, reach, saves,
+# shares). Free, and it is how the stats step learns from Instagram (Buffer Free gives no numbers).
+IG_METRICS = ("views,reach,saved,shares,ig_reels_avg_watch_time", "views,reach,saved,shares", "reach")
+
+
+def instagram_account() -> str:
+    """Id of the Instagram professional account linked to the Page ('' if none is linked)."""
+    d = _call("GET", f"{API}/me", {"fields": "instagram_business_account", "access_token": token()})
+    return str((d.get("instagram_business_account") or {}).get("id") or "")
+
+
+def instagram_media(ig_id: str, since: dt.datetime) -> dict[str, dict]:
+    """{shortcode: {'id', 'likes', 'comments', 'timestamp'}} for the account's posts since `since`."""
+    out: dict[str, dict] = {}
+    url = f"{API}/{ig_id}/media"
+    params = {"fields": "id,shortcode,permalink,like_count,comments_count,timestamp", "limit": 50,
+              "access_token": token()}
+    for _ in range(10):
+        d = _call("GET", url, params)
+        old = False
+        for x in d.get("data") or []:
+            when = dt.datetime.strptime(x["timestamp"], "%Y-%m-%dT%H:%M:%S%z") if x.get("timestamp") else None
+            if when and when < since:
+                old = True
+                continue
+            code = x.get("shortcode") or (x.get("permalink") or "").rstrip("/").rsplit("/", 1)[-1]
+            if code:
+                out[code] = {"id": x["id"], "likes": x.get("like_count"), "comments": x.get("comments_count"),
+                             "timestamp": x.get("timestamp")}
+        nxt = (d.get("paging") or {}).get("next")
+        if old or not nxt:
+            break
+        url, params = nxt, None
+    return out
+
+
+def instagram_insights(media_id: str) -> dict:
+    """{'views', 'reach', 'saved', 'shares', ...} of one reel; {} without instagram_manage_insights.
+    Tries a shorter metric list when Meta refuses one of the names (they change between API versions)."""
+    for metrics in IG_METRICS:
+        try:
+            d = _call("GET", f"{API}/{media_id}/insights", {"metric": metrics, "access_token": token()})
+        except FacebookError as e:
+            if "(#10)" in str(e) or "permission" in str(e).lower():
+                raise
+            continue
+        out = {}
+        for row in d.get("data") or []:
+            vals = row.get("values") or [{}]
+            if vals and vals[0].get("value") is not None:
+                out[row["name"]] = vals[0]["value"]
+        return out
+    return {}
