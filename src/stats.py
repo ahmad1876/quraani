@@ -3,7 +3,8 @@
 Each daily run (scripts/daily.py) calls update():
   1. fetch the stats of posts sent in the last few weeks into state/metrics.json: from Buffer when the
      key has insights:read (paid plans), and for YouTube straight from YouTube when YOUTUBE_API_KEY is set
-     (free; Buffer still gives each post's link with posts:read)
+     (free; Buffer still gives each post's link with posts:read), and for Instagram straight from Meta when
+     FACEBOOK_PAGE_TOKEN also has instagram_basic (likes) and instagram_manage_insights (views)
   2. score every video against a typical post of the same age on the same platform
      (0 = typical, +0.7 = about twice the views, -0.7 = about half)
   3. turn the scores into weights per passage theme, reciter and footage mood, pulled
@@ -21,6 +22,7 @@ import math
 from collections import defaultdict
 from statistics import median
 
+import facebook_api
 import youtube
 from common import CATALOG, STATE, config, load_json, save_json
 
@@ -154,6 +156,14 @@ def collect(history: list[dict], chans: dict, gql=None) -> dict:
             _youtube_numbers(store, [pid for pid, (platform, _, _) in wanted.items() if platform == "youtube"])
         except youtube.YouTubeError as e:
             print(f"stats: YouTube numbers skipped this run ({e})", flush=True)
+    if facebook_api.token():
+        try:
+            _instagram_numbers(store, [pid for pid, (platform, _, _) in wanted.items() if platform == "instagram"])
+        except facebook_api.FacebookError as e:
+            print(f"stats: Instagram numbers skipped this run ({str(e)[:300]})", flush=True)
+            if "(#10)" in str(e) or "permission" in str(e).lower() or "(#100)" in str(e):
+                print("stats: to learn from Instagram, give the Page token instagram_basic and "
+                      "instagram_manage_insights (README, Facebook setup, step 6)", flush=True)
     # forget posts that dropped out of the window long ago
     cutoff = now - dt.timedelta(days=60)
     store = {k: v for k, v in store.items() if (_when(v.get("due")) or now) > cutoff}
@@ -202,12 +212,52 @@ def _youtube_numbers(store: dict, pids: list[str]) -> None:
               flush=True)
 
 
+def _instagram_numbers(store: dict, pids: list[str]) -> None:
+    """Likes, comments and (with instagram_manage_insights) views of our reels, straight from Meta."""
+    rows = {pid: store[pid] for pid in pids if pid in store and store[pid].get("link")
+            and not store[pid].get("missing")}
+    if not rows:
+        return
+    ig = facebook_api.instagram_account()
+    if not ig:
+        print("stats: no Instagram account is linked to the Facebook Page: Instagram numbers skipped", flush=True)
+        return
+    since = min(_when(r["due"]) for r in rows.values()) - dt.timedelta(days=1)
+    media = facebook_api.instagram_media(ig, since)
+    insights_ok = True
+    found = 0
+    for pid, r in rows.items():
+        code = r["link"].rstrip("/").rsplit("/", 1)[-1]
+        x = media.get(code)
+        if not x:
+            continue
+        m = {k: x[k] for k in ("likes", "comments") if x.get(k) is not None}
+        if insights_ok:
+            try:
+                m.update(facebook_api.instagram_insights(x["id"]))
+            except facebook_api.FacebookError as e:
+                insights_ok = False  # no instagram_manage_insights: likes and comments only
+                print(f"stats: Instagram views not readable, scoring Instagram on likes ({str(e)[:200]})", flush=True)
+        store[pid] = {**r, "m": m, "source": "instagram"}
+        found += 1
+    print(f"stats: Instagram numbers for {found} of {len(rows)} reels", flush=True)
+
+
 # ------------------------------------------------------------------ score --
 def _views(m: dict) -> float | None:
     for k in ("views", "impressions", "reach", "viewers"):
         if m.get(k) is not None:
             return float(m[k])
     return None
+
+
+def _value(r: dict, likes_only: bool = False) -> float | None:
+    """The number a post is judged on: its views, or its likes for Instagram reels read without
+    instagram_manage_insights (likes track reach closely there: a reel either reaches non-followers or not)."""
+    m = r.get("m") or {}
+    if r.get("source") == "instagram" and (likes_only or _views(m) is None):
+        return float(m["likes"]) if m.get("likes") is not None else None
+    return _views(m)
 
 
 def _likes(m: dict) -> float:
@@ -235,7 +285,7 @@ def scores(store: dict, now: dt.datetime | None = None) -> dict[str, dict]:
     by_platform: dict[str, list[tuple[str, dict]]] = defaultdict(list)
     for pid, r in store.items():
         due = _when(r.get("due"))
-        if not due or due > now - dt.timedelta(hours=MIN_AGE_H) or _views(r.get("m") or {}) is None:
+        if not due or due > now - dt.timedelta(hours=MIN_AGE_H) or _value(r) is None:
             continue
         # the weekly 3-minute videos are compared with each other, not with the daily shorts
         by_platform[r["platform"] + ("/long" if str(r.get("passage", "")).startswith("long:") else "")].append((pid, r))
@@ -244,10 +294,12 @@ def scores(store: dict, now: dt.datetime | None = None) -> dict[str, dict]:
         if len(items) < 4:  # too few to say what "typical" is
             continue
         ages = [max((now - _when(r["due"])).total_seconds() / 86400, 1.0) for _, r in items]
-        v_res = _residuals([(_views(r["m"]), a) for (_, r), a in zip(items, ages)])
+        # one measure per platform: if some reels have only likes (views came later), judge all on likes
+        likes_only = any(_views(r["m"]) is None for _, r in items)
+        v_res = _residuals([(_value(r, likes_only), a) for (_, r), a in zip(items, ages)])
         l_res = _residuals([(_likes(r["m"]), a) for (_, r), a in zip(items, ages)])
         for (pid, r), vr, lr, age in zip(items, v_res, l_res, ages):
-            out[pid] = {**r, "score": 0.75 * vr + 0.25 * lr, "views": _views(r["m"]), "likes": _likes(r["m"]),
+            out[pid] = {**r, "score": 0.75 * vr + 0.25 * lr, "views": _value(r, likes_only), "likes": _likes(r["m"]),
                         "age_days": round(age, 1)}
     return out
 
@@ -326,12 +378,13 @@ def report(post_scores: dict, table: dict, store: dict, now: dt.datetime | None 
     lines += ["## Platforms", "", "| Platform | Posts with stats | Counted | Median views | Total views | Total likes |",
               "|---|---|---|---|---|---|"]
     for platform in ("youtube", "instagram", "tiktok"):
-        rows = [r for r in store.values() if r["platform"] == platform and _views(r.get("m") or {}) is not None]
+        rows = [r for r in store.values() if r["platform"] == platform and _value(r) is not None]
         if not rows:
             continue
-        vs = [_views(r["m"]) for r in rows]
         counted = sum(1 for r in post_scores.values() if r["platform"] == platform)
-        lines.append(f"| {PLATFORM_NAMES[platform]} | {len(rows)} | {counted} | {median(vs):.0f} | {sum(vs):.0f} | "
+        vs = [_views(r["m"]) for r in rows if _views(r["m"]) is not None]
+        views = f"{median(vs):.0f} | {sum(vs):.0f}" if vs else "(likes only) | -"
+        lines.append(f"| {PLATFORM_NAMES[platform]} | {len(rows)} | {counted} | {views} | "
                      f"{sum(_likes(r['m']) for r in rows):.0f} |")
     names = {"theme": "Passage themes", "reciter": "Reciters", "mood": "Footage moods",
              "hook": "Opening line test (since it started)", "kind": "Live and Arabic-only tests (since they started)"}
@@ -375,5 +428,5 @@ def update(history: list[dict], chans: dict, gql=None) -> str:
     table = factor_table(post_scores)
     save_json(WEIGHTS, {f: {v: d["weight"] for v, d in vals.items()} for f, vals in table.items()})
     REPORT.write_text(report(post_scores, table, store), encoding="utf-8")
-    n_stats = sum(1 for r in store.values() if _views(r.get("m") or {}) is not None)
+    n_stats = sum(1 for r in store.values() if _value(r) is not None)
     return f"stats: {n_stats} posts with numbers, {len(post_scores)} old enough to count"
