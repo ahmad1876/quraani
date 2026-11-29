@@ -6006,5 +6006,121 @@
     "due": "2026-11-29T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "A",
+  "made": "2026-11-29T10:44:05+02:00",
+  "passage": "1:1-7",
+  "ref": "1:1-7",
+  "reciter": "idris-abkar",
+  "duration": 37.64,
+  "clips": [
+   "pexels:29493732",
+   "pexels:10455135",
+   "pexels:36230533"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "live",
+  "footage_theme": "snow",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-11-30_A_1-1-7_idris-abkar.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b0be718c7ca1e95efb998d1",
+    "due": "2026-11-30T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b0be7185d138ae0a8506937",
+    "due": "2026-11-30T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "B",
+  "made": "2026-11-29T10:44:05+02:00",
+  "passage": "94:1-8",
+  "ref": "94:1-8",
+  "reciter": "yasser-aldosari",
+  "duration": 26.83,
+  "clips": [
+   "pexels:29393168",
+   "pexels:37674111"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "footage_theme": "fog",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-11-30_B_94-1-8_yasser-aldosari.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b0be719247644ad4c409df2",
+    "due": "2026-11-30T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b0be71926fc92a50f0f31fa",
+    "due": "2026-11-30T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b0be71916ff01c0e50ec5f4",
+    "due": "2026-11-30T14:15:00.000Z"
+   }
+  },
+  "remake_of": "2026-11-03_C"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "C",
+  "made": "2026-11-29T10:44:05+02:00",
+  "passage": "55:1-13",
+  "ref": "55:1-11",
+  "reciter": "abdulrahman-alsudais",
+  "duration": 41.04,
+  "clips": [
+   "pexels:19797643",
+   "pexels:36738428",
+   "pexels:35678651"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "footage_theme": "sunset",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-11-30_C_55-1-13_abdulrahman-alsudais.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b0be71ac7ca1e95efb9994c",
+    "due": "2026-11-30T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b0be71a26fc92a50f0f3224",
+    "due": "2026-11-30T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "E",
+  "made": "2026-11-29T10:44:05+02:00",
+  "passage": "75:26-30",
+  "ref": "75:26-30",
+  "reciter": "maher-almuaiqly",
+  "duration": 35.28,
+  "clips": [
+   "pexels:18500172",
+   "pexels:38968068",
+   "pexels:34148219"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "footage_theme": "ocean",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-11-30_E_75-26-30_maher-almuaiqly.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b0be71a5d138ae0a85069c7",
+    "due": "2026-11-30T04:00:00.000Z"
+   }
+  }
  }
 ]
