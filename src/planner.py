@@ -76,8 +76,12 @@ def due_weekly(history: list[dict], cfg: dict | None = None, today: dt.date | No
             continue
         su = int(pid.split(":")[0])
         last[su] = max(last.get(su, ""), h["date"])
-    cutoff = (today - dt.timedelta(days=6)).isoformat()
-    due = [su for su in cfg.get("weekly_surahs") or [] if last.get(su, "") < cutoff]
+    # config "surah_gap_days": a surah that does especially well can come back sooner, e.g. {"1": 3}
+    gaps = {str(k): max(1, int(v)) for k, v in (cfg.get("surah_gap_days") or {}).items()}
+
+    def cutoff(su: int) -> str:
+        return (today - dt.timedelta(days=gaps.get(str(su), 7) - 1)).isoformat()
+    due = [su for su in cfg.get("weekly_surahs") or [] if last.get(su, "") < cutoff(su)]
     return sorted(due, key=lambda su: last.get(su, ""))
 
 

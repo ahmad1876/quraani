@@ -92,12 +92,12 @@
   2
  ],
  "remake": {
-  "every_days": 7,
+  "every_days": 3,
   "min_score": 0.7,
   "min_age_days": 7
  },
  "comment_prompt_on_screen": false,
- "min_seconds": 18,
+ "min_seconds": 25,
  "tests": {
   "live": {
    "slot": "A",
@@ -109,5 +109,9 @@
    "off": true,
    "note": "stopped 2026-11-29: 3 of 3 Arabic-only reels stalled on Instagram (43-48 likes)"
   }
- }
+ },
+ "surah_gap_days": {
+  "1": 3
+ },
+ "instagram_ask": "share"
 }
