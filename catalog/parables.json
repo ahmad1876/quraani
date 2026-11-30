@@ -1,0 +1,226 @@
+[
+ {
+  "id": "2:261",
+  "surah": 2,
+  "start": 261,
+  "end": 261,
+  "theme": "reflection",
+  "priority": 1,
+  "hook": "One seed. Seven ears. A hundred grains in each.",
+  "hook_you": "What if one good deed grew seven hundred times?",
+  "scenes": [
+   "a single wheat seed resting in dark moist soil, macro, warm morning light",
+   "a tender green shoot rising out of the soil, dew drops, sunrise",
+   "one wheat stalk with seven golden ears full of grain, glowing backlight",
+   "an endless golden wheat field swaying under a bright sky"
+  ]
+ },
+ {
+  "id": "14:24-26",
+  "surah": 14,
+  "start": 24,
+  "end": 26,
+  "theme": "reflection",
+  "priority": 1,
+  "hook": "A good word is like a good tree.",
+  "hook_you": "Do your words grow, or do they wither?",
+  "scenes": [
+   "a young sapling on a green hill at dawn",
+   "a great tree with deep roots and branches reaching high into the sky, golden light",
+   "branches heavy with ripe fruit in every season, soft sunlight",
+   "a twisted dry uprooted tree lying on barren ground under grey sky"
+  ]
+ },
+ {
+  "id": "24:35",
+  "surah": 24,
+  "start": 35,
+  "end": 35,
+  "theme": "tawheed",
+  "priority": 1,
+  "hook": "Allah is the Light of the heavens and the earth.",
+  "hook_you": "Feel like your heart has gone dark?",
+  "scenes": [
+   "a glowing glass oil lamp in a stone niche, warm light, dark background",
+   "the glass of the lamp shining like a brilliant star, soft bokeh",
+   "a blessed olive tree on a hillside lit by sunrise, neither in shade nor in full sun",
+   "layers of soft golden light glowing through mist, light upon light"
+  ]
+ },
+ {
+  "id": "2:265",
+  "surah": 2,
+  "start": 265,
+  "end": 265,
+  "theme": "reflection",
+  "priority": 2,
+  "hook": "A garden on a hill that heavy rain makes give double.",
+  "hook_you": "Why does charity never make you poorer?",
+  "scenes": [
+   "a lush garden on a high hill under gathering rain clouds",
+   "heavy rain falling on a green hillside garden",
+   "fruit trees on a hill heavy with double harvest, sunlight after rain",
+   "light drizzle on green leaves glistening in soft light"
+  ]
+ },
+ {
+  "id": "18:45-46",
+  "surah": 18,
+  "start": 45,
+  "end": 46,
+  "theme": "dunya",
+  "priority": 1,
+  "hook": "This world is like rain on plants that turn to dry stalks.",
+  "hook_you": "How long will what you are chasing last?",
+  "scenes": [
+   "rain falling over a wide green plain",
+   "lush green plants thick and tall after rain, bright sun",
+   "the same plants dried yellow and brittle in late summer",
+   "dry stalks scattered by the wind across a bare field, dust in the air"
+  ]
+ },
+ {
+  "id": "13:17",
+  "surah": 13,
+  "start": 17,
+  "end": 17,
+  "theme": "reflection",
+  "priority": 2,
+  "hook": "The foam passes away. What benefits people remains.",
+  "hook_you": "Is what you are building foam, or water?",
+  "scenes": [
+   "dark rain clouds pouring over mountains",
+   "a river rushing through a valley carrying white foam",
+   "foam on the water breaking up and vanishing",
+   "clear calm water resting in a quiet valley, reflections"
+  ]
+ },
+ {
+  "id": "36:33-36",
+  "surah": 36,
+  "start": 33,
+  "end": 36,
+  "theme": "reflection",
+  "priority": 1,
+  "hook": "A sign for them is the dead earth: We bring it to life.",
+  "hook_you": "Think it is too late for your heart to come alive?",
+  "scenes": [
+   "cracked dry desert earth under harsh sun",
+   "the first rain falling on dry ground, drops splashing",
+   "gardens of date palms and grapevines beside a flowing spring",
+   "ripe dates hanging in clusters on a palm, golden light"
+  ]
+ },
+ {
+  "id": "30:48-50",
+  "surah": 30,
+  "start": 48,
+  "end": 50,
+  "theme": "mercy",
+  "priority": 1,
+  "hook": "Look at the marks of Allah's mercy: the earth alive after death.",
+  "hook_you": "When did you last notice the rain as a mercy?",
+  "scenes": [
+   "wind driving great white clouds across a blue sky",
+   "clouds spreading and darkening over hills, rain beginning to fall",
+   "rain falling on dry land, darkened soil",
+   "the same land green and blooming with small flowers after rain"
+  ]
+ },
+ {
+  "id": "6:95-96",
+  "surah": 6,
+  "start": 95,
+  "end": 96,
+  "theme": "tawheed",
+  "priority": 2,
+  "hook": "Allah splits the grain and the date seed.",
+  "hook_you": "Who opens the seed you could never open?",
+  "scenes": [
+   "a date seed split open with a pale sprout, macro, dark soil",
+   "a grain sprouting roots and a green blade, macro",
+   "dawn breaking over a dark horizon",
+   "the sun and moon in a calm twilight sky over palm trees"
+  ]
+ },
+ {
+  "id": "24:39-40",
+  "surah": 24,
+  "start": 39,
+  "end": 40,
+  "theme": "reminder",
+  "priority": 2,
+  "hook": "Like a mirage in a desert that a thirsty man thinks is water.",
+  "hook_you": "What if what you are chasing is a mirage?",
+  "scenes": [
+   "a mirage shimmering over an empty desert road of sand, heat haze",
+   "an empty desert where the shimmer disappears, harsh light",
+   "a vast dark ocean with towering waves at night",
+   "storm clouds over a black sea, darkness upon darkness"
+  ]
+ },
+ {
+  "id": "2:74",
+  "surah": 2,
+  "start": 74,
+  "end": 74,
+  "theme": "reminder",
+  "priority": 2,
+  "hook": "Some rocks split open and rivers gush out of them.",
+  "hook_you": "Is your heart harder than a rock?",
+  "scenes": [
+   "a massive hard grey boulder in a dry canyon",
+   "water bursting out of a crack in a rock face",
+   "a stream flowing from split stone, clear water, moss",
+   "a rock wall with water trickling down, soft light"
+  ]
+ },
+ {
+  "id": "50:9-11",
+  "surah": 50,
+  "start": 9,
+  "end": 11,
+  "theme": "shukr",
+  "priority": 2,
+  "hook": "Blessed water from the sky, gardens, grain and tall palms.",
+  "hook_you": "Have you thanked Him for today's bread?",
+  "scenes": [
+   "rain falling from soft clouds over a valley",
+   "golden grain ready for harvest in a sunny field",
+   "tall date palms with heavy layered clusters against blue sky",
+   "a dry valley turning green after rain, morning mist"
+  ]
+ },
+ {
+  "id": "39:21",
+  "surah": 39,
+  "start": 21,
+  "end": 21,
+  "theme": "reflection",
+  "priority": 2,
+  "hook": "Rain becomes springs, crops of many colours, then dry chaff.",
+  "hook_you": "Do you see where every season is heading?",
+  "scenes": [
+   "rain falling and running into the ground",
+   "a clear spring bubbling up between rocks",
+   "fields of crops in many colours, green, red and gold",
+   "crops turned yellow then broken into chaff, autumn light"
+  ]
+ },
+ {
+  "id": "56:63-67",
+  "surah": 56,
+  "start": 63,
+  "end": 67,
+  "theme": "shukr",
+  "priority": 2,
+  "hook": "Have you seen what you sow? Is it you who makes it grow?",
+  "hook_you": "Who really grows your food?",
+  "scenes": [
+   "seeds in freshly ploughed brown soil, macro",
+   "rows of young green crops in morning light",
+   "a field of ripe crops swaying in the wind",
+   "dry crushed stalks on a bare field after a storm"
+  ]
+ }
+]

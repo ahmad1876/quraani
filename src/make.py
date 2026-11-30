@@ -63,32 +63,60 @@ def hook_text(passage: dict, style: str = "verse") -> str:
     return passage.get("hook", "")
 
 
-def make_video(passage: dict, reciter_key: str, out_mp4: Path, *, history: list | None = None,
-               handle: str = "", seed: int = 0, work: Path | None = None, preset: str = "medium",
-               local_footage: str | None = None, english: bool = True, clip_ids: list[str] | None = None,
-               hook_title: bool = True, hook_style: str = "verse", comment_prompt: bool = False,
-               follow_along: bool = False, lang: str = "") -> dict:
-    """hook_style: which opening line to show ("verse" or "you", see hook_text).
-    comment_prompt: ask for a short comment at the start (captions.prompt, by theme).
-    follow_along: each Arabic word turns gold while it is recited (reciters with word timings).
-    lang: "ar" makes the Arabic-only version: no English line, Arabic opening line and names."""
-    history = history or []
-    hook_style = hook_style if hook_style == "you" and passage.get("hook_you") else "verse"
-    arabic = lang == "ar"
-    english = english and not arabic
-    rec = recitation.reciters()[reciter_key]
+FORMATS = ("standard", "parable", "reciters", "story", "quiz", "kahf", "ramadan")
+QUIZ_HOOK = "Can you name this surah?"
+QUIZ_QUESTION = "Which surah is this? Answer before the end"
+QUIZ_QUESTION_AR = "ما اسم هذه السورة؟"
+QUIZ_REVEAL = 4.5    # the answer is on screen for the last seconds
+HOOK_END_S = 3.2     # compose.HOOK_END
+STORY_STEP = 2.6     # a new story line every this many seconds
+STORY_HOLD = 1.8     # the full story stays this long before the surah header takes over
+
+
+def story_timing(states: list[dict], dur: float) -> tuple[list[dict], float]:
+    """Timed overlays for the story lines (each state shows one more line) and when the header comes."""
+    end = min(dur - 2.0, STORY_STEP * len(states) + STORY_HOLD)
+    timed = []
+    for k, st in enumerate(states):
+        s0 = k * STORY_STEP
+        last = k == len(states) - 1
+        e0 = end if last else min(end, (k + 1) * STORY_STEP + 0.3)  # overlap so the old lines never dip
+        timed.append({**st, "start": s0, "end": e0, "fade_in": 0.35 if k == 0 else 0.3,
+                      "fade_out": 0.45 if last else 0})
+    return timed, end
+
+
+def visual_of(clip_ids: list[str]) -> str:
+    """The background source of a video, from its clip ids."""
+    first = (clip_ids or [""])[0].split(":")[0]
+    return {"pattern": "pattern", "ai": "ai", "nasa": "nasa"}.get(first, "stock")
+
+
+def pick_background(n, min_len, history, seed, local_footage, visual, theme, scenes):
+    """Clips from the chosen source; if that source fails (no Cloudflare key, NASA's server slow),
+    fall back to the stock library so the video is still made. Returns (clips, source used)."""
+    try:
+        return footage.pick_clips(n, min_len, history, seed=seed, local_dir=local_footage, visual=visual,
+                                  theme=theme, prompts=scenes), visual
+    except Exception as e:
+        if visual == "stock":
+            raise
+        print(f"   background: {visual} failed ({str(e)[:200]}), using stock footage", flush=True)
+        return footage.pick_clips(n, min_len, history, seed=seed, local_dir=local_footage), "stock"
+
+
+def cut_audio(passage: dict, reciter_key: str, work: Path, span=None, english: bool = True):
+    """Steps 1 and 2 of a video: the recitation cut on silence, and the on-screen phrases timed to it.
+    Returns (wav, duration, units, (a, b))."""
     ch = passage["surah"]
-    t, span = plan_span(passage, reciter_key)
+    t = recitation.timing(reciter_key, ch)
+    if span is None:
+        _, span = plan_span(passage, reciter_key)
     if not span:
         raise ValueError(f"{passage['id']} does not fit {limits(passage)[0]}s for {reciter_key}")
     a, b, t0, t1 = span
     vs = t["verses"]
-    out_mp4 = Path(out_mp4).resolve()
-    work = Path(work or out_mp4.with_suffix("")).resolve()
-    if work.exists():
-        shutil.rmtree(work)
-    work.mkdir(parents=True)
-
+    work.mkdir(parents=True, exist_ok=True)
     # 1) audio: decode a little extra around the span, then cut on silence
     r0 = max(0.0, t0 - 0.9)
     nxt = vs.get(b + 1)
@@ -114,23 +142,81 @@ def make_video(passage: dict, reciter_key: str, out_mp4: Path, *, history: list 
     if english:
         english_text.attach(units, ch)
 
-    # 3) real nature footage, no people or animals
+    return final_wav, dur, units, (a, b)
+
+
+def make_video(passage: dict, reciter_key: str, out_mp4: Path, *, history: list | None = None,
+               handle: str = "", seed: int = 0, work: Path | None = None, preset: str = "medium",
+               local_footage: str | None = None, english: bool = True, clip_ids: list[str] | None = None,
+               hook_title: bool = True, hook_style: str = "verse", comment_prompt: bool = False,
+               follow_along: bool = False, lang: str = "", fmt: str = "standard", visual: str = "stock",
+               story: list[str] | None = None, hook_override: str = "", prompts: list[str] | None = None) -> dict:
+    """fmt: the kind of video (see FORMATS); visual: the background source (footage.VISUALS).
+    story: lines shown one by one at the top first (fmt "story"); hook_override: a fixed opening line
+    (Friday Al-Kahf, Ramadan); prompts: AI scenes in order (fmt "parable").
+    hook_style: which opening line to show ("verse" or "you", see hook_text).
+    comment_prompt: ask for a short comment at the start (captions.prompt, by theme).
+    follow_along: each Arabic word turns gold while it is recited (reciters with word timings).
+    lang: "ar" makes the Arabic-only version: no English line, Arabic opening line and names."""
+    history = history or []
+    hook_style = hook_style if hook_style == "you" and passage.get("hook_you") else "verse"
+    arabic = lang == "ar"
+    english = english and not arabic
+    rec = recitation.reciters()[reciter_key]
+    ch = passage["surah"]
+    t, span = plan_span(passage, reciter_key)
+    if not span:
+        raise ValueError(f"{passage['id']} does not fit {limits(passage)[0]}s for {reciter_key}")
+    out_mp4 = Path(out_mp4).resolve()
+    work = Path(work or out_mp4.with_suffix("")).resolve()
+    if work.exists():
+        shutil.rmtree(work)
+    work.mkdir(parents=True)
+    final_wav, dur, units, (a, b) = cut_audio(passage, reciter_key, work, span, english)
+
+    # 3) background: stock footage, NASA, a generated pattern or AI pictures (never people or animals)
     n = max(1, min(8, round(dur / 20))) if passage.get("long") else max(1, min(4, round(dur / 12.5)))
     if clip_ids:  # re-render with the same footage as before
         clips = footage.clips_by_ids(clip_ids)
+        visual = visual_of(clip_ids)
     else:
-        clips = footage.pick_clips(n, dur / n + 1.2, history, seed=seed, local_dir=local_footage)
+        scenes = None
+        if visual == "ai" and prompts:  # a parable told scene by scene, always ending on its last scene
+            k = max(2, min(len(prompts), round(dur / 9)))
+            scenes = [prompts[round(i * (len(prompts) - 1) / max(1, k - 1))] for i in range(k)]
+            n = len(scenes)
+        clips, visual = pick_background(n, dur / n + 1.2, history, seed, local_footage, visual,
+                                        passage.get("theme", ""), scenes)
 
     # 4) text overlays + final render
     chap = quran.chapter(ch)
     backdrop = compose.text_shade([c["path"] for c in clips])
     ask = captions.prompt(passage.get("theme", ""))[:2] if comment_prompt else None
+    if fmt == "quiz":
+        hook = QUIZ_HOOK
+    elif hook_override:
+        hook = hook_override
+    elif arabic:
+        hook = captions.arabic_hook(passage.get("theme", ""))
+    else:
+        hook = hook_text(passage, hook_style)
+    titles = {}
+    reveal = max(HOOK_END_S + 3.0, dur - QUIZ_REVEAL)
+    if fmt == "quiz":
+        titles = {"q": (QUIZ_QUESTION, QUIZ_QUESTION_AR, 50, 300),
+                  "a": (f"Surah {chap['name_en']}", "سورة " + chap["name_ar"], 60, 290)}
     ov = overlay.render(units, "سورة " + chap["name_ar"], rec["name_ar"], work / "ov", handle=handle,
                         english=english, backdrop=backdrop,
-                        hook=(captions.arabic_hook(passage.get("theme", "")) if arabic
-                              else hook_text(passage, hook_style)) if hook_title else "",
+                        hook=("" if fmt == "story" and story else hook) if hook_title else "",
                         reciter_en=re.sub(r"\s*\(.*?\)", "", rec["name_en"]) if english else "",
-                        prompt=ask, follow_along=follow_along)
+                        prompt=ask, follow_along=follow_along, story=story if fmt == "story" else None,
+                        titles=titles)
+    if fmt == "story" and ov["story"]:
+        ov["timed"], ov["header_from"] = story_timing(ov["story"], dur)
+    elif fmt == "quiz":
+        ov["timed"] = [{**ov["titles"]["q"], "start": HOOK_END_S, "end": reveal},
+                       {**ov["titles"]["a"], "start": reveal, "end": dur + 0.5}]
+        ov["header"] = None  # the surah's name only comes at the end
     compose.build(clips, final_wav, ov, out_mp4, dur, seed=seed, preset=preset, small=bool(passage.get("long")))
     shutil.rmtree(work, ignore_errors=True)
 
@@ -153,11 +239,130 @@ def make_video(passage: dict, reciter_key: str, out_mp4: Path, *, history: list 
         "footage_theme": clips[0].get("theme", "") if clips else "",
         "credits": sorted({c["credit"] for c in clips if c.get("credit")}),
         "sources": sorted({c["source"] for c in clips if c.get("source") in ("pexels", "mixkit")}),
-        "hook": hook_text(passage, hook_style),
+        "hook": hook,
         "hook_style": "arabic" if arabic else hook_style,
+        "format": fmt,
+        "visual": visual,
+        "ai_visuals": visual == "ai",
         "lang": "ar" if arabic else "",
         "arabic": " ".join(quran.verse(f"{ch}:{k}")["text"] for k in range(a, b + 1)),
         "follow_along": bool(follow_along and any(u.get("words") for u in ov["units"])),
         "theme": passage.get("theme", ""),
+        "translation": join_translation([quran.verse(f"{ch}:{k}")["translation"] for k in range(a, b + 1)]),
+    }
+
+
+# ------------------------------------------------------------ same ayah, several voices --
+RECITERS_MAX_EACH = 13.0   # one voice may take at most this long
+RECITERS_HOOK = "Same ayah. {n} voices. Which one is yours?"
+RECITERS_ASK = ("Which voice is yours? Comment its number", "أي صوت أقرب إلى قلبك؟")
+
+
+def reciters_fit(passage: dict, keys: list[str], total_max: float = MAX_SEC - 0.6, want: int = 4) -> list[tuple]:
+    """(reciter, span) for up to `want` voices that each recite the whole passage within
+    RECITERS_MAX_EACH seconds and together fit total_max. At least 3, or an empty list."""
+    out, total = [], 0.0
+    tags = set()
+    for k in keys:
+        rec = recitation.reciters().get(k)
+        if not rec or rec.get("tag") in tags:
+            continue
+        try:
+            t = recitation.timing(k, passage["surah"])
+            span = recitation.fit_span(t, passage["start"], passage["end"], RECITERS_MAX_EACH, 3.0)
+        except Exception:
+            continue
+        if not span or span[0] != passage["start"] or span[1] != passage["end"]:
+            continue  # every voice must recite exactly the same words
+        d = span[3] - span[2] + 0.9
+        if total + d > total_max:
+            continue
+        out.append((k, span))
+        tags.add(rec.get("tag"))
+        total += d
+        if len(out) == want:
+            break
+    return out if len(out) >= 3 else []
+
+
+def make_reciters_video(passage: dict, voices: list[tuple], out_mp4: Path, *, history: list | None = None,
+                        handle: str = "", seed: int = 0, preset: str = "medium", english: bool = True,
+                        clip_ids: list[str] | None = None, visual: str = "stock", follow_along: bool = False,
+                        local_footage: str | None = None) -> dict:
+    """One short ayah recited by 3 to 5 reciters in a row, each labelled with a number and name, ending
+    with a request to comment the number of the favourite voice. voices: reciters_fit()."""
+    history = history or []
+    out_mp4 = Path(out_mp4).resolve()
+    work = out_mp4.with_suffix("")
+    if work.exists():
+        shutil.rmtree(work)
+    work.mkdir(parents=True)
+    ch = passage["surah"]
+    chap = quran.chapter(ch)
+    n = len(voices)
+    parts, offset = [], 0.0
+    for i, (k, span) in enumerate(voices):
+        wav, d, units, _ = cut_audio(passage, k, work / f"v{i}", span, english)
+        parts.append((k, wav, d, units, offset))
+        offset += d
+    dur = offset
+    wav_all = work / "audio.wav"
+    args = ["ffmpeg", "-v", "error", "-y"]
+    for _, wav, _, _, _ in parts:
+        args += ["-i", str(wav)]
+    args += ["-filter_complex", "".join(f"[{i}:a]" for i in range(n)) + f"concat=n={n}:v=0:a=1[a]",
+             "-map", "[a]", "-c:a", "pcm_s16le", str(wav_all)]
+    from common import run
+    run(args)
+
+    nclips = max(2, min(4, round(dur / 12.5)))
+    if clip_ids:
+        clips, visual = footage.clips_by_ids(clip_ids), visual_of(clip_ids)
+    else:
+        clips, visual = pick_background(nclips, dur / nclips + 1.2, history, seed, local_footage, visual,
+                                        passage.get("theme", ""), None)
+    backdrop = compose.text_shade([c["path"] for c in clips])
+    merged = {"units": [], "header": None, "handle": None, "hook": None, "prompt": None, "timed": []}
+    names = []
+    for i, (k, wav, d, units, off) in enumerate(parts):
+        rec = recitation.reciters()[k]
+        name_en = re.sub(r"\s*\(.*?\)", "", rec["name_en"])
+        names.append(name_en)
+        ov = overlay.render(units, "سورة " + chap["name_ar"], rec["name_ar"], work / f"ov{i}",
+                            handle=handle if i == 0 else "", english=english, backdrop=backdrop,
+                            hook=RECITERS_HOOK.format(n=n) if i == 0 else "",
+                            reciter_en=f"{i + 1} / {n}  {name_en}", follow_along=follow_along,
+                            titles={"ask": (RECITERS_ASK[0], RECITERS_ASK[1], 42, overlay.PROMPT_TOP)} if i == n - 1 else None)
+        for u in ov["units"]:
+            u["start"] += off
+            u["end"] += off
+            for w in u.get("words", []):
+                w["start"] += off
+                w["end"] += off
+        merged["units"] += ov["units"]
+        if i == 0:
+            merged["hook"], merged["handle"] = ov["hook"], ov["handle"]
+        start = HOOK_END_S if i == 0 else off
+        merged["timed"].append({**ov["header"], "start": start, "end": off + d, "fade_in": 0.35, "fade_out": 0.3})
+        if i == n - 1:
+            merged["timed"].append({**ov["titles"]["ask"], "start": max(off, dur - 4.0), "end": dur + 0.5})
+    compose.build(clips, wav_all, merged, out_mp4, dur, seed=seed, preset=preset)
+    shutil.rmtree(work, ignore_errors=True)
+    a, b = passage["start"], passage["end"]
+    ref = f"{ch}:{a}" if a == b else f"{ch}:{a}-{b}"
+    first = recitation.reciters()[voices[0][0]]
+    return {
+        "file": str(out_mp4), "passage": passage["id"], "ref": ref, "surah": ch, "ayah_from": a, "ayah_to": b,
+        "surah_en": chap["name_en"], "surah_ar": chap["name_ar"], "surah_meaning": chap["meaning"],
+        "reciter": voices[0][0], "reciter_en": first["name_en"], "reciter_ar": first["name_ar"],
+        "voices": [k for k, _ in voices], "voice_names": names,
+        "duration": round(ffprobe_duration(out_mp4), 2), "clips": [c["id"] for c in clips],
+        "footage_theme": clips[0].get("theme", "") if clips else "",
+        "credits": sorted({c["credit"] for c in clips if c.get("credit")}),
+        "sources": sorted({c["source"] for c in clips if c.get("source") in ("pexels", "mixkit")}),
+        "hook": RECITERS_HOOK.format(n=n), "hook_style": "verse", "lang": "", "format": "reciters",
+        "visual": visual, "ai_visuals": visual == "ai",
+        "arabic": " ".join(quran.verse(f"{ch}:{k}")["text"] for k in range(a, b + 1)),
+        "follow_along": bool(follow_along), "theme": passage.get("theme", ""),
         "translation": join_translation([quran.verse(f"{ch}:{k}")["translation"] for k in range(a, b + 1)]),
     }

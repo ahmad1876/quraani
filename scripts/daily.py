@@ -20,10 +20,12 @@ sys.path.insert(0, str(ROOT / "src"))
 import buffer_api  # noqa: E402
 import captions  # noqa: E402
 import facebook_api  # noqa: E402
+import footage  # noqa: E402
 import make  # noqa: E402
 import planner  # noqa: E402
 import quran  # noqa: E402
 import recitation  # noqa: E402
+import research  # noqa: E402
 import stats  # noqa: E402
 import storage  # noqa: E402
 import trends  # noqa: E402
@@ -91,7 +93,8 @@ def post_one(platform: str, ch: dict, due: dt.datetime, meta: dict, rec: dict, u
         return facebook_api.schedule_reel(ch, text, url, due)
     post = buffer_api.schedule_video(
         ch, text, url, due.strftime("%Y-%m-%dT%H:%M:%S.000Z"),
-        youtube_title=captions.youtube_title(meta) if platform == "youtube" else "")
+        youtube_title=captions.youtube_title(meta) if platform == "youtube" else "",
+        ai=bool(meta.get("ai_visuals")))
     return {"id": post["id"], "due": post.get("dueAt") or due.isoformat()}
 
 
@@ -105,7 +108,10 @@ def caption_meta(entry: dict) -> dict:
     return {
         "passage": entry["passage"], "ref": entry["ref"], "surah": ch, "duration": entry.get("duration"),
         "surah_en": quran.chapter(ch)["name_en"], "reciter": entry["reciter"], "reciter_en": rec["name_en"],
-        "hook": make.hook_text(passage, entry.get("hook_style", "verse")), "theme": passage.get("theme", ""),
+        "hook": entry.get("hook") or make.hook_text(passage, entry.get("hook_style", "verse")),
+        "theme": passage.get("theme", ""), "format": entry.get("format", "standard"),
+        "ai_visuals": bool(entry.get("ai_visuals")), "voice_names": entry.get("voice_names", []),
+        "story_lines": next((st["lines"] for st in planner.stories() if st["id"] == entry.get("story")), []),
         "lang": "ar" if entry.get("variant") == "arabic" else "", "surah_ar": quran.chapter(ch)["name_ar"],
         "reciter_ar": rec["name_ar"], "arabic": " ".join(quran.verse(f"{ch}:{k}")["text"] for k in range(a, b + 1)),
         "translation": make.join_translation([quran.verse(f"{ch}:{k}")["translation"] for k in range(a, b + 1)]),
@@ -145,6 +151,48 @@ def backfill(cfg: dict, history: list[dict], chans: dict, tz) -> int:
             except Exception as e:
                 print(f"   {entry['ref']}: {platform} failed: {e}", flush=True)
     return added
+
+def render(passage: dict, rk: str, out: Path, history: list[dict], cfg: dict, rng: random.Random, kind: str,
+           extra: dict) -> dict:
+    """Make one video of the format in `extra` (from the planning step, or rebuilt by rerender_extra)."""
+    seed = rng.randint(0, 10 ** 6)
+    if extra.get("format") == "reciters":
+        return make.make_reciters_video(passage, extra["voices"], out, history=history, handle=cfg.get("handle", ""),
+                                        seed=seed, preset=cfg.get("x264_preset", "medium"),
+                                        english=cfg.get("english", True), visual=extra.get("visual", "stock"),
+                                        follow_along=cfg.get("follow_along", True), clip_ids=extra.get("clip_ids"))
+    return make.make_video(passage, rk, out, history=history, handle=cfg.get("handle", ""),
+                           seed=seed, preset=cfg.get("x264_preset", "medium"),
+                           english=cfg.get("english", True), hook_title=cfg.get("hook_title", True),
+                           hook_style=extra.get("hook_style") or planner.hook_style(rng, cfg),
+                           comment_prompt=cfg.get("comment_prompt_on_screen", False),
+                           follow_along=cfg.get("follow_along", True),
+                           lang="ar" if kind == "arabic" else "", fmt=extra.get("format", "standard"),
+                           visual=extra.get("visual", "stock"), story=extra.get("story"),
+                           hook_override=extra.get("hook_override", ""), prompts=extra.get("prompts"),
+                           clip_ids=extra.get("clip_ids"))
+
+
+def rerender_extra(entry: dict, cfg: dict) -> dict:
+    """The planning details of a video already in history, so it can be made again the same way."""
+    fmt = entry.get("format", "standard")
+    passage = planner.by_id().get(entry["passage"], {})
+    extra = {"format": fmt, "visual": entry.get("visual", "stock"),
+             "hook_style": entry.get("hook_style", "verse")}  # the same opening line as its captions
+    if fmt in ("kahf", "ramadan", "quiz"):
+        extra["hook_override"] = entry.get("hook", "")
+    if fmt == "story":
+        extra["story"] = next((st["lines"] for st in planner.stories() if st["id"] == entry.get("story")), None)
+        extra["story_id"] = entry.get("story", "")
+    if fmt == "parable":
+        extra["prompts"] = passage.get("scenes")
+    if fmt == "reciters":
+        keys = entry.get("voices") or [entry["reciter"]]
+        extra["voices"] = make.reciters_fit(passage, keys, want=len(keys))
+        if len(extra["voices"]) != len(keys):
+            raise ValueError("the same voices no longer fit")
+    return extra
+
 
 def main() -> int:
     ap = argparse.ArgumentParser()
@@ -198,6 +246,11 @@ def main() -> int:
                 print(trends.update(), flush=True)
             except Exception as e:
                 print(f"trends: skipped this run ({type(e).__name__}: {str(e)[:300]})", flush=True)
+        if cfg.get("research", True):
+            try:  # best effort too: Gemini watches the week's most viewed Quran Shorts
+                print(research.update(), flush=True)
+            except Exception as e:
+                print(f"research: skipped this run ({type(e).__name__}: {str(e)[:300]})", flush=True)
 
     slots = open_slots(cfg, schedule, now, days_ahead)
     if args.max:
@@ -218,9 +271,25 @@ def main() -> int:
     remake_at = variants.index("") if remake else -1
     if remake:
         print(f"Remaking the winner of {remake[2]} ({remake[0]['id']}) with {remake[1]}", flush=True)
-    picks, remakes, kinds, taken = [], [], [], []
+    picks, remakes, kinds, taken, extras = [], [], [], [], []
     for i, (day, slot) in enumerate(slots[:n_short]):
-        if i == remake_at:
+        extra = {"format": "standard"}
+        # the kind of video: Ramadan or the Friday Al-Kahf reminder when the calendar says so, the
+        # tests and remakes as before, otherwise a format chosen by what does best (planner.choose_format)
+        fmt = planner.scheduled_format(cfg, slot["id"], day)
+        if not fmt and i != remake_at and not variants[i]:
+            fmt = planner.choose_format(rng, cfg)
+        if fmt and fmt != "standard":
+            try:
+                got_fmt = planner.pick_format(fmt, history + taken, rng, cfg, day, {t["passage"] for t in taken})
+            except Exception as e:
+                print(f"   {fmt}: nothing picked ({type(e).__name__}: {str(e)[:200]})", flush=True)
+                got_fmt = None
+            if got_fmt:
+                extra = {**got_fmt, "format": fmt}
+        if extra["format"] != "standard":
+            pick = (extra.pop("passage"), extra.pop("reciter"))
+        elif i == remake_at:
             pick = (remake[0], remake[1])
         else:
             got = planner.choose(1, history + taken, rng, cfg=cfg, exclude={t["passage"] for t in taken}, today=day,
@@ -228,9 +297,16 @@ def main() -> int:
             if not got:
                 break
             pick = got[0]
+        # the background source: AI scenes for a parable when Cloudflare is set up, otherwise learned
+        allowed = footage.available_visuals(cfg)
+        if extra["format"] == "parable" and "ai" in allowed and cfg.get("parable_ai", True):
+            extra["visual"] = "ai"
+        else:
+            extra["visual"] = footage.choose_visual(rng, cfg, allowed)
         picks.append(pick)
-        remakes.append(remake[2] if i == remake_at else None)
-        kinds.append(variants[i])
+        extras.append(extra)
+        remakes.append(remake[2] if i == remake_at and extra["format"] == "standard" else None)
+        kinds.append(variants[i] if extra["format"] == "standard" else "")
         # counts as already taken: its passage, reciter and surah are not picked again in this run
         taken.append({"passage": planner.passage_key(pick[0]), "reciter": pick[1], "date": day.isoformat()})
     if longs:
@@ -240,30 +316,50 @@ def main() -> int:
         picks += long_picks
         remakes += [None] * len(long_picks)
         kinds += [""] * len(long_picks)
+        extras += [{"format": "standard", "visual": footage.choose_visual(rng, cfg)} for _ in long_picks]
     out_dir = Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
     errors = 0
 
     # 1) render everything first
     made = []
-    for (day, slot), (passage, rk), again, kind in zip(slots, picks, remakes, kinds):
+    for (day, slot), (passage, rk), again, kind, extra in zip(slots, picks, remakes, kinds, extras):
         rec = recitation.reciters()[rk]
+        fmt = extra.get("format", "standard")
         name = f"{day.isoformat()}_{slot['id']}_{passage['id'].replace(':', '-')}_{rk}.mp4"
         out = out_dir / name
-        print(f"\n== {day} slot {slot['id']}: {passage['id']} / {rec['name_en']}", flush=True)
+        print(f"\n== {day} slot {slot['id']}: {passage['id']} / {rec['name_en']} ({fmt}, {extra.get('visual')})",
+              flush=True)
         try:
-            meta = make.make_video(passage, rk, out, history=history, handle=cfg.get("handle", ""),
-                                   seed=rng.randint(0, 10 ** 6), preset=cfg.get("x264_preset", "medium"),
-                                   english=cfg.get("english", True), hook_title=cfg.get("hook_title", True),
-                                   hook_style=planner.hook_style(rng, cfg),
-                                   comment_prompt=cfg.get("comment_prompt_on_screen", False),
-                                   follow_along=cfg.get("follow_along", True),
-                                   lang="ar" if kind == "arabic" else "")
+            meta = render(passage, rk, out, history, cfg, rng, kind, extra)
             meta["variant"] = kind or "standard"
+            meta["story_lines"] = extra.get("story") or []
+            meta["story_id"] = extra.get("story_id", "")
         except Exception:
             traceback.print_exc()
             errors += 1
             continue
+        verdict = research.review(out, meta)  # Gemini watches it first (when GEMINI_API_KEY is set)
+        if verdict and verdict.get("reject"):
+            print(f"   Gemini review: {verdict.get('why', 'rejected')} - making it again with other footage",
+                  flush=True)
+            try:
+                meta = render(passage, rk, out, history + [{"clips": meta["clips"]}], cfg, rng, kind,
+                              {**extra, "visual": "stock" if extra.get("visual") == "ai" else extra.get("visual")})
+                meta["variant"] = kind or "standard"
+                meta["story_lines"] = extra.get("story") or []
+                meta["story_id"] = extra.get("story_id", "")
+                verdict = research.review(out, meta)
+            except Exception:
+                traceback.print_exc()
+                errors += 1
+                continue
+            if verdict and verdict.get("reject"):
+                print(f"   Gemini review rejected it again ({verdict.get('why', '')}): skipped", flush=True)
+                errors += 1
+                continue
+        if verdict:
+            meta["review"] = {k: verdict[k] for k in ("score", "why") if k in verdict}
         print(f"   rendered {meta['ref']} ({meta['duration']}s, {Path(out).stat().st_size / 1e6:.1f} MB, "
               f"opening line: {meta['hook_style']}, follow-along: {meta['follow_along']}, "
               f"kind: {meta['variant']})", flush=True)
@@ -288,6 +384,12 @@ def main() -> int:
         entry = {"date": day.isoformat(), "slot": slot["id"], "made": now.isoformat(timespec="seconds"),
                  **{k: meta[k] for k in ("passage", "ref", "reciter", "duration", "clips", "hook_style",
                                          "follow_along", "variant")},
+                 "format": meta.get("format", "standard"), "visual": meta.get("visual", "stock"),
+                 "hook": meta.get("hook", ""),
+                 **({"ai_visuals": True} if meta.get("ai_visuals") else {}),
+                 **({"story": meta["story_id"]} if meta.get("story_id") else {}),
+                 **({"voices": meta["voices"], "voice_names": meta["voice_names"]} if meta.get("voices") else {}),
+                 **({"review": meta["review"]} if meta.get("review") else {}),
                  "footage_theme": meta.get("footage_theme", ""), "url": url, "posts": {}}
         if again:
             entry["remake_of"] = again

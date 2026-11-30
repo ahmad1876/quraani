@@ -1197,5 +1197,25 @@
   "priority": 2,
   "theme": "mercy",
   "hook_you": "Need to hear that Allah is loving and forgiving?"
+ },
+ {
+  "id": "18:23-24",
+  "surah": 18,
+  "start": 23,
+  "end": 24,
+  "hook": "Never say 'I will do it tomorrow' without 'if Allah wills'.",
+  "priority": 2,
+  "theme": "kahf",
+  "hook_you": "Planning tomorrow without Him?"
+ },
+ {
+  "id": "18:27-28",
+  "surah": 18,
+  "start": 27,
+  "end": 28,
+  "hook": "Keep yourself patient with those who call on their Lord.",
+  "priority": 2,
+  "theme": "kahf",
+  "hook_you": "Who do you spend your evenings with?"
  }
 ]

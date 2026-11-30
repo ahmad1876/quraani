@@ -34,9 +34,35 @@ def long_passages() -> list[dict]:
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
 
 
+def _catalog(name: str) -> list[dict]:
+    path = CATALOG / name
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+
+
+def parables() -> list[dict]:
+    """Passages that are parables, each with AI scene prompts in order (catalog/parables.json)."""
+    return _catalog("parables.json")
+
+
+def stories() -> list[dict]:
+    """Short lines that lead into a passage (catalog/stories.json)."""
+    return _catalog("stories.json")
+
+
+def ramadan_plan() -> list[dict]:
+    """One passage a day for Ramadan, from juz 1 to juz 30 (catalog/ramadan.json)."""
+    return _catalog("ramadan.json")
+
+
+def reciters_ayat() -> list[dict]:
+    """Short ayat for "same ayah, several voices" (catalog/reciters_ayat.json)."""
+    return _catalog("reciters_ayat.json")
+
+
 def by_id() -> dict[str, dict]:
     """Every passage, short and long, by id (long ids are kept distinct by a "long" record)."""
-    out = {p["id"]: p for p in passages()}
+    out = {p["id"]: p for p in reciters_ayat() + ramadan_plan() + parables()}
+    out.update({p["id"]: p for p in passages()})
     out.update({"long:" + p["id"]: p for p in long_passages()})
     return out
 
@@ -159,10 +185,11 @@ def remake_pick(history: list[dict], rng: random.Random, cfg: dict | None = None
 def choose(n: int, history: list[dict], rng: random.Random | None = None,
            passage_gap: int = 80, reciter_gap: int = 3, long: bool = False, cfg: dict | None = None,
            exclude: set[str] | frozenset = frozenset(), today: dt.date | None = None,
-           only_reciters: set[str] | None = None) -> list[tuple[dict, str]]:
+           only_reciters: set[str] | None = None, pool: list[dict] | None = None) -> list[tuple[dict, str]]:
     """Return n (passage, reciter_key) pairs that fit the length limit (long: from the weekly long list).
     exclude: passage keys already taken (e.g. by a remake in the same run).
-    only_reciters: pick the reciter from these keys only (e.g. the live recordings test)."""
+    only_reciters: pick the reciter from these keys only (e.g. the live recordings test).
+    pool: pick from these passages instead of the daily list (the special formats)."""
     rng = rng or random.Random()
     cfg = cfg if cfg is not None else config()
     recs = recitation.reciters()
@@ -172,7 +199,8 @@ def choose(n: int, history: list[dict], rng: random.Random | None = None,
     recent_r = [h["reciter"] for h in history[-reciter_gap:]]
     used_pairs = {(h["passage"], h["reciter"]) for h in history}
     picks: list[tuple[dict, str]] = []
-    pool = long_passages() if long else passages()
+    special = pool is not None
+    pool = pool if special else (long_passages() if long else passages())
     if long:  # long videos come once a week: look back over the last dozen of them
         recent_p = set(list(dict.fromkeys(h["passage"] for h in history if h["passage"].startswith("long:")))[-12:])
     pool = [p for p in pool if passage_key(p) not in exclude]
@@ -182,7 +210,7 @@ def choose(n: int, history: list[dict], rng: random.Random | None = None,
     r_weight = lambda k: (TIER_WEIGHT.get(recs[k]["tier"], 1.0) * stats.weight("reciter", k, learned)
                           * trends.weight("reciter", k, trending))
     order = _weighted_order(ps, p_weight, rng)
-    if not long:  # one favourite surah that is due this week goes first, even if used recently
+    if not long and not special:  # one favourite surah that is due this week goes first, even if used recently
         for su in due_weekly(history, cfg, today)[:1]:
             fav = [p for p in pool if p["surah"] == su]
             if fav:
@@ -215,3 +243,118 @@ def choose(n: int, history: list[dict], rng: random.Random | None = None,
                 picks.append((p, rk))
                 break
     return picks
+
+
+# ------------------------------------------------------------------ formats --
+FORMAT_PRIOR = {"standard": 2.0, "parable": 0.7, "reciters": 0.7, "story": 0.7, "quiz": 0.5}
+FRIDAY = 4  # Monday is 0
+
+
+def scheduled_format(cfg: dict, slot_id: str, day: dt.date) -> str:
+    """Formats tied to the calendar: Ramadan (config "ramadan": start date, days, slot) and the
+    Friday Surah Al-Kahf reminder (config "friday_kahf": slot). "" when nothing is scheduled."""
+    rc = cfg.get("ramadan") or {}
+    if rc.get("start") and not rc.get("off") and slot_id == rc.get("slot", "A"):
+        n = (day - dt.date.fromisoformat(rc["start"])).days + 1
+        if 1 <= n <= int(rc.get("days", 30)):
+            return "ramadan"
+    fk = cfg.get("friday_kahf") or {}
+    if not fk.get("off") and day.weekday() == FRIDAY and slot_id == fk.get("slot", "C"):
+        return "kahf"
+    return ""
+
+
+def ramadan_day(cfg: dict, day: dt.date) -> int:
+    return (day - dt.date.fromisoformat((cfg.get("ramadan") or {})["start"])).days + 1
+
+
+def choose_format(rng: random.Random, cfg: dict | None = None) -> str:
+    """The kind of video for a free slot. Starts from config "formats" (or FORMAT_PRIOR), then follows
+    what does well: our own post stats (factor "format") and the Gemini research priors. Every format
+    keeps at least an 8% chance, so a format that starts badly still gets measured. A weight of 0 in
+    config "formats" switches a format off."""
+    cfg = cfg if cfg is not None else config()
+    prior = {**FORMAT_PRIOR, **(cfg.get("formats") or {})}
+    names = [f for f, w in prior.items() if f in FORMAT_PRIOR and float(w) > 0] or ["standard"]
+    learned = stats.weights().get("format", {})
+    try:
+        import research
+        hinted = research.priors().get("format", {})
+    except Exception:
+        hinted = {}
+    w = {f: float(prior[f]) * float(learned.get(f, 1.0)) * float(hinted.get(f, 1.0)) for f in names}
+    total = sum(w.values()) or 1.0
+    floor = min(0.08, 1.0 / len(w))
+    r, acc = rng.random(), 0.0
+    for f in names:
+        acc += floor + (1 - floor * len(w)) * w[f] / total
+        if r <= acc:
+            return f
+    return names[-1]
+
+
+def _recent_keys(history: list[dict], n: int = 60) -> set[str]:
+    return {h.get("passage") for h in history[-n:]}
+
+
+def pick_format(fmt: str, history: list[dict], rng: random.Random, cfg: dict, day: dt.date,
+                exclude: set[str]) -> dict | None:
+    """What to make for a slot of a given format: {"passage", "reciter", ...extra}. None if nothing fits
+    (the caller then falls back to a standard video)."""
+    recent = _recent_keys(history) | set(exclude)
+    if fmt == "ramadan":
+        plan = {p["day"]: p for p in ramadan_plan()}
+        p = plan.get(ramadan_day(cfg, day))
+        got = choose(1, history, rng, cfg=cfg, pool=[p], passage_gap=0) if p else []
+        if not got:
+            return None
+        last_ten = ramadan_day(cfg, day) > 20
+        hook = f"Ramadan day {p['day']}" + (" | the last ten nights" if last_ten else "") + f": {p['hook']}"
+        return {"passage": got[0][0], "reciter": got[0][1], "hook_override": hook}
+    if fmt == "kahf":
+        pool = [p for p in passages() if p["surah"] == 18] + [p for p in parables() if p["surah"] == 18]
+        fresh = [p for p in pool if p["id"] not in recent] or pool
+        got = choose(1, history, rng, cfg=cfg, pool=fresh, passage_gap=0)
+        if not got:
+            return None
+        return {"passage": got[0][0], "reciter": got[0][1],
+                "hook_override": "It's Friday. Have you read Surah Al-Kahf today?"}
+    if fmt == "parable":
+        pool = [p for p in parables() if p["id"] not in recent] or parables()
+        got = choose(1, history, rng, cfg=cfg, pool=pool, passage_gap=0)
+        return {"passage": got[0][0], "reciter": got[0][1], "prompts": got[0][0].get("scenes")} if got else None
+    if fmt == "story":
+        used = {h.get("story") for h in history[-40:]}
+        by = {p["id"]: p for p in passages()}
+        options = [st for st in stories() if st["id"] not in used and st["passage"] in by
+                   and st["passage"] not in recent] or [st for st in stories() if st["passage"] in by]
+        rng.shuffle(options)
+        for st in options:
+            got = choose(1, history, rng, cfg=cfg, pool=[by[st["passage"]]], passage_gap=0)
+            if got:
+                return {"passage": got[0][0], "reciter": got[0][1], "story": st["lines"], "story_id": st["id"]}
+        return None
+    if fmt == "quiz":
+        ids = set(cfg.get("quiz_passages") or QUIZ_PASSAGES)
+        pool = [p for p in passages() if p["id"] in ids and p["id"] not in recent] or \
+               [p for p in passages() if p["id"] in ids]
+        got = choose(1, history, rng, cfg=cfg, pool=pool, passage_gap=0)
+        return {"passage": got[0][0], "reciter": got[0][1]} if got else None
+    if fmt == "reciters":
+        pool = [p for p in reciters_ayat() if p["id"] not in recent] or reciters_ayat()
+        recs = recitation.reciters()
+        focus = focus_keys(cfg)
+        tier = lambda k: TIER_WEIGHT.get(recs[k]["tier"], 1.0) * trends.weight("reciter", k, trends.weights())
+        for p in _weighted_order(pool, lambda p: PRIORITY_WEIGHT.get(p.get("priority", 2), 1.0), rng):
+            order = _weighted_order(sorted(focus), tier, rng) + _weighted_order(sorted(set(recs) - focus), tier, rng)
+            voices = make.reciters_fit(p, order, want=int(cfg.get("reciters_count", 4)))
+            if voices:
+                return {"passage": p, "reciter": voices[0][0], "voices": voices}
+        return None
+    return None
+
+
+# well-known openings people can recognise (the surah's name is only shown at the end)
+QUIZ_PASSAGES = ["67:1-5", "55:1-13", "36:1-12", "18:1-5", "112:1-4", "113:1-5", "114:1-6", "103:1-3",
+                 "108:1-3", "97:1-5", "94:1-8", "93:1-11", "101:1-11", "102:1-8", "109:1-6", "110:1-3",
+                 "87:1-9", "95:1-8", "81:1-14", "56:1-12", "20:1-8", "73:1-9"]

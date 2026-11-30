@@ -1,0 +1,146 @@
+[
+ {
+  "id": "94:5-6",
+  "surah": 94,
+  "start": 5,
+  "end": 6,
+  "hook": "With hardship comes ease.",
+  "theme": "hope",
+  "priority": 1
+ },
+ {
+  "id": "112:1-4",
+  "surah": 112,
+  "start": 1,
+  "end": 4,
+  "hook": "Say: He is Allah, the One.",
+  "theme": "tawheed",
+  "priority": 1
+ },
+ {
+  "id": "2:201",
+  "surah": 2,
+  "start": 201,
+  "end": 201,
+  "hook": "Our Lord, give us good in this world and the next.",
+  "theme": "dua",
+  "priority": 1
+ },
+ {
+  "id": "20:25-28",
+  "surah": 20,
+  "start": 25,
+  "end": 28,
+  "hook": "My Lord, expand my chest.",
+  "theme": "dua",
+  "priority": 1
+ },
+ {
+  "id": "13:28",
+  "surah": 13,
+  "start": 28,
+  "end": 28,
+  "hook": "In the remembrance of Allah do hearts find rest.",
+  "theme": "peace",
+  "priority": 1
+ },
+ {
+  "id": "3:8",
+  "surah": 3,
+  "start": 8,
+  "end": 8,
+  "hook": "Our Lord, do not let our hearts deviate.",
+  "theme": "dua",
+  "priority": 1
+ },
+ {
+  "id": "103:1-3",
+  "surah": 103,
+  "start": 1,
+  "end": 3,
+  "hook": "By time, mankind is in loss.",
+  "theme": "reminder",
+  "priority": 1
+ },
+ {
+  "id": "108:1-3",
+  "surah": 108,
+  "start": 1,
+  "end": 3,
+  "hook": "We have granted you al-Kawthar.",
+  "theme": "shukr",
+  "priority": 1
+ },
+ {
+  "id": "55:13",
+  "surah": 55,
+  "start": 13,
+  "end": 13,
+  "hook": "Which of the favours of your Lord will you deny?",
+  "theme": "rahman",
+  "priority": 1
+ },
+ {
+  "id": "1:1-4",
+  "surah": 1,
+  "start": 1,
+  "end": 4,
+  "hook": "The opening of Al-Fatihah.",
+  "theme": "fatiha",
+  "priority": 1
+ },
+ {
+  "id": "67:1",
+  "surah": 67,
+  "start": 1,
+  "end": 1,
+  "hook": "Blessed is He in whose hand is the dominion.",
+  "theme": "mulk",
+  "priority": 1
+ },
+ {
+  "id": "36:82-83",
+  "surah": 36,
+  "start": 82,
+  "end": 83,
+  "hook": "When He wills a thing, He says: Be, and it is.",
+  "theme": "yasin",
+  "priority": 1
+ },
+ {
+  "id": "50:16",
+  "surah": 50,
+  "start": 16,
+  "end": 16,
+  "hook": "We are closer to him than his jugular vein.",
+  "theme": "reminder",
+  "priority": 1
+ },
+ {
+  "id": "40:60",
+  "surah": 40,
+  "start": 60,
+  "end": 60,
+  "hook": "Call upon Me, I will respond to you.",
+  "theme": "dua",
+  "priority": 1
+ },
+ {
+  "id": "2:186",
+  "surah": 2,
+  "start": 186,
+  "end": 186,
+  "hook": "When My servants ask about Me, I am near.",
+  "theme": "dua",
+  "priority": 1
+ },
+ {
+  "id": "39:53",
+  "surah": 39,
+  "start": 53,
+  "end": 53,
+  "hook": "Do not despair of the mercy of Allah.",
+  "theme": "mercy",
+  "priority": 1
+ }
+]

@@ -47,16 +47,80 @@ def _history_ids(history: list[dict]) -> set[str]:
     return {c for h in history for c in h.get("clips", [])}
 
 
+VISUALS = ("stock", "nasa", "pattern", "ai")
+VISUAL_PRIOR = {"stock": 1.0, "nasa": 1.2, "pattern": 0.8, "ai": 1.0}
+SOURCES = {"stock": ("pexels", "mixkit"), "nasa": ("nasa",)}
+
+
+def available_visuals(cfg: dict | None = None) -> list[str]:
+    """Background sources that can be used right now: AI pictures only once Cloudflare is set up,
+    and any source can be switched off with a weight of 0 in config "visuals"."""
+    from common import config
+    import ai_visuals
+    cfg = cfg if cfg is not None else config()
+    prior = {**VISUAL_PRIOR, **(cfg.get("visuals") or {})}
+    out = [v for v in VISUALS if float(prior.get(v, 0)) > 0]
+    if not ai_visuals.configured():
+        out = [v for v in out if v != "ai"]
+    return out or ["stock"]
+
+
+def choose_visual(rng: random.Random, cfg: dict | None = None, allowed: list[str] | None = None) -> str:
+    """Which background source the next video uses. Starts from config "visuals" (or VISUAL_PRIOR),
+    then follows what does well: our own post stats (factor "visual") and the Gemini research priors.
+    Every source keeps at least a 10% chance, so the learning never stops."""
+    from common import config
+    cfg = cfg if cfg is not None else config()
+    allowed = allowed or available_visuals(cfg)
+    prior = {**VISUAL_PRIOR, **(cfg.get("visuals") or {})}
+    try:
+        import stats
+        learned = stats.weights().get("visual", {})
+    except Exception:
+        learned = {}
+    try:
+        import research
+        hinted = research.priors().get("visual", {})
+    except Exception:
+        hinted = {}
+    w = {v: float(prior.get(v, 1.0)) * float(learned.get(v, 1.0)) * float(hinted.get(v, 1.0)) for v in allowed}
+    total = sum(w.values()) or 1.0
+    floor = min(0.10, 1.0 / len(w))
+    p = {v: floor + (1 - floor * len(w)) * w[v] / total for v in w}
+    r, acc = rng.random(), 0.0
+    for v in allowed:
+        acc += p[v]
+        if r <= acc:
+            return v
+    return allowed[-1]
+
+
 def pick_clips(n: int, min_len: float, history: list[dict], *, seed: int | None = None,
-               local_dir: str | None = None) -> list[Clip]:
+               local_dir: str | None = None, visual: str = "stock", theme: str = "",
+               prompts: list[str] | None = None) -> list[Clip]:
+    """n background clips from one source (see VISUALS). prompts: the scenes for AI pictures, in order
+    (the parable format); otherwise AI pictures follow the passage theme."""
     rng = random.Random(seed)
     used = _history_ids(history[-60:])
     local_dir = local_dir or os.environ.get("QURAANI_LOCAL_FOOTAGE")
     if local_dir:
         return _local(n, min_len, used, rng, Path(local_dir))
+    if visual == "pattern":
+        import procedural
+        out = []
+        for c in procedural.entries(n, rng):
+            dest = CACHE / "footage" / (c["id"].replace(":", "_") + ".mp4")
+            fetch(c, dest)
+            out.append(Clip(path=str(dest), duration=c["duration"], source="pattern", id=c["id"], credit="",
+                            url="", theme=c["theme"]))
+        return out
+    if visual == "ai":
+        import ai_visuals
+        prompts = prompts or ai_visuals.prompts_for(theme, n, rng)
+        return [Clip(**c) for c in ai_visuals.clips(prompts, seed or 0, theme=theme or "ai")]
     if (CATALOG / "footage.json").exists():
         recent_themes = [h.get("footage_theme") for h in history[-3:] if h.get("footage_theme")]
-        return _from_manifest(n, min_len, used, rng, recent_themes)
+        return _from_manifest(n, min_len, used, rng, recent_themes, SOURCES.get(visual, SOURCES["stock"]))
     key = os.environ.get("PEXELS_API_KEY", "").strip()
     if key:
         return _pexels(n, min_len, used, rng, key)
@@ -69,15 +133,64 @@ def clips_by_ids(ids: list[str]) -> list[Clip]:
     lib = {c["id"]: c for c in json.loads((CATALOG / "footage.json").read_text(encoding="utf-8"))}
     out = []
     for cid in ids:
+        if cid.startswith("pattern:"):  # made in code: the id says how to make it again
+            import procedural
+            c = procedural.entry(cid)
+            dest = CACHE / "footage" / (cid.replace(":", "_") + ".mp4")
+            fetch(c, dest)
+            out.append(Clip(path=str(dest), duration=c["duration"], source="pattern", id=cid, credit="", url="",
+                            theme=c["theme"]))
+            continue
+        if cid.startswith("ai:"):  # AI clips can only be reused from the cache
+            dest = CACHE / "footage" / f"ai_{cid[3:]}.mp4"
+            if not dest.exists():
+                raise RuntimeError(f"AI clip {cid} is no longer in the cache")
+            out.append(Clip(path=str(dest), duration=ffprobe_duration(dest), source="ai", id=cid, credit="",
+                            url="", theme="ai"))
+            continue
         c = lib.get(cid)
         if not c:
             raise RuntimeError(f"clip {cid} is not in the footage library")
         dest = CACHE / "footage" / (cid.replace(":", "_") + ".mp4")
-        download(c["url"], dest)
+        fetch(c, dest)
         out.append(Clip(path=str(dest), duration=float(c.get("duration") or ffprobe_duration(dest)),
                         source=c.get("src", ""), id=cid, credit=c.get("credit", ""), url=c.get("page", ""),
                         theme=c["theme"]))
     return out
+
+
+def fetch(c: dict, dest: Path) -> Path:
+    """Put a library clip in the cache, ready for compose.build.
+    Most clips are whole files on a free CDN. NASA clips ("ss" set) are short windows of long 4K
+    landscape videos: only that window is read from NASA's server (ffmpeg seeks over HTTP), cropped
+    to 9:16 at "crop_x" (0 left, 0.5 centre, 1 right) and stored as a 1080x1920 file.
+    Generated clips (src "pattern") are made on this machine (src/procedural.py)."""
+    dest = Path(dest)
+    if dest.exists() and dest.stat().st_size > 0:
+        return dest
+    if c.get("src") == "pattern":
+        import procedural
+        return procedural.render(c, dest)
+    if c.get("ss") is None:
+        return download(c["url"], dest)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    tmp = dest.with_suffix(".part.mp4")
+    x = min(1.0, max(0.0, float(c.get("crop_x", 0.5))))
+    last = None
+    for attempt in range(3):
+        try:
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{float(c['ss']):.3f}", "-t",
+                            f"{float(c['duration']):.3f}", "-i", c["url"], "-an", "-vf",
+                            f"crop=trunc(ih*9/16/2)*2:ih:trunc((iw-ih*9/16)*{x:.3f}/2)*2:0,"
+                            "scale=1080:1920:flags=lanczos,setsar=1",
+                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p",
+                            "-movflags", "+faststart", str(tmp)], capture_output=True, check=True, timeout=600)
+            tmp.replace(dest)
+            return dest
+        except Exception as e:  # a slow or dropped connection to NASA: try again
+            last = e
+            tmp.unlink(missing_ok=True)
+    raise RuntimeError(f"could not cut {c['id']} from {c['url']}: {last}")
 
 
 def _bad_ids() -> set[str]:
@@ -100,8 +213,9 @@ def _weighted_order(items: list, weights: list[float], rng: random.Random) -> li
     return [items[k] for _, k in keyed]
 
 
-def _from_manifest(n, min_len, used, rng, recent_themes) -> list[Clip]:
-    lib = [c for c in json.loads((CATALOG / "footage.json").read_text(encoding="utf-8")) if c.get("ok", True)]
+def _from_manifest(n, min_len, used, rng, recent_themes, sources=("pexels", "mixkit")) -> list[Clip]:
+    lib = [c for c in json.loads((CATALOG / "footage.json").read_text(encoding="utf-8"))
+           if c.get("ok", True) and c.get("src", "pexels") in sources]
     bad = _bad_ids()
     by_theme: dict[str, list[dict]] = defaultdict(list)
     for c in lib:
@@ -130,7 +244,7 @@ def _from_manifest(n, min_len, used, rng, recent_themes) -> list[Clip]:
         for c in pool:
             dest = CACHE / "footage" / (c["id"].replace(":", "_") + ".mp4")
             try:
-                download(c["url"], dest)
+                fetch(c, dest)
             except Exception:
                 continue
             if not c.get("screened") and frames_have_living_in_video(str(dest)):

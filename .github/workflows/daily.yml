@@ -29,6 +29,9 @@ jobs:
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
       YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v5
@@ -95,6 +98,8 @@ jobs:
             .cache/models
             .cache/cbr_probe.json
             .cache/footage_rejected.json
+            .cache/ai_images
+            .cache/footage/ai_*
           key: quraani-${{ runner.os }}-${{ github.run_id }}
           restore-keys: quraani-${{ runner.os }}-
 

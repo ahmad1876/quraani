@@ -110,6 +110,11 @@ def _passage_theme() -> dict[str, str]:
     return out
 
 
+def _visual(h: dict) -> str:
+    first = (h.get("clips") or [""])[0].split(":")[0]
+    return {"pattern": "pattern", "ai": "ai", "nasa": "nasa"}.get(first, "stock")
+
+
 def collect(history: list[dict], chans: dict, gql=None) -> dict:
     """Refresh state/metrics.json from Buffer. Returns the metrics store."""
     store = load_json(METRICS, {}) or {}
@@ -154,6 +159,9 @@ def collect(history: list[dict], chans: dict, gql=None) -> dict:
                 # opening line test and follow-along text (only videos made since they exist record them)
                 "hook_style": h.get("hook_style"), "follow_along": h.get("follow_along"),
                 "remake_of": h.get("remake_of"), "variant": h.get("variant"),
+                # the kind of video and its background source (videos from before they existed: standard/stock)
+                "format": h.get("format", "standard"), "visual": h.get("visual") or _visual(h),
+                "review_score": (h.get("review") or {}).get("score"),
                 "fetched": now.isoformat(timespec="seconds"), "m": m,
             }
     if youtube.key():
@@ -321,8 +329,10 @@ def scores(store: dict, now: dt.datetime | None = None) -> dict[str, dict]:
     return out
 
 
+DEFAULTS = {"format": "standard", "visual": "stock"}
 # what the weights are learned for, and the metrics field each one reads
-FACTORS = {"theme": "theme", "reciter": "reciter", "mood": "mood", "hook": "hook_style", "kind": "variant"}
+FACTORS = {"theme": "theme", "reciter": "reciter", "mood": "mood", "hook": "hook_style", "kind": "variant",
+           "format": "format", "visual": "visual"}
 
 
 def video_scores(store: dict | None = None) -> list[dict]:
@@ -352,8 +362,9 @@ def factor_table(post_scores: dict) -> dict[str, dict[str, dict]]:
         s = sum(ss) / len(ss)
         r = info[key]
         for factor, field in FACTORS.items():
-            if r.get(field):
-                acc[factor][r[field]].append(s)
+            val = r.get(field) or DEFAULTS.get(field)  # posts from before a field existed
+            if val:
+                acc[factor][val].append(s)
     table: dict[str, dict[str, dict]] = {}
     for factor, vals in acc.items():
         table[factor] = {}
@@ -404,12 +415,13 @@ def report(post_scores: dict, table: dict, store: dict, now: dt.datetime | None 
         lines.append(f"| {PLATFORM_NAMES[platform]} | {len(rows)} | {counted} | {views} | "
                      f"{sum(_likes(r['m']) for r in rows):.0f} |")
     names = {"theme": "Passage themes", "reciter": "Reciters", "mood": "Footage moods",
+             "format": "Kinds of video (formats)", "visual": "Background sources",
              "hook": "Opening line test (since it started)", "kind": "Live and Arabic-only tests (since they started)"}
     labels = {"hook": {"verse": "the verse's own words", "you": "a line that speaks to the viewer",
                        "arabic": "Arabic line (Arabic-only videos)"},
               "kind": {"standard": "standard video", "live": "recorded live in the mosque",
                        "arabic": "Arabic only (no English)"}}
-    for factor in ("kind", "hook", "theme", "reciter", "mood"):
+    for factor in ("format", "visual", "kind", "hook", "theme", "reciter", "mood"):
         vals = table.get(factor) or {}
         if not vals:
             continue
@@ -417,6 +429,18 @@ def report(post_scores: dict, table: dict, store: dict, now: dt.datetime | None 
         lines += ["", f"## {names[factor]}", "", "| | Videos | Score | Weight now |", "|---|---|---|---|"]
         for v, d in ranked:
             lines.append(f"| {labels.get(factor, {}).get(v, v)} | {d['n']} | {_fmt(d['mean'])} | {d['weight']:.2f} |")
+    # does Gemini's "would this stop a scroll" score predict anything? (report only, never used for picks)
+    by_score: dict[str, list[float]] = defaultdict(list)
+    for r in post_scores.values():
+        g = r.get("review_score")
+        if g:
+            by_score["1-5" if g <= 5 else "6-7" if g <= 7 else "8-10"].append(r["score"])
+    if by_score:
+        lines += ["", "## Gemini review score against real results", "", "| Gemini score | Posts | Score |",
+                  "|---|---|---|"]
+        for b in ("1-5", "6-7", "8-10"):
+            if by_score.get(b):
+                lines.append(f"| {b} | {len(by_score[b])} | {_fmt(sum(by_score[b]) / len(by_score[b]))} |")
     # posting times, per platform (report only)
     times: dict[tuple[str, str], list[float]] = defaultdict(list)
     for r in post_scores.values():

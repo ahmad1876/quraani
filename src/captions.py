@@ -131,6 +131,22 @@ def follow_line(platform: str, handle: str = "") -> str:
 
 
 SHARE_ASK = "Send this to someone who needs to hear it today."
+AI_LINE = "Background pictures made with AI."
+QUIZ_ASK = "Comment the surah before the answer at the end."
+VOICES_ASK = "Comment the number of the voice you love most."
+FORMAT_TAGS = {"ramadan": ["ramadan", "ramadan2027"], "kahf": ["surahkahf", "jummah"], "quiz": ["quranquiz"],
+               "reciters": ["quranreciters"]}
+
+
+def build_quiz(meta: dict, platform: str, reciter_tag: str, handle: str = "") -> str:
+    """The surah quiz: the caption must not give the answer, so no surah name, reference or surah tag."""
+    lines = [plain(meta.get("hook") or "Can you name this surah?"), "", QUIZ_ASK,
+             f"Recited by {plain(meta['reciter_en'])}", follow_line(platform, handle)]
+    if meta.get("ai_visuals"):
+        lines.append(AI_LINE)
+    tags = ["quran", "quranquiz", "quranrecitation", reciter_hashtag(meta, reciter_tag), "islam"]
+    lines += ["", " ".join((["#shorts"] if platform == "youtube" else []) + ["#" + t for t in tags[:5]])]
+    return "\n".join(lines).strip()
 
 
 def build(meta: dict, platform: str, reciter_tag: str, credit: bool = True, handle: str = "",
@@ -140,11 +156,20 @@ def build(meta: dict, platform: str, reciter_tag: str, credit: bool = True, hand
     Instagram weighs most for reaching non-followers; comments stayed at 0 to 4 per reel) or "comment"."""
     if meta.get("lang") == "ar":
         return build_arabic(meta, platform, reciter_tag, ask=ask)
+    fmt = meta.get("format", "standard")
+    if fmt == "quiz":
+        return build_quiz(meta, platform, reciter_tag, handle)
+    if fmt == "reciters":  # this format lives on comments, so ask for one everywhere
+        ask, ig_ask = True, "comment"
     ref = meta["ref"]
     follow = follow_line(platform, handle)
     ask_line = prompt(meta.get("theme", ""))[2] if ask else ""
+    if fmt == "reciters":
+        ask_line = VOICES_ASK
     surah = plain(meta["surah_en"])
     hook = plain(meta.get("hook") or "")
+    if fmt == "story" and meta.get("story_lines"):
+        hook = plain(" ".join(meta["story_lines"]))
     tr = _short(unbracket(meta.get("translation", "")), 420 if platform in ("instagram", "youtube") else 300).replace('"', "'")
     if tr and not tr.endswith("..."):  # a verse cut mid-sentence ends with a dash or comma in the translation
         tr = re.sub(r"[\s,;:-]+$", "", tr)
@@ -156,6 +181,7 @@ def build(meta: dict, platform: str, reciter_tag: str, credit: bool = True, hand
     theme = THEME_TAGS.get(meta.get("theme", ""))
     if theme:
         tags_extra.append(theme)
+    tags_extra = FORMAT_TAGS.get(fmt, [])[:1] + tags_extra
     seen, tags = set(), []
     base = BASE_IG if platform == "instagram" else BASE_TIKTOK
     pool = base + tags_extra + (ARABIC_TAGS if platform == "instagram" else ARABIC_TAGS[:1])
@@ -167,28 +193,33 @@ def build(meta: dict, platform: str, reciter_tag: str, credit: bool = True, hand
             tags.append("#" + t)
     names = [{"pexels": "Pexels", "mixkit": "Mixkit"}[s] for s in meta.get("sources", [])]
     footage = ("Footage: " + " / ".join(names)) if credit and names else ""
+    if meta.get("ai_visuals"):
+        footage = (footage + "\n" if footage else "") + AI_LINE
+    voices = ""
+    if fmt == "reciters" and meta.get("voice_names"):
+        voices = "  ".join(f"{i}. {plain(n)}" for i, n in enumerate(meta["voice_names"], 1))
     if platform == "instagram":
         # one request only (the comment prompt when it is on), and the words people search for
-        lines = [hook, "", f'"{tr}"', f"Quran recitation: Surah {surah} {ref}", f"Recited by {plain(meta['reciter_en'])}",
+        lines = [hook, "", f'"{tr}"', f"Quran recitation: Surah {surah} {ref}", voices or f"Recited by {plain(meta['reciter_en'])}",
                  "", (SHARE_ASK if ig_ask == "share" else ask_line) or SHARE_ASK, follow, ""]
         if footage:
             lines += [footage, ""]
         lines.append(" ".join(tags[:5]))
     elif platform == "facebook":
-        lines = [hook, "", f'"{tr}"', f"Surah {surah} {ref} - {plain(meta['reciter_en'])}", "",
+        lines = [hook, "", f'"{tr}"', f"Surah {surah} {ref} - {voices or plain(meta['reciter_en'])}", "",
                  *([ask_line] if ask_line else []),
                  "Share it with someone who needs to hear it today.", follow, ""]
         if footage:
             lines += [footage, ""]
         lines.append(" ".join(tags[:6]))
     elif platform == "youtube":
-        lines = [hook, "", f'"{tr}"', f"Surah {surah} {ref} - {plain(meta['reciter_en'])}", "",
+        lines = [hook, "", f'"{tr}"', f"Surah {surah} {ref} - {voices or plain(meta['reciter_en'])}", "",
                  *([ask_line] if ask_line else []), follow, ""]
         if footage:
             lines += [footage, ""]
         lines.append(" ".join(["#shorts"] + tags[:6]))
     else:  # tiktok
-        lines = [hook, "", f'"{tr}"', f"Surah {surah} {ref} | {plain(meta['reciter_en'])}", "",
+        lines = [hook, "", f'"{tr}"', f"Surah {surah} {ref} | {voices or plain(meta['reciter_en'])}", "",
                  *([ask_line] if ask_line else []), follow]
         if footage:
             lines += [footage]
@@ -205,6 +236,9 @@ def youtube_title(meta: dict) -> str:
             if len(title) <= 100:
                 return title
         return surah_ar
+    if meta.get("format") == "quiz":  # never give the answer away in the title
+        title = f"{plain(meta['hook']).rstrip('?')}? | Quran quiz | {plain(meta['reciter_en'])}"
+        return title if len(title) <= 100 else f"{plain(meta['hook']).rstrip('?')}? | Quran quiz"
     hook = plain(meta["hook"]).rstrip(".")
     surah = f"Surah {plain(meta['surah_en'])} {meta['ref']}"
     for title in (f"{hook} | {surah} | {plain(meta['reciter_en'])}", f"{hook} | {surah}"):
