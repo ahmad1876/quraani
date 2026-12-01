@@ -113,9 +113,9 @@
  "instagram_ask": "share",
  "formats": {
   "standard": 2.0,
-  "parable": 0.7,
+  "parable": 1.0,
   "reciters": 0.7,
-  "story": 0.7,
+  "story": 1.0,
   "quiz": 0.5,
   "note": "starting weights for the kind of video in a free slot; the stats and the Gemini research move them from here. 0 switches one off"
  },

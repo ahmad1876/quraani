@@ -246,7 +246,7 @@ def choose(n: int, history: list[dict], rng: random.Random | None = None,
 
 
 # ------------------------------------------------------------------ formats --
-FORMAT_PRIOR = {"standard": 2.0, "parable": 0.7, "reciters": 0.7, "story": 0.7, "quiz": 0.5}
+FORMAT_PRIOR = {"standard": 2.0, "parable": 1.0, "reciters": 0.7, "story": 1.0, "quiz": 0.5}
 FRIDAY = 4  # Monday is 0
 
 
