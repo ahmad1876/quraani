@@ -20,6 +20,7 @@ from pathlib import Path
 INDEX = """<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex">
 <title>media</title><p>Media for scheduled posts.</p>"""
 # no search engines, but Facebook must be able to fetch the videos it is asked to post
+# Instagram fetches each reel with Meta's crawler (facebookexternalhit), so it must stay allowed
 ROBOTS = "User-agent: facebookexternalhit\nAllow: /\n\nUser-agent: *\nDisallow: /\n"
 
 
