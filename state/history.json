@@ -6236,5 +6236,118 @@
     "due": "2026-12-01T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "A",
+  "made": "2026-12-01T05:49:57+02:00",
+  "passage": "23:115-118",
+  "ref": "23:115-116",
+  "reciter": "khalid-aljalil",
+  "duration": 28.17,
+  "clips": [
+   "pexels:20414184",
+   "pexels:12460328"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "live",
+  "footage_theme": "storm",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-02_A_23-115-118_khalid-aljalil.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b0e452b0da1630b29be22b5",
+    "due": "2026-12-02T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b0e452bcf30ce2bf039be46",
+    "due": "2026-12-02T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "B",
+  "made": "2026-12-01T05:49:57+02:00",
+  "passage": "88:8-16",
+  "ref": "88:8-16",
+  "reciter": "yasser-aldosari",
+  "duration": 30.07,
+  "clips": [
+   "pexels:29493735",
+   "pexels:19722431"
+  ],
+  "hook_style": "you",
+  "follow_along": true,
+  "variant": "standard",
+  "footage_theme": "snow",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-02_B_88-8-16_yasser-aldosari.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b0e452ccf30ce2bf039be72",
+    "due": "2026-12-02T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b0e452cd9c179bf354e1921",
+    "due": "2026-12-02T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b0e452d0da1630b29be235b",
+    "due": "2026-12-02T14:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "C",
+  "made": "2026-12-01T05:49:57+02:00",
+  "passage": "14:24-25",
+  "ref": "14:24",
+  "reciter": "maher-almuaiqly",
+  "duration": 26.78,
+  "clips": [
+   "pexels:28615730",
+   "pexels:30070780"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "footage_theme": "tropic",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-02_C_14-24-25_maher-almuaiqly.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b0e452dd9c179bf354e1959",
+    "due": "2026-12-02T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b0e452e48bc0a8b6ed96784",
+    "due": "2026-12-02T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "E",
+  "made": "2026-12-01T05:49:57+02:00",
+  "passage": "33:41-44",
+  "ref": "33:41-44",
+  "reciter": "ahmed-alajmi",
+  "duration": 36.17,
+  "clips": [
+   "pexels:39173400",
+   "pexels:39526815",
+   "pexels:10410026"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "footage_theme": "cloudsea",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-02_E_33-41-44_ahmed-alajmi.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b0e452eea667602cb848ec5",
+    "due": "2026-12-02T04:00:00.000Z"
+   }
+  }
  }
 ]
