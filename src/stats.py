@@ -3,8 +3,8 @@
 Each daily run (scripts/daily.py) calls update():
   1. fetch the stats of posts sent in the last few weeks into state/metrics.json: from Buffer when the
      key has insights:read (paid plans), and for YouTube straight from YouTube when YOUTUBE_API_KEY is set
-     (free; Buffer still gives each post's link with posts:read), and for Instagram straight from Meta when
-     FACEBOOK_PAGE_TOKEN also has instagram_basic (likes) and instagram_manage_insights (views)
+     (free; Buffer still gives each post's link with posts:read). Instagram reels with no numbers take
+     likes read by hand from state/instagram_seed.json
   2. score every video against a typical post of the same age on the same platform
      (0 = typical, +0.7 = about twice the views, -0.7 = about half)
   3. turn the scores into weights per passage theme, reciter and footage mood, pulled
@@ -22,7 +22,6 @@ import math
 from collections import defaultdict
 from statistics import median
 
-import facebook_api
 import youtube
 from common import CATALOG, STATE, config, load_json, save_json
 
@@ -38,8 +37,8 @@ MIN_AGE_H = 44        # posts younger than this don't count toward the weights y
 PRIOR = 3.0           # shrinkage: a factor needs a few posts before it moves far from 1.0
 STRENGTH = 0.8        # weight = exp(STRENGTH * score)
 W_MIN, W_MAX = 0.6, 1.8
-PLATFORM_NAMES = {"youtube": "YouTube", "instagram": "Instagram", "tiktok": "TikTok", "facebook": "Facebook"}
-BUFFER_PLATFORMS = ("youtube", "instagram", "tiktok")  # Facebook posts go out directly, not through Buffer
+PLATFORM_NAMES = {"youtube": "YouTube", "instagram": "Instagram", "tiktok": "TikTok"}
+BUFFER_PLATFORMS = ("youtube", "instagram", "tiktok")
 
 POSTS_QUERY = """query($first: Int, $after: String, $input: PostsInput!) {
   posts(first: $first, after: $after, input: $input) {
@@ -169,14 +168,6 @@ def collect(history: list[dict], chans: dict, gql=None) -> dict:
             _youtube_numbers(store, [pid for pid, (platform, _, _) in wanted.items() if platform == "youtube"])
         except youtube.YouTubeError as e:
             print(f"stats: YouTube numbers skipped this run ({e})", flush=True)
-    if facebook_api.token():
-        try:
-            _instagram_numbers(store, [pid for pid, (platform, _, _) in wanted.items() if platform == "instagram"])
-        except facebook_api.FacebookError as e:
-            print(f"stats: Instagram numbers skipped this run ({str(e)[:300]})", flush=True)
-            if "(#10)" in str(e) or "permission" in str(e).lower() or "(#100)" in str(e):
-                print("stats: to learn from Instagram, give the Page token instagram_basic and "
-                      "instagram_manage_insights (README, Facebook setup, step 6)", flush=True)
     _instagram_seed(store)
     # forget posts that dropped out of the window long ago
     cutoff = now - dt.timedelta(days=60)
@@ -235,37 +226,6 @@ def _instagram_seed(store: dict) -> None:
         code = r["link"].rstrip("/").rsplit("/", 1)[-1]
         if code in seed:
             r["m"], r["source"] = {"likes": seed[code]}, "instagram"
-
-
-def _instagram_numbers(store: dict, pids: list[str]) -> None:
-    """Likes, comments and (with instagram_manage_insights) views of our reels, straight from Meta."""
-    rows = {pid: store[pid] for pid in pids if pid in store and store[pid].get("link")
-            and not store[pid].get("missing")}
-    if not rows:
-        return
-    ig = facebook_api.instagram_account()
-    if not ig:
-        print("stats: no Instagram account is linked to the Facebook Page: Instagram numbers skipped", flush=True)
-        return
-    since = min(_when(r["due"]) for r in rows.values()) - dt.timedelta(days=1)
-    media = facebook_api.instagram_media(ig, since)
-    insights_ok = True
-    found = 0
-    for pid, r in rows.items():
-        code = r["link"].rstrip("/").rsplit("/", 1)[-1]
-        x = media.get(code)
-        if not x:
-            continue
-        m = {k: x[k] for k in ("likes", "comments") if x.get(k) is not None}
-        if insights_ok:
-            try:
-                m.update(facebook_api.instagram_insights(x["id"]))
-            except facebook_api.FacebookError as e:
-                insights_ok = False  # no instagram_manage_insights: likes and comments only
-                print(f"stats: Instagram views not readable, scoring Instagram on likes ({str(e)[:200]})", flush=True)
-        store[pid] = {**r, "m": m, "source": "instagram"}
-        found += 1
-    print(f"stats: Instagram numbers for {found} of {len(rows)} reels", flush=True)
 
 
 # ------------------------------------------------------------------ score --
