@@ -33,7 +33,7 @@ LOOKBACK_DAYS = 30    # videos published in this window
 QUERIES = ["quran recitation", "beautiful quran recitation", "quran shorts", "تلاوة خاشعة", "سورة قرآن"]
 BOOST = 0.4           # the top surah/reciter gets weight 1 + BOOST
 W_MAX = 1.0 + BOOST
-VERSION = 3          # bump when the matching changes: the next run searches again
+VERSION = 4          # bump when the matching changes: the next run searches again
 AL = r"(?:a[lnrstdz]|adh|ash|al)"
 
 
@@ -195,6 +195,18 @@ def leaderboard(since: dt.datetime, rpats: dict, spats: dict) -> dict[str, dict]
 
 
 # ------------------------------------------------------------------- main --
+QURAN_WORDS = re.compile(
+    r"quran|qur'an|qur.an|koran|surah|sura\b|ayah|ayat|tilawa|recitation|reciter|qari|tajweed|tarteel|"
+    r"قرآن|القرآن|قران|سورة|سوره|تلاوة|تلاوه|آية|آيات|ترتيل|تجويد|مصحف", re.I)
+
+
+def is_quran(title: str, description: str, recs: set, surahs: set) -> bool:
+    """A video counts as a Quran Short only if it names a surah or one of our reciters, or says Quran,
+    surah, recitation or the like in its title or description. YouTube's search also returns drama
+    clips (#dialogue) that have nothing to do with the Quran; they are left out of the top list."""
+    return bool(recs or surahs or QURAN_WORDS.search(f"{title} {description}"))
+
+
 def update(force: bool = False) -> str:
     """Search, score and save. Returns a one-line summary for the log."""
     if not youtube.key():
@@ -216,8 +228,12 @@ def update(force: bool = False) -> str:
     count_s: dict[str, int] = defaultdict(int)
     count_r: dict[str, int] = defaultdict(int)
     top = []
+    skipped = 0
     for vid, v in vids.items():
         recs, surahs = credit(v["title"], v["description"], rpats, spats)
+        if not is_quran(v["title"], v["description"], recs, surahs):
+            skipped += 1
+            continue
         for r in recs:
             by_rec[r] += v["views"] / len(recs)
             count_r[r] += 1
@@ -235,7 +251,8 @@ def update(force: bool = False) -> str:
     data = {
         "updated": _now().isoformat(timespec="seconds"),
         "version": VERSION,
-        "videos": len(vids),
+        "videos": len(vids) - skipped,
+        "not_quran": skipped,
         "weights": {"surah": _weights(by_surah), "reciter": rec_weights},
         "leaderboard": board,
         "views": {"surah": {k: round(v) for k, v in by_surah.items()}, "reciter": {k: round(v) for k, v in by_rec.items()}},
@@ -245,7 +262,7 @@ def update(force: bool = False) -> str:
     save_json(TRENDS, data)
     REPORT.write_text(report(data), encoding="utf-8")
     lead = max(board.values(), key=lambda b: b["top10"])["name"] if board else "none"
-    return (f"trends: {len(vids)} popular Quran Shorts read, {len(by_surah)} surahs found, "
+    return (f"trends: {len(vids) - skipped} popular Quran Shorts read ({skipped} other videos left out), {len(by_surah)} surahs found, "
             f"{len(board)} reciters compared (top: {lead}) - see state/trends.md")
 
 
