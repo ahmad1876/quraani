@@ -57,11 +57,22 @@ body{{width:{W}px;height:{H}px;position:relative;overflow:hidden}}
 #hook .orn{{display:flex;align-items:center;justify-content:center;gap:14px;margin:12px 0 0}}
 #hook .orn i{{display:block;height:2px;width:120px;background:linear-gradient(90deg,transparent,#E7CF9A,transparent);opacity:.9}}
 #hook .orn b{{display:block;width:9px;height:9px;transform:rotate(45deg);background:#E7CF9A;box-shadow:0 0 6px rgba(0,0,0,.5)}}
+#story{{position:absolute;left:90px;width:900px;top:150px;text-align:center;direction:ltr;display:none}}
+#story p{{margin:0 0 18px;font-family:'AMB';color:#F2E2BC;line-height:1.22;text-wrap:balance;
+  text-shadow:0 0 22px rgba(0,0,0,.8),0 0 8px rgba(0,0,0,.6),0 2px 6px rgba(0,0,0,.85)}}
+#story p.dim{{visibility:hidden}}
+#title{{position:absolute;left:100px;width:880px;top:0;text-align:center;padding:14px 0 18px;display:none}}
+#title .t{{font-family:'AMB';color:#F2E2BC;line-height:1.25;text-wrap:balance;
+  text-shadow:0 0 20px rgba(0,0,0,.8),0 0 7px rgba(0,0,0,.6),0 2px 6px rgba(0,0,0,.85)}}
+#title .a{{direction:rtl;font-family:'AM';color:#fff;line-height:1.4;margin-top:6px;
+  text-shadow:0 0 18px rgba(0,0,0,.85),0 0 6px rgba(0,0,0,.7),0 2px 5px rgba(0,0,0,.85)}}
+#title .a:empty{{display:none}}
 </style></head><body>
 <div id="hdr"><div class="s">{surah}</div><div class="orn"><i></i><b></b><i></i></div><div class="r">{reciter}</div><div class="re">{reciter_en}</div></div>
 <div id="hook"><div class="t"></div><div class="orn"><i></i><b></b><i></i></div></div>
 <div id="ayah"><div id="ar"></div><div id="en"></div></div><div id="handle">{handle}</div>
 <div id="prompt"><div class="pe"></div><div class="pa"></div></div>
+<div id="story"></div><div id="title"><div class="t"></div><div class="a"></div></div>
 </body></html>"""
 
 # Hook title: largest size (px) at which the line fits in two lines (three for long lines),
@@ -137,6 +148,32 @@ PROMPT_JS = """([en, ar]) => {
 }"""
 
 
+# Story lines at the top: the largest size (px) at which all lines fit STORY_MAX_H; returns the size.
+STORY_MAX_H = 420
+STORY_JS = """([lines, maxPx, minPx, maxH]) => {
+  const box = document.getElementById('story');
+  box.innerHTML = ''; box.style.display = 'block';
+  for (const l of lines) { const p = document.createElement('p'); p.textContent = l; box.appendChild(p); }
+  let s = maxPx;
+  for (;;) {
+    box.querySelectorAll('p').forEach(p => p.style.fontSize = s + 'px');
+    if (box.offsetHeight <= maxH || s <= minPx) break;
+    s -= 2;
+  }
+  return s;
+}"""
+STORY_SHOW_JS = """([k]) => {
+  document.querySelectorAll('#story p').forEach((p, i) => p.classList.toggle('dim', i >= k));
+}"""
+# A short title (quiz question, reciter label...) at a given place: [english, arabic, px, top]
+TITLE_JS = """([en, ar, px, top]) => {
+  const box = document.getElementById('title');
+  box.querySelector('.t').textContent = en; box.querySelector('.a').textContent = ar || '';
+  box.querySelector('.t').style.fontSize = px + 'px'; box.querySelector('.a').style.fontSize = Math.round(px * 0.8) + 'px';
+  box.style.display = 'block'; box.style.top = top + 'px';
+}"""
+
+
 def phrase_html(u: dict) -> str:
     """The Arabic phrase as one span per word (the ayah marker after it, outside the span)."""
     toks = u.get("tokens")
@@ -153,14 +190,19 @@ def phrase_html(u: dict) -> str:
 
 def render(units: list[dict], surah_ar: str, reciter_ar: str, out_dir: Path, handle: str = "",
            english: bool = True, backdrop: float = 0.34, hook: str = "", reciter_en: str = "",
-           prompt: tuple[str, str] | None = None, follow_along: bool = False) -> dict:
+           prompt: tuple[str, str] | None = None, follow_along: bool = False,
+           story: list[str] | None = None, titles: dict | None = None) -> dict:
     """Writes header.png (+handle.png, +hook.png) and unit_XX.png. Returns positions for compositing.
 
     backdrop: darkness of the soft shade behind the text (higher on bright, busy footage).
     hook: short title shown in place of the header for the first seconds (empty = no title).
     reciter_en: the reciter's name in English under the Arabic one (people search for reciters by name).
     prompt: (English, Arabic) request for a comment, shown at the start (None = no prompt).
-    follow_along: also render each word in gold, for units that know when each word is recited."""
+    follow_along: also render each word in gold, for units that know when each word is recited.
+    story: short lines shown one after another at the top (the story format): one PNG per step,
+           step k showing the first k+1 lines.
+    titles: {name: (english, arabic, size_px, top_px)}: extra one-off lines (quiz question, reciter labels,
+           end prompts), each its own PNG, timed by the caller."""
     from playwright.sync_api import sync_playwright
 
     out_dir = Path(out_dir).resolve()
@@ -171,7 +213,7 @@ def render(units: list[dict], surah_ar: str, reciter_ar: str, out_dir: Path, han
                             PT=PROMPT_TOP)
     page_file = out_dir / "overlay.html"
     page_file.write_text(page_html, encoding="utf-8")
-    result = {"units": [], "header": None, "handle": None, "hook": None, "prompt": None}
+    result = {"units": [], "header": None, "handle": None, "hook": None, "prompt": None, "story": [], "titles": {}}
     with sync_playwright() as p:
         browser = p.chromium.launch(args=["--font-render-hinting=none"])
         page = browser.new_page(viewport={"width": W, "height": H}, device_scale_factor=1)
@@ -205,6 +247,26 @@ def render(units: list[dict], surah_ar: str, reciter_ar: str, out_dir: Path, han
             hk.screenshot(path=str(out_dir / "hook.png"), omit_background=True)
             result["hook"] = {"png": str(out_dir / "hook.png"), "x": int(bb["x"]), "y": int(bb["y"])}
             page.evaluate("document.getElementById('hook').style.display='none'")
+        page.evaluate("document.getElementById('hdr').style.visibility='hidden';"
+                      "document.getElementById('handle').style.visibility='hidden'")
+        if story:
+            page.evaluate(STORY_JS, [list(story), 56, 36, STORY_MAX_H])
+            st = page.locator("#story")
+            for k in range(len(story)):
+                page.evaluate(STORY_SHOW_JS, [k + 1])
+                bb = st.bounding_box()
+                png = out_dir / f"story_{k}.png"
+                st.screenshot(path=str(png), omit_background=True)
+                result["story"].append({"png": str(png), "x": int(bb["x"]), "y": int(bb["y"])})
+            page.evaluate("document.getElementById('story').style.display='none'")
+        for name, (en, ar, px, top) in (titles or {}).items():
+            page.evaluate(TITLE_JS, [en, ar, px, top])
+            tl = page.locator("#title")
+            bb = tl.bounding_box()
+            png = out_dir / f"title_{name}.png"
+            tl.screenshot(path=str(png), omit_background=True)
+            result["titles"][name] = {"png": str(png), "x": int(bb["x"]), "y": int(bb["y"])}
+            page.evaluate("document.getElementById('title').style.display='none'")
         page.evaluate("document.getElementById('hdr').style.display='none';document.getElementById('handle').style.display='none'")
         texts = [(phrase_html(u), u.get("en", "") if english else "") for u in units]
         # each phrase fits on its own, but sizes stay within a narrow band per video

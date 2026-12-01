@@ -71,16 +71,18 @@ CREATE = """mutation($input: CreatePostInput!) {
 
 
 def schedule_video(channel: dict, text: str, video_url: str, due_at_utc: str, *,
-                   thumb_ms: int = 1500, youtube_title: str = "") -> dict:
+                   thumb_ms: int = 1500, youtube_title: str = "", ai: bool = False) -> dict:
+    """ai: the video has AI-made pictures (src/ai_visuals.py): each platform's "AI-generated" label is
+    switched on, as YouTube, TikTok and Instagram require for realistic AI visuals."""
     service = channel["service"].lower()
     meta: dict = {}
     if service == "instagram":
-        meta = {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": False}}
+        meta = {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": ai}}
     elif service == "tiktok":
-        meta = {"tiktok": {"isAiGenerated": False}}
+        meta = {"tiktok": {"isAiGenerated": ai}}
     elif service == "youtube":
         meta = {"youtube": {"title": youtube_title or text[:95], "categoryId": "22", "madeForKids": False,
-                            "isAiGenerated": False, "notifySubscribers": True}}
+                            "isAiGenerated": ai, "notifySubscribers": True}}
     inp = {
         "channelId": channel["id"],
         "text": text,
@@ -89,7 +91,7 @@ def schedule_video(channel: dict, text: str, video_url: str, due_at_utc: str, *,
         "dueAt": due_at_utc,
         "assets": [{"video": {"url": video_url, "metadata": {"thumbnailOffset": thumb_ms}}}],
         "metadata": meta,
-        "aiAssisted": False,
+        "aiAssisted": ai,
     }
     res = gql(CREATE, {"input": inp})["createPost"]
     if "post" not in res:

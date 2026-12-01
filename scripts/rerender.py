@@ -80,14 +80,14 @@ def main() -> int:
                 clip_ids = None
             else:
                 others, seed, clip_ids = [], 7, e["clips"]
-            meta = make.make_video(by_id[e["passage"]], e["reciter"], out_dir / name, history=others,
-                                   handle=cfg.get("handle", ""), seed=seed, preset=cfg.get("x264_preset", "medium"),
-                                   english=cfg.get("english", True), clip_ids=clip_ids,
-                                   hook_title=cfg.get("hook_title", True),
-                                   hook_style=e.get("hook_style", "verse"),  # same opening line as its captions
-                                   comment_prompt=cfg.get("comment_prompt_on_screen", False),
-                                   follow_along=cfg.get("follow_along", True),
-                                   lang="ar" if e.get("variant") == "arabic" else "")
+            extra = daily.rerender_extra(e, cfg)
+            if clip_ids:
+                extra["clip_ids"] = clip_ids
+            if args.new_footage and extra["visual"] == "ai":  # new AI pictures would cost the daily allowance
+                extra["visual"] = "stock"
+            meta = daily.render(by_id[e["passage"]], e["reciter"], out_dir / name, others, cfg,
+                                random.Random(seed), e.get("variant", "") if e.get("variant") != "standard" else "",
+                                extra)
             if meta["ref"] != e["ref"]:
                 print(f"  {name}: ayahs changed ({e['ref']} -> {meta['ref']}), keeping the old video", flush=True)
                 (out_dir / name).unlink(missing_ok=True)

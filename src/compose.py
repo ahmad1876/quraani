@@ -163,7 +163,45 @@ def build(clips: list[dict], audio_wav: Path, ov: dict, out_mp4: Path, duration:
     cur = "g"
     hdr = ov["header"]
     hook = ov.get("hook")
-    if hook and duration > HOOK_END + 2:
+    # extra overlays that show for a set time: story lines, the quiz question, reciter labels, end prompts
+    for k, tm in enumerate(ov.get("timed") or []):
+        s, e = max(0.0, tm["start"]), min(duration, tm["end"])
+        if e - s < 0.3:
+            continue
+        fin, fout = tm.get("fade_in", 0.35), tm.get("fade_out", 0.35)
+        args += ["-loop", "1", "-framerate", str(FPS), "-t", f"{e - s:.3f}", "-i", tm["png"]]
+        chain = f"[{idx}:v]format=rgba"
+        if fin and s > 0:
+            chain += f",fade=t=in:st=0:d={fin:.2f}:alpha=1"
+        if fout and e < duration - 0.05:
+            chain += f",fade=t=out:st={max(0.0, e - s - fout):.3f}:d={fout:.2f}:alpha=1"
+        chain += f",setpts=PTS-STARTPTS+{s:.3f}/TB[t{k}]"
+        fl.append(chain)
+        fl.append(f"[{cur}][t{k}]overlay={tm['x']}:{tm['y']}:eof_action=pass[tt{k}]")
+        cur = f"tt{k}"
+        idx += 1
+    if ov.get("header_from") is not None and hdr:
+        # the header comes in late (the story format, or the answer of the surah quiz)
+        h0 = float(ov["header_from"])
+        if hook and duration > HOOK_END + 2:
+            args += ["-loop", "1", "-framerate", str(FPS), "-t", f"{HOOK_END:.2f}", "-i", hook["png"]]
+            fl.append(f"[{idx}:v]format=rgba,fade=t=out:st={HOOK_END - HOOK_FADE:.2f}:d={HOOK_FADE:.2f}:alpha=1[hk]")
+            fl.append(f"[{cur}][hk]overlay={hook['x']}:{hook['y']}:eof_action=pass[k0]")
+            cur = "k0"
+            idx += 1
+        args += ["-loop", "1", "-framerate", str(FPS), "-t", f"{max(0.5, duration - h0 + 0.5):.3f}", "-i", hdr["png"]]
+        fl.append(f"[{idx}:v]format=rgba,fade=t=in:st=0:d={HOOK_FADE:.2f}:alpha=1,setpts=PTS-STARTPTS+{h0:.3f}/TB[hd]")
+        fl.append(f"[{cur}][hd]overlay={hdr['x']}:{hdr['y']}:eof_action=pass[h0]")
+    elif not hdr:  # no fixed header (the quiz, several reciters): the hook alone, the rest is timed
+        if hook and duration > HOOK_END + 2:
+            args += ["-loop", "1", "-framerate", str(FPS), "-t", f"{HOOK_END:.2f}", "-i", hook["png"]]
+            fl.append(f"[{idx}:v]format=rgba,fade=t=out:st={HOOK_END - HOOK_FADE:.2f}:d={HOOK_FADE:.2f}:alpha=1[hk]")
+            fl.append(f"[{cur}][hk]overlay={hook['x']}:{hook['y']}:eof_action=pass[k0]")
+            cur = "k0"
+            idx += 1
+        fl.append(f"[{cur}]null[h0]")
+        idx -= 1  # no input was added for the header
+    elif hook and duration > HOOK_END + 2:
         # hook title first (on the cover and the first seconds), then the surah/reciter header fades in
         args += ["-loop", "1", "-framerate", str(FPS), "-t", f"{HOOK_END:.2f}", "-i", hook["png"]]
         fl.append(f"[{idx}:v]format=rgba,fade=t=out:st={HOOK_END - HOOK_FADE:.2f}:d={HOOK_FADE:.2f}:alpha=1[hk]")

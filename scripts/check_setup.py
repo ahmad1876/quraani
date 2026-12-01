@@ -58,6 +58,41 @@ def main() -> int:
     else:
         print("[--] Facebook Page (optional) - FACEBOOK_PAGE_TOKEN not set: no Facebook Reels. See README.")
 
+    # Gemini (optional: watches the top Quran Shorts each week and checks our videos before posting)
+    import gemini
+    if gemini.key():
+        try:
+            gemini.ask([{"text": "Reply with the word ok."}])
+            report("Gemini API key", True, gemini.model())
+        except Exception as e:
+            report("Gemini API key", False, str(e)[:200])
+    else:
+        print("[--] Gemini API key (optional) - GEMINI_API_KEY not set: no research or review. See README.")
+
+    # Cloudflare Workers AI (optional: free AI background pictures)
+    import ai_visuals
+    if ai_visuals.configured():
+        try:
+            import random
+            p, _ = ai_visuals.clean_image("a calm turquoise lake between snowy peaks", random.randint(1, 10 ** 6))
+            report("Cloudflare Workers AI", True, f"test picture made ({p.stat().st_size // 1024} KB)")
+        except Exception as e:
+            report("Cloudflare Workers AI", False, str(e)[:300])
+    else:
+        print("[--] Cloudflare Workers AI (optional) - CLOUDFLARE_ACCOUNT_ID / CLOUDFLARE_API_TOKEN not set: "
+              "no AI pictures. See README.")
+
+    # NASA footage (cut from NASA's server at render time)
+    try:
+        nasa = [c for c in json.loads((ROOT / "catalog" / "footage.json").read_text(encoding="utf-8"))
+                if c.get("src") == "nasa"]
+        if nasa:
+            req = urllib.request.Request(nasa[0]["url"], headers={"User-Agent": "Mozilla/5.0", "Range": "bytes=0-1023"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                report("NASA footage", r.status in (200, 206), f"{len(nasa)} clips")
+    except Exception as e:
+        report("NASA footage", False, str(e)[:200])
+
     # Footage library
     try:
         lib = json.loads((ROOT / "catalog" / "footage.json").read_text(encoding="utf-8"))

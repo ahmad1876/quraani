@@ -113,5 +113,34 @@
  "surah_gap_days": {
   "1": 3
  },
- "instagram_ask": "share"
+ "instagram_ask": "share",
+ "formats": {
+  "standard": 2.0,
+  "parable": 0.7,
+  "reciters": 0.7,
+  "story": 0.7,
+  "quiz": 0.5,
+  "note": "starting weights for the kind of video in a free slot; the stats and the Gemini research move them from here. 0 switches one off"
+ },
+ "visuals": {
+  "stock": 1.0,
+  "nasa": 1.2,
+  "pattern": 0.8,
+  "ai": 1.0,
+  "note": "starting weights for the background source (stock = Pexels/Mixkit, nasa = public-domain space footage, pattern = Islamic geometric pattern made in code, ai = free Cloudflare pictures, only once its keys are set). 0 switches one off"
+ },
+ "parable_ai": true,
+ "friday_kahf": {
+  "slot": "C",
+  "note": "Fridays: slot C (Instagram/Facebook 08:15, TikTok 12:15) is a Surah Al-Kahf passage"
+ },
+ "ramadan": {
+  "start": "2027-02-08",
+  "days": 30,
+  "slot": "A",
+  "note": "estimated start of Ramadan 1448; correct the date once the moon is sighted. Slot A posts one passage from juz 1 to 30, one a day"
+ },
+ "research": true,
+ "gemini_review": true,
+ "reciters_count": 4
 }
