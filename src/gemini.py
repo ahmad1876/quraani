@@ -19,8 +19,14 @@ API = "https://generativelanguage.googleapis.com"
 DEFAULT_MODEL = "gemini-flash-latest"  # Google's alias for its current Flash model
 
 
+FALLBACK_MODELS = ["gemini-2.5-flash", "gemini-flash-lite-latest"]  # tried in turn when the first is busy
+BUSY = (429, 500, 503, 404)  # over the limit, overloaded, or a model name that no longer exists
+
+
 class GeminiError(RuntimeError):
-    pass
+    def __init__(self, message: str, code: int = 0):
+        super().__init__(message)
+        self.code = code
 
 
 def key() -> str:
@@ -31,21 +37,26 @@ def model() -> str:
     return config().get("gemini_model") or DEFAULT_MODEL
 
 
+def models() -> list[str]:
+    """The model to use first, then the fallbacks (no repeats)."""
+    return list(dict.fromkeys([model()] + FALLBACK_MODELS))
+
+
 def _call(url: str, body: bytes | None = None, headers: dict | None = None, method: str = "POST",
           timeout: int = 300) -> tuple[bytes, dict]:
     req = urllib.request.Request(url, data=body, method=method, headers={"x-goog-api-key": key(), **(headers or {})})
     last = None
-    for attempt in range(4):
+    for attempt in range(3):
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read(), dict(r.headers)
         except urllib.error.HTTPError as e:
             msg = e.read()[:400]
-            if e.code in (429, 500, 503) and attempt < 3:  # busy or over the per-minute limit: wait and retry
-                last = GeminiError(f"HTTP {e.code}: {msg!r}")
-                time.sleep(20 * (attempt + 1))
+            if e.code in (429, 500, 503) and attempt < 2:  # busy or over the per-minute limit: wait and retry
+                last = GeminiError(f"HTTP {e.code}: {msg!r}", e.code)
+                time.sleep(10 * (attempt + 1))
                 continue
-            raise GeminiError(f"HTTP {e.code}: {msg!r}") from None
+            raise GeminiError(f"HTTP {e.code}: {msg!r}", e.code) from None
         except Exception as e:
             last = e
             time.sleep(5 * (attempt + 1))
@@ -58,7 +69,17 @@ def ask(parts: list[dict], schema: dict | None = None, temperature: float = 0.2)
     if schema:
         gen.update(responseMimeType="application/json", responseSchema=schema)
     body = json.dumps({"contents": [{"parts": parts}], "generationConfig": gen}).encode()
-    raw, _ = _call(f"{API}/v1beta/models/{model()}:generateContent", body, {"Content-Type": "application/json"})
+    err = None
+    for name in models():  # Google's models are sometimes overloaded (503): the next one usually answers
+        try:
+            raw, _ = _call(f"{API}/v1beta/models/{name}:generateContent", body, {"Content-Type": "application/json"})
+            break
+        except GeminiError as e:
+            if e.code not in BUSY:
+                raise
+            err = e
+    else:
+        raise err
     data = json.loads(raw)
     try:
         text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])

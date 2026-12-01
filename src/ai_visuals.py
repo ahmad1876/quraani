@@ -85,7 +85,8 @@ def prompts_for(theme: str, n: int, rng: random.Random) -> list[str]:
 
 
 def image(prompt: str, seed: int, dest: Path) -> Path:
-    """One picture from Cloudflare (cached by prompt and seed)."""
+    """One picture from Cloudflare (cached by prompt and seed). The seed only names the cache file unless
+    config "ai_images" has "seed": true: FLUX.1 schnell makes a new picture on every call anyway."""
     dest = Path(dest)
     if dest.exists() and dest.stat().st_size > 0:
         return dest
@@ -93,7 +94,9 @@ def image(prompt: str, seed: int, dest: Path) -> Path:
     model = cfg.get("model", MODEL)
     acc = os.environ["CLOUDFLARE_ACCOUNT_ID"].strip()
     url = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/{model}"
-    body = {"prompt": STYLE + prompt + RULES, "steps": int(cfg.get("steps", 8)), "seed": int(seed)}
+    body = {"prompt": STYLE + prompt + RULES, "steps": int(cfg.get("steps", 8))}
+    if cfg.get("seed"):  # FLUX.1 schnell on Workers AI refuses a seed; other models may take one
+        body["seed"] = int(seed)
     if cfg.get("width") and cfg.get("height"):  # only some models take a size; FLUX.1 schnell makes 1024x1024
         body.update(width=int(cfg["width"]), height=int(cfg["height"]))
     req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST", headers={
