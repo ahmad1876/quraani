@@ -6492,5 +6492,181 @@
     "due": "2026-12-03T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "A",
+  "made": "2026-12-03T00:42:32+02:00",
+  "passage": "19:2-6",
+  "ref": "19:2-6",
+  "reciter": "khalid-aljalil",
+  "duration": 39.64,
+  "clips": [
+   "pattern:hankin:midnight:750008",
+   "pattern:hankin:midnight:669328",
+   "pattern:hankin:midnight:784677"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "live",
+  "format": "standard",
+  "visual": "pattern",
+  "hook": "Make your dua in secret, like Zakariyya did.",
+  "review": {
+   "score": 6,
+   "why": "It features beautiful Quranic recitation with clear Arabic text and English translations, appealing to spiritual viewers."
+  },
+  "footage_theme": "hankin-midnight",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-04_A_19-2-6_khalid-aljalil.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b10a6429016108ad1024d35",
+    "due": "2026-12-04T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b10a6425a3ee983ae255e26",
+    "due": "2026-12-04T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "B",
+  "made": "2026-12-03T00:42:32+02:00",
+  "passage": "2:155-157",
+  "ref": "2:155-157",
+  "reciter": "abdulrahman-alsudais",
+  "duration": 33.7,
+  "clips": [
+   "pexels:39347396",
+   "pexels:38326500",
+   "pexels:28172611"
+  ],
+  "hook_style": "you",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "Going through a loss right now?",
+  "review": {
+   "score": 6,
+   "why": "Peaceful nature scenery paired with Quran recitation creates an engaging and calming atmosphere."
+  },
+  "footage_theme": "lake",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-04_B_2-155-157_abdulrahman-alsudais.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b10a6435a3ee983ae255e73",
+    "due": "2026-12-04T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b10a64437ad1221ca0e5c80",
+    "due": "2026-12-04T14:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "C",
+  "made": "2026-12-03T00:42:32+02:00",
+  "passage": "18:23-24",
+  "ref": "18:23-24",
+  "reciter": "nasser-alqatami",
+  "duration": 25.44,
+  "clips": [
+   "pexels:12219143",
+   "pexels:6291878"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "kahf",
+  "visual": "stock",
+  "hook": "It's Friday. Have you read Surah Al-Kahf today?",
+  "review": {
+   "score": 7,
+   "why": "Serene blossom visuals paired with melodic Quran recitation create a peaceful, compelling reminder for viewers."
+  },
+  "footage_theme": "blossom",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-04_C_18-23-24_nasser-alqatami.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b10a64537ad1221ca0e5cfd",
+    "due": "2026-12-04T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b10a645b5555591eda92124",
+    "due": "2026-12-04T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "E",
+  "made": "2026-12-03T00:42:32+02:00",
+  "passage": "73:1-9",
+  "ref": "73:1-6",
+  "reciter": "raad-alkurdi",
+  "duration": 42.63,
+  "clips": [
+   "nasa:exp65:813",
+   "nasa:exp65:2373",
+   "nasa:exp65:483"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "quiz",
+  "visual": "nasa",
+  "hook": "Can you name this surah?",
+  "review": {
+   "score": 6,
+   "why": "It features calm Quran recitation over beautiful earth and clouds footage, which engages viewers well."
+  },
+  "footage_theme": "earth-from-space",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-04_E_73-1-9_raad-alkurdi.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b10a646b5555591eda925f8",
+    "due": "2026-12-04T04:00:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "L",
+  "made": "2026-12-03T00:42:32+02:00",
+  "passage": "long:55:1-25",
+  "ref": "55:1-25",
+  "reciter": "raad-alkurdi",
+  "duration": 156.53,
+  "clips": [
+   "pattern:hankin:midnight:411076",
+   "pattern:hankin:midnight:971461",
+   "pattern:hankin:midnight:287946",
+   "pattern:hankin:midnight:50241",
+   "pattern:hankin:midnight:770543",
+   "pattern:hankin:midnight:610083",
+   "pattern:hankin:midnight:344523",
+   "pattern:hankin:midnight:17540"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "pattern",
+  "hook": "How many of His favors will you deny?",
+  "review": {
+   "score": 6,
+   "why": "A short, serene Quran recitation video with clear Arabic text and English translation over a geometric background pattern."
+  },
+  "footage_theme": "hankin-midnight",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-04_L_55-1-25_raad-alkurdi.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b10a648b5555591eda9267b",
+    "due": "2026-12-04T18:45:00.000Z"
+   }
+  }
  }
 ]
