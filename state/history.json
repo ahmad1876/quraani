@@ -6349,5 +6349,148 @@
     "due": "2026-12-02T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "A",
+  "made": "2026-12-02T13:47:10+02:00",
+  "passage": "93:1-11",
+  "ref": "93:1-9",
+  "reciter": "mansour-alsalimi",
+  "duration": 41.67,
+  "clips": [
+   "pexels:33638648",
+   "pexels:39336191",
+   "pexels:20414184"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "story",
+  "visual": "stock",
+  "hook": "Feel like Allah has forgotten you?",
+  "story": "s-duha",
+  "review": {
+   "score": 7,
+   "why": "Peaceful nature background with Quran recitation appeals to viewers seeking spiritual content."
+  },
+  "footage_theme": "storm",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-03_A_93-1-11_mansour-alsalimi.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b1008bfc8fd4a300f3835f3",
+    "due": "2026-12-03T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1008c0e982dcd4e47d555c",
+    "due": "2026-12-03T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "B",
+  "made": "2026-12-02T13:47:10+02:00",
+  "passage": "103:1-3",
+  "ref": "103:1-3",
+  "reciter": "mahmoud-alhusary",
+  "duration": 27.68,
+  "clips": [
+   "pexels:31443906",
+   "pexels:37380644"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "quiz",
+  "visual": "stock",
+  "hook": "Can you name this surah?",
+  "review": {
+   "score": 6,
+   "why": "Engaging Quran recitation video with clear subtitles and beautiful imagery, but lacks human element or unique hook."
+  },
+  "footage_theme": "blossom",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-03_B_103-1-3_mahmoud-alhusary.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1008c1e982dcd4e47d5786",
+    "due": "2026-12-03T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b1008c160f4a9e9a544414c",
+    "due": "2026-12-03T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1008c260f4a9e9a54441d7",
+    "due": "2026-12-03T14:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "C",
+  "made": "2026-12-02T13:47:10+02:00",
+  "passage": "1:1-7",
+  "ref": "1:1-4",
+  "reciter": "abdulbasit-mujawwad",
+  "duration": 32.84,
+  "clips": [
+   "pexels:28780239",
+   "pexels:12279775",
+   "pexels:12279774"
+  ],
+  "hook_style": "you",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "Do you feel what you say in every prayer?",
+  "review": {
+   "score": 5,
+   "why": "Peaceful nature background with Quran recitation, no people or music. Calm and reflective atmosphere."
+  },
+  "footage_theme": "cloudsea",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-03_C_1-1-7_abdulbasit-mujawwad.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1008c460f4a9e9a54444ae",
+    "due": "2026-12-03T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b1008c5ac2425ed993c2717",
+    "due": "2026-12-03T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "E",
+  "made": "2026-12-02T13:47:10+02:00",
+  "passage": "29:57-58",
+  "ref": "29:57-58",
+  "reciter": "khalifa-altunaiji",
+  "duration": 30.88,
+  "clips": [
+   "pexels:27977624",
+   "pexels:39408073"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "Every soul will taste death, then to Us you will be returned.",
+  "review": {
+   "score": 6,
+   "why": "Atmospheric mountain scenery and a powerful opening verse engage spiritual audiences, though the slow pacing may lose general viewers."
+  },
+  "footage_theme": "fog",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-03_E_29-57-58_khalifa-altunaiji.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1008c6e982dcd4e47d5aa1",
+    "due": "2026-12-03T04:00:00.000Z"
+   }
+  }
  }
 ]
