@@ -232,7 +232,12 @@ def youtube_title(meta: dict) -> str:
         return title if len(title) <= 100 else f"{plain(meta['hook']).rstrip('?')}? | Quran quiz"
     hook = plain(meta["hook"]).rstrip(".")
     surah = f"Surah {plain(meta['surah_en'])} {meta['ref']}"
-    for title in (f"{hook} | {surah} | {plain(meta['reciter_en'])}", f"{hook} | {surah}"):
+    # the surah's Arabic name too: many who watch Quran Shorts search and read in Arabic, and the title
+    # is one of the few things that tells YouTube which viewers a new Short is for
+    ar = f" (سورة {meta['surah_ar']})" if meta.get("surah_ar") else ""
+    reciter = plain(meta["reciter_en"])
+    for title in (f"{hook} | {surah}{ar} | {reciter}", f"{hook} | {surah} | {reciter}", f"{hook} | {surah}{ar}",
+                  f"{hook} | {surah}"):
         if len(title) <= 100:
             return title
     return hook[:100].rsplit(" ", 1)[0]

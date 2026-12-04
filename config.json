@@ -122,9 +122,9 @@
  "visuals": {
   "stock": 1.0,
   "nasa": 1.2,
-  "pattern": 0.8,
+  "pattern": 0.3,
   "ai": 1.0,
-  "note": "starting weights for the background source (stock = Pexels/Mixkit, nasa = public-domain space footage, pattern = Islamic geometric pattern made in code, ai = free Cloudflare pictures, only once its keys are set). 0 switches one off"
+  "note": "starting weights for the background source (stock = Pexels/Mixkit, nasa = public-domain space footage, pattern = Islamic geometric pattern made in code, ai = free Cloudflare pictures, only once its keys are set). 0 switches one off. pattern 0.8 -> 0.3 (December 2026): one dark, slow design for the whole video, the opposite of the moving first second that Shorts need"
  },
  "parable_ai": true,
  "friday_kahf": {

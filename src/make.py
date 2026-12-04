@@ -92,6 +92,23 @@ def visual_of(clip_ids: list[str]) -> str:
     return {"pattern": "pattern", "ai": "ai", "nasa": "nasa"}.get(first, "stock")
 
 
+def clip_count(dur: float, visual: str, long: bool = False) -> int:
+    """How many background shots a video gets. December 2026: a new shot about every 5 seconds, on the
+    reciter's phrase changes (compose.plan_cuts). It was one shot per 12.5 s, so a viewer saw the same
+    calm picture for up to 15 s, while the Quran Shorts that break out change picture every few seconds
+    (state/playbook.md: something happens on screen in all of them). NASA clips are cut from NASA's
+    server at render time, so they change a little less often; the pattern is one moving design."""
+    if long:
+        return max(2, min(14, round(dur / 12)))
+    if visual == "pattern":
+        return max(1, min(4, round(dur / 12.5)))
+    if visual == "nasa":
+        return max(2, min(6, round(dur / 7)))
+    if visual == "ai":
+        return max(2, min(7, round(dur / 6)))
+    return max(2, min(9, round(dur / 5)))
+
+
 def pick_background(n, min_len, history, seed, local_footage, visual, theme, scenes):
     """Clips from the chosen source; if that source fails (no Cloudflare key, NASA's server slow),
     fall back to the stock library so the video is still made. Returns (clips, source used)."""
@@ -175,7 +192,7 @@ def make_video(passage: dict, reciter_key: str, out_mp4: Path, *, history: list 
     final_wav, dur, units, (a, b) = cut_audio(passage, reciter_key, work, span, english)
 
     # 3) background: stock footage, NASA, a generated pattern or AI pictures (never people or animals)
-    n = max(1, min(8, round(dur / 20))) if passage.get("long") else max(1, min(4, round(dur / 12.5)))
+    n = clip_count(dur, visual, long=bool(passage.get("long")))
     if clip_ids:  # re-render with the same footage as before
         clips = footage.clips_by_ids(clip_ids)
         visual = visual_of(clip_ids)
@@ -203,8 +220,8 @@ def make_video(passage: dict, reciter_key: str, out_mp4: Path, *, history: list 
     titles = {}
     reveal = max(HOOK_END_S + 3.0, dur - QUIZ_REVEAL)
     if fmt == "quiz":
-        titles = {"q": (QUIZ_QUESTION, QUIZ_QUESTION_AR, 50, 300),
-                  "a": (f"Surah {chap['name_en']}", "سورة " + chap["name_ar"], 60, 290)}
+        titles = {"q": (QUIZ_QUESTION, QUIZ_QUESTION_AR, 60, 280),
+                  "a": (f"Surah {chap['name_en']}", "سورة " + chap["name_ar"], 72, 270)}
     ov = overlay.render(units, "سورة " + chap["name_ar"], rec["name_ar"], work / "ov", handle=handle,
                         english=english, backdrop=backdrop,
                         hook=("" if fmt == "story" and story else hook) if hook_title else "",
@@ -315,7 +332,7 @@ def make_reciters_video(passage: dict, voices: list[tuple], out_mp4: Path, *, hi
     from common import run
     run(args)
 
-    nclips = max(2, min(4, round(dur / 12.5)))
+    nclips = clip_count(dur, visual)
     if clip_ids:
         clips, visual = footage.clips_by_ids(clip_ids), visual_of(clip_ids)
     else:
@@ -332,7 +349,7 @@ def make_reciters_video(passage: dict, voices: list[tuple], out_mp4: Path, *, hi
                             handle=handle if i == 0 else "", english=english, backdrop=backdrop,
                             hook=RECITERS_HOOK.format(n=n) if i == 0 else "",
                             reciter_en=f"{i + 1} / {n}  {name_en}", follow_along=follow_along,
-                            titles={"ask": (RECITERS_ASK[0], RECITERS_ASK[1], 42, overlay.PROMPT_TOP)} if i == n - 1 else None)
+                            titles={"ask": (RECITERS_ASK[0], RECITERS_ASK[1], 46, overlay.PROMPT_TOP)} if i == n - 1 else None)
         for u in ov["units"]:
             u["start"] += off
             u["end"] += off
