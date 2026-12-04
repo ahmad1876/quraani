@@ -2,8 +2,9 @@
 day, no card needed; FLUX.1 schnell uses about 100 a picture, so about 100 pictures a day).
 
 Each picture becomes a moving clip here: a slow camera push and drift, drawn with sub-pixel
-precision so it glides instead of stepping. A video uses 3 or 4 pictures in order, so a parable can
-be told scene by scene (a seed, a shoot, seven ears of grain).
+precision so it glides instead of stepping. A video uses 2 to 7 pictures in order (a new one about
+every 6 s, make.clip_count), so a parable can be told scene by scene (a seed, a shoot, seven ears of
+grain).
 
 Rules, the same as for the stock footage: no people, no animals, no faces, no writing, no symbols.
 They are written into every prompt, and every picture goes through the same person and animal

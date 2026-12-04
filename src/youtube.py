@@ -52,21 +52,46 @@ def video_id(link: str | None) -> str | None:
 
 
 def stats(ids: list[str]) -> dict[str, dict]:
-    """{video_id: {'views', 'likes', 'comments', 'title', 'published', 'channel'}} for public videos."""
+    """{video_id: {'views', 'likes', 'comments', 'title', 'published', 'channel', ...}} for public videos.
+    Also what limits who can see a video (stats.py reports it): 'blocked' = the number of countries
+    where it is blocked (a copyright claim can do this), 'allowed_only' = it plays only in that many
+    countries, 'kids' = set as made for kids (no comments, no notifications), 'age_limit', and
+    'privacy'/'upload' as YouTube gives them. A private, deleted or removed video is not in the answer.
+    The same 1 unit per 50 videos as before: the extra parts cost nothing more."""
     out: dict[str, dict] = {}
     ids = list(dict.fromkeys(i for i in ids if i))
     for i in range(0, len(ids), 50):
-        data = get("videos", part="statistics,snippet", id=",".join(ids[i:i + 50]), maxResults=50)
+        data = get("videos", part="statistics,snippet,status,contentDetails", id=",".join(ids[i:i + 50]),
+                   maxResults=50)
         for v in data.get("items") or []:
             s, sn = v.get("statistics") or {}, v.get("snippet") or {}
+            st, cd = v.get("status") or {}, v.get("contentDetails") or {}
+            rr = cd.get("regionRestriction") or {}
             out[v["id"]] = {
                 "views": int(s.get("viewCount", 0)),
                 "likes": int(s["likeCount"]) if s.get("likeCount") is not None else None,
                 "comments": int(s["commentCount"]) if s.get("commentCount") is not None else None,
                 "title": sn.get("title", ""), "description": sn.get("description", ""),
                 "published": sn.get("publishedAt"), "channel": sn.get("channelTitle", ""),
+                "channel_id": sn.get("channelId", ""),
+                "privacy": st.get("privacyStatus", ""), "upload": st.get("uploadStatus", ""),
+                "kids": bool(st.get("madeForKids")),
+                "age_limit": (cd.get("contentRating") or {}).get("ytRating") == "ytAgeRestricted",
+                "blocked": len(rr.get("blocked") or []),
+                "allowed_only": len(rr["allowed"]) if isinstance(rr.get("allowed"), list) else None,
             }
     return out
+
+
+def channel_stats(channel_id: str) -> dict:
+    """{'subscribers', 'views', 'videos', 'kids'} of a channel (1 unit). subscribers is None when hidden."""
+    items = get("channels", part="statistics,status", id=channel_id).get("items") or []
+    if not items:
+        return {}
+    s, st = items[0].get("statistics") or {}, items[0].get("status") or {}
+    subs = None if s.get("hiddenSubscriberCount") or s.get("subscriberCount") is None else int(s["subscriberCount"])
+    return {"subscribers": subs, "views": int(s.get("viewCount", 0)), "videos": int(s.get("videoCount", 0)),
+            "kids": bool(st.get("madeForKids"))}
 
 
 def uploads(channel: str, limit: int = 150) -> list[tuple[str, dt.datetime]]:

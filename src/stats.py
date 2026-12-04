@@ -29,6 +29,7 @@ METRICS = STATE / "metrics.json"
 WEIGHTS = STATE / "stats_weights.json"
 REPORT = STATE / "stats.md"
 IG_SEED = STATE / "instagram_seed.json"  # likes read once by hand from Meta, for reels with no numbers yet
+CHANNEL = STATE / "channel.json"  # the YouTube channel's subscribers and views, one row a day
 
 WINDOW_DAYS = 21      # fetch posts sent in this window
 REFRESH_HOURS = 20    # re-fetch a post's stats at most this often
@@ -49,6 +50,8 @@ POSTS_QUERY = """query($first: Int, $after: String, $input: PostsInput!) {
 # Without insights:read (Buffer Free) asking for metrics fails, so ask only for the link
 POSTS_QUERY_LITE = POSTS_QUERY.replace(" metricsUpdatedAt metrics { type value }", "")
 MATCH_HOURS = 3       # a YouTube upload this close to a post's send time is that post
+BREAKOUT_VIEWS = 1500  # a Short with more views than this got past YouTube's first test audience
+CHECK_HOURS = 12      # a post this old that Buffer has not sent, or YouTube does not show, is reported
 
 
 def _now() -> dt.datetime:
@@ -142,8 +145,8 @@ def collect(history: list[dict], chans: dict, gql=None) -> dict:
             if not n:
                 old = store.get(pid, {})
                 store[pid] = {**old, "platform": platform, "due": due.isoformat(), "date": h.get("date"),
-                              "slot": h.get("slot"), "fetched": now.isoformat(timespec="seconds"),
-                              "missing": old.get("missing", 0) + 1}
+                              "slot": h.get("slot"), "passage": h.get("passage"), "reciter": h.get("reciter"),
+                              "fetched": now.isoformat(timespec="seconds"), "missing": old.get("missing", 0) + 1}
                 continue
             m = {x["type"]: x["value"] for x in (n.get("metrics") or []) if x.get("type") is not None}
             old = store.get(pid, {})
@@ -200,21 +203,48 @@ def _youtube_numbers(store: dict, pids: list[str]) -> None:
                 vid[pid] = min(near)[1]
                 taken.add(vid[pid])
     nums = youtube.stats([v for v in vid.values() if v])
+    checked = _now().isoformat(timespec="seconds")
     for pid, v in vid.items():
         n = nums.get(v or "")
         if not n:
+            if v:  # YouTube does not show it to the public: private, deleted, removed or still processing
+                store[pid] = {**store[pid], "video": v, "link": f"https://youtube.com/shorts/{v}",
+                              "yt": {"public": False, "checked": checked}}
             continue
         m = {"views": n["views"]}
         if n["likes"] is not None:
             m["likes"] = n["likes"]
         if n["comments"] is not None:
             m["comments"] = n["comments"]
-        store[pid] = {**store[pid], "video": v, "link": f"https://youtube.com/shorts/{v}", "m": m, "source": "youtube"}
+        # what limits who sees the Short (only the ones that are set are kept)
+        yt = {"public": n.get("privacy", "public") in ("public", ""), "checked": checked}
+        for k in ("privacy", "upload", "kids", "age_limit", "blocked", "allowed_only"):
+            if n.get(k) not in (None, False, 0, "", "public", "processed"):
+                yt[k] = n[k]
+        store[pid] = {**store[pid], "video": v, "link": f"https://youtube.com/shorts/{v}", "m": m, "source": "youtube",
+                      "yt": yt}
+    _channel_numbers(next((n.get("channel_id") for n in nums.values() if n.get("channel_id")), ""))
     missing = [pid for pid, v in vid.items() if not v]
     if missing:
         print(f"stats: {len(missing)} YouTube post(s) without a link from Buffer"
               + ("" if channel else ' - set "youtube_channel" in config.json (e.g. "@yourhandle") to find them'),
               flush=True)
+
+
+def _channel_numbers(channel_id: str) -> None:
+    """One row a day in state/channel.json: subscribers, channel views and videos (to see growth)."""
+    if not channel_id:
+        return
+    try:
+        c = youtube.channel_stats(channel_id)
+    except Exception as e:
+        print(f"stats: channel numbers skipped ({str(e)[:200]})", flush=True)
+        return
+    if not c:
+        return
+    rows = [r for r in (load_json(CHANNEL, []) or []) if r.get("date") != f"{_now():%Y-%m-%d}"]
+    rows.append({"date": f"{_now():%Y-%m-%d}", **c})
+    save_json(CHANNEL, rows[-400:])
 
 
 def _instagram_seed(store: dict) -> None:
@@ -374,6 +404,7 @@ def report(post_scores: dict, table: dict, store: dict, now: dt.datetime | None 
         views = f"{median(vs):.0f} | {sum(vs):.0f}" if vs else "(likes only) | -"
         lines.append(f"| {PLATFORM_NAMES[platform]} | {len(rows)} | {counted} | {views} | "
                      f"{sum(_likes(r['m']) for r in rows):.0f} |")
+    lines += youtube_checks(store, now)
     names = {"theme": "Passage themes", "reciter": "Reciters", "mood": "Footage moods",
              "format": "Kinds of video (formats)", "visual": "Background sources",
              "hook": "Opening line test (since it started)", "kind": "Live and Arabic-only tests (since they started)"}
@@ -419,6 +450,82 @@ def report(post_scores: dict, table: dict, store: dict, now: dt.datetime | None 
             lines.append(f"| {PLATFORM_NAMES[r['platform']]} | {r.get('date')} | {r.get('passage')} | {r.get('reciter')} | "
                          f"{r.get('mood')} | {r['views']:.0f} | {_fmt(r['score'])} |")
     return "\n".join(lines) + "\n"
+
+
+def youtube_checks(store: dict, now: dt.datetime | None = None) -> list[str]:
+    """Report lines: the channel's growth, how many Shorts got past YouTube's first test each week, and
+    every post that YouTube limits or that Buffer did not send. These are the first things to look at
+    when the views drop: a blocked, private or "made for kids" Short gets few or no views whatever
+    its content, and a post Buffer did not send gets none."""
+    now = now or _now()
+    from zoneinfo import ZoneInfo
+    sa = ZoneInfo("Africa/Johannesburg")
+    out = ["", "## YouTube checks", ""]
+    chan = load_json(CHANNEL, []) or []
+    if chan:
+        last = chan[-1]
+        week = next((r for r in reversed(chan) if r["date"] <= f"{now - dt.timedelta(days=7):%Y-%m-%d}"), None)
+        subs = last.get("subscribers")
+        grow = ""
+        if week and subs is not None and week.get("subscribers") is not None:
+            grow = f" ({subs - week['subscribers']:+d} in 7 days)"
+        out.append(f"Channel on {last['date']}: {subs if subs is not None else 'hidden'} subscribers{grow}, "
+                   f"{last.get('views', 0)} views in all, {last.get('videos', 0)} videos."
+                   + (" **The channel is set as made for kids: Shorts get no comments and no notifications.**"
+                      if last.get("kids") else ""))
+        out.append("")
+    # Shorts past the first test, by the week they were posted (only Shorts 2 days old or more)
+    weeks: dict[str, list[float]] = defaultdict(list)
+    for r in store.values():
+        due = _when(r.get("due"))
+        if r.get("platform") != "youtube" or r.get("source") != "youtube" or not due:
+            continue
+        if str(r.get("passage", "")).startswith("long:") or due > now - dt.timedelta(hours=MIN_AGE_H):
+            continue
+        v = _views(r.get("m") or {})
+        if v is not None:
+            d = due.astimezone(sa).date()
+            weeks[f"{d - dt.timedelta(days=d.weekday())}"].append(v)
+    if weeks:
+        out += [f"Shorts that got past YouTube's first test (more than {BREAKOUT_VIEWS} views), by the week they "
+                "were posted:", "", "| Week from | Shorts | Median views | Best | Past the first test |",
+                "|---|---|---|---|---|"]
+        for w in sorted(weeks)[-8:]:
+            vs = weeks[w]
+            past = sum(1 for v in vs if v > BREAKOUT_VIEWS)
+            out.append(f"| {w} | {len(vs)} | {median(vs):.0f} | {max(vs):.0f} | {past} ({100 * past / len(vs):.0f}%) |")
+        out.append("")
+    # every post that YouTube limits, or that Buffer did not send
+    problems = []
+    for r in sorted(store.values(), key=lambda r: r.get("due") or ""):
+        due = _when(r.get("due"))
+        if not due or due > now - dt.timedelta(hours=CHECK_HOURS) or due < now - dt.timedelta(days=WINDOW_DAYS):
+            continue
+        yt, why = r.get("yt") or {}, []
+        if r.get("missing"):
+            why.append("Buffer did not post it (it failed, or it was deleted in Buffer)")
+        if yt and not yt.get("public", True):
+            why.append(f"not public on YouTube ({yt.get('privacy') or 'private, removed or deleted'})")
+        if yt.get("upload") in ("rejected", "failed", "deleted"):
+            why.append(f"upload {yt['upload']}")
+        if yt.get("blocked"):
+            why.append(f"blocked in {yt['blocked']} countries (look for a copyright claim in YouTube Studio)")
+        if yt.get("allowed_only") is not None:
+            why.append(f"plays in only {yt['allowed_only']} countries")
+        if yt.get("kids"):
+            why.append("set as made for kids")
+        if yt.get("age_limit"):
+            why.append("age-restricted")
+        if why:
+            problems.append(f"| {PLATFORM_NAMES.get(r.get('platform'), r.get('platform'))} | {r.get('date')} | "
+                            f"{r.get('passage') or '-'} | {r.get('reciter') or '-'} | {'; '.join(why)} | "
+                            f"{r.get('link') or ''} |")
+    if problems:
+        out += [f"Posts of the last {WINDOW_DAYS} days that did not go out, or that YouTube limits:", "",
+                "| Platform | Date | Passage | Reciter | Problem | Link |", "|---|---|---|---|---|---|"] + problems
+    else:
+        out.append(f"No post of the last {WINDOW_DAYS} days is missing, blocked, private or set as made for kids.")
+    return out
 
 
 # ------------------------------------------------------------------- main --

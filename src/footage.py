@@ -48,7 +48,7 @@ def _history_ids(history: list[dict]) -> set[str]:
 
 
 VISUALS = ("stock", "nasa", "pattern", "ai")
-VISUAL_PRIOR = {"stock": 1.0, "nasa": 1.2, "pattern": 0.8, "ai": 1.0}
+VISUAL_PRIOR = {"stock": 1.0, "nasa": 1.2, "pattern": 0.3, "ai": 1.0}
 SOURCES = {"stock": ("pexels", "mixkit"), "nasa": ("nasa",)}
 
 

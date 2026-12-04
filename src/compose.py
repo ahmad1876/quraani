@@ -10,7 +10,11 @@ from PIL import Image
 from common import CACHE, run
 
 W, H, FPS = 1080, 1920, 30
-XF = 0.8  # crossfade between background clips
+XF = 0.4  # crossfade between background clips (December 2026: 0.8 s; shots now change about every 5 s)
+# The first shot opens a little zoomed in and eases back to full frame, so the first second of the
+# video moves: on a feed of Shorts a still first frame reads as a photo and is swiped past.
+REVEAL_S, REVEAL_ZOOM = 1.4, 0.12
+MIN_SHOT = 2.8  # no background shot is shorter than this (s)
 HOOK_END = 3.2   # the hook title is on screen until here (s), then the header takes its place
 HOOK_FADE = 0.5
 PROMPT_IN, PROMPT_OUT = 0.6, 6.5  # the comment prompt fades in and out at these times (s)
@@ -94,6 +98,17 @@ def text_shade(clip_paths: list[str]) -> float:
     return 0.28 if bright > 0.55 else 0.18
 
 
+def reveal_filter(seconds: float = REVEAL_S, zoom: float = REVEAL_ZOOM) -> str:
+    """A zoom from (1 + zoom)x to 1x over the first `seconds`, eased out (fast, then slow). The
+    perspective filter samples between pixels, so the move is smooth (zoompan steps by whole pixels and
+    shakes). After `seconds` the frame is the full picture."""
+    z = f"({1 + zoom:.3f}-{zoom:.3f}*(1-pow(1-min(1,on/{FPS}/{seconds:.2f}),3)))"
+    lo_x, hi_x = f"W/2-W/(2*{z})", f"W/2+W/(2*{z})"
+    lo_y, hi_y = f"H/2-H/(2*{z})", f"H/2+H/(2*{z})"
+    return (f"perspective=x0='{lo_x}':y0='{lo_y}':x1='{hi_x}':y1='{lo_y}':x2='{lo_x}':y2='{hi_y}':"
+            f"x3='{hi_x}':y3='{hi_y}':interpolation=linear:eval=frame")
+
+
 def tone(luma: float) -> str:
     """Per-clip tone so dark night/forest clips are lifted and bright skies are calmed."""
     if luma < 0.16:
@@ -114,10 +129,13 @@ def plan_cuts(duration: float, unit_starts: list[float], n: int) -> list[float]:
     cuts, last = [], 0.0
     for k in range(1, n):
         target = duration * k / n
-        cands = [s for s in unit_starts if last + 4 < s < duration - 4]
+        cands = [s for s in unit_starts if last + MIN_SHOT < s < duration - MIN_SHOT]
         c = min(cands, key=lambda s: abs(s - target)) if cands else target
         if abs(c - target) > duration / (2 * n):
             c = target
+        hi = duration - MIN_SHOT * (n - k)  # room for the shots still to come
+        if last + MIN_SHOT <= hi:
+            c = min(max(c, last + MIN_SHOT), hi)
         cuts.append(c)
         last = c
     edges = [0.0] + cuts + [duration]
@@ -144,10 +162,11 @@ def build(clips: list[dict], audio_wav: Path, ov: dict, out_mp4: Path, duration:
         span = need / speed
         start = 0.0 if loop or src - span <= 0.3 else rng.uniform(0, max(0.0, src - span - 0.2))
         args += ["-i", c["path"]]
+        reveal = f"{reveal_filter()}," if i == 0 and s > REVEAL_S + 0.5 else ""
         fl.append(
             f"[{i}:v]trim=start={start:.3f}:duration={span:.3f},setpts=(PTS-STARTPTS)*{speed:.4f},"
             f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},fps={FPS},setsar=1,"
-            f"{tone(clip_luma(c['path']))},format=yuv420p[b{i}]"
+            f"{reveal}{tone(clip_luma(c['path']))},format=yuv420p[b{i}]"
         )
     n = len(clips)
     last = "b0"
