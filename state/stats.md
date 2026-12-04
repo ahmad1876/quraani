@@ -1,4 +1,4 @@
-# Quraani stats (updated 2026-12-04 22:58 SA time)
+# Quraani stats (updated 2026-12-04 23:29 SA time)
 
 Score = views (and a little likes) compared with a typical post of the same age on the same platform. 0 is typical, +0.7 is about twice the views, -0.7 about half. Posts count once they are 2 days old.
 
@@ -55,7 +55,7 @@ Posts of the last 21 days that did not go out, or that YouTube limits:
 
 | | Videos | Score | Weight now |
 |---|---|---|---|
-| recorded live in the mosque | 7 | +0.04 | 1.02 |
+| recorded live in the mosque | 7 | +0.03 | 1.02 |
 | Arabic only (no English) | 3 | -0.01 | 0.99 |
 | standard video | 26 | -0.10 | 0.93 |
 
