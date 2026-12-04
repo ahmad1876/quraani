@@ -1,10 +1,4 @@
 {
- "2026-11-03": {
-  "A": "95:1-7|nasser-alqatami",
-  "B": "14:40-41|saud-alshuraim",
-  "C": "94:1-8|abdulrahman-alsudais",
-  "E": "71:10-11|abdulbasit-mujawwad"
- },
  "2026-11-04": {
   "A": "21:89|maher-almuaiqly",
   "B": "50:16-20|fares-abbad",
@@ -193,5 +187,11 @@
   "C": "18:23-24|nasser-alqatami",
   "E": "73:1-6|raad-alkurdi",
   "L": "55:1-25|raad-alkurdi"
+ },
+ "2026-12-05": {
+  "A": "82:6-12|ahmed-alajmi",
+  "B": "18:1-4|minshawi",
+  "C": "2:45-46|abdulbasit-murattal",
+  "E": "12:86|mansour-alsalimi"
  }
 }

@@ -1,4 +1,4 @@
-# Quraani stats (updated 2026-12-03 17:51 SA time)
+# Quraani stats (updated 2026-12-04 03:59 SA time)
 
 Score = views (and a little likes) compared with a typical post of the same age on the same platform. 0 is typical, +0.7 is about twice the views, -0.7 about half. Posts count once they are 2 days old.
 
@@ -6,26 +6,26 @@ Score = views (and a little likes) compared with a typical post of the same age 
 
 | Platform | Posts with stats | Counted | Median views | Total views | Total likes |
 |---|---|---|---|---|---|
-| YouTube | 121 | 118 | 923 | 102785 | 11633 |
+| YouTube | 121 | 117 | 922 | 101965 | 11524 |
 | Instagram | 74 | 74 | (likes only) | - | 7686 |
 
 ## Kinds of video (formats)
 
 | | Videos | Score | Weight now |
 |---|---|---|---|
-| standard | 151 | +0.02 | 1.02 |
+| standard | 150 | +0.02 | 1.02 |
 
 ## Background sources
 
 | | Videos | Score | Weight now |
 |---|---|---|---|
-| stock | 151 | +0.02 | 1.02 |
+| stock | 150 | +0.02 | 1.02 |
 
 ## Live and Arabic-only tests (since they started)
 
 | | Videos | Score | Weight now |
 |---|---|---|---|
-| recorded live in the mosque | 6 | +0.17 | 1.09 |
+| recorded live in the mosque | 6 | +0.16 | 1.09 |
 | Arabic only (no English) | 3 | -0.08 | 0.97 |
 | standard video | 25 | -0.12 | 0.92 |
 
@@ -55,21 +55,21 @@ Score = views (and a little likes) compared with a typical post of the same age 
 | mercy | 2 | +0.25 | 1.08 |
 | hope | 11 | +0.10 | 1.06 |
 | rahman | 3 | +0.14 | 1.06 |
-| yasin | 5 | +0.06 | 1.03 |
-| healing | 2 | +0.05 | 1.01 |
+| yasin | 5 | +0.05 | 1.02 |
+| healing | 2 | +0.05 | 1.02 |
 | reminder | 11 | +0.02 | 1.01 |
 | sabr | 5 | +0.02 | 1.01 |
-| mulk | 5 | +0.01 | 1.00 |
+| mulk | 4 | +0.00 | 1.00 |
 | names | 1 | +0.00 | 1.00 |
+| dhikr | 4 | -0.03 | 0.98 |
 | tawheed | 4 | -0.05 | 0.98 |
-| dhikr | 4 | -0.06 | 0.97 |
 | salah | 2 | -0.22 | 0.93 |
 | tawakkul | 7 | -0.14 | 0.93 |
 | nasr | 2 | -0.25 | 0.92 |
 | dua | 18 | -0.13 | 0.92 |
 | character | 1 | -0.50 | 0.91 |
-| kahf | 3 | -0.28 | 0.89 |
-| guidance | 2 | -0.35 | 0.89 |
+| kahf | 3 | -0.28 | 0.90 |
+| guidance | 2 | -0.36 | 0.89 |
 | taha | 2 | -0.41 | 0.88 |
 | trust | 3 | -0.50 | 0.82 |
 | shukr | 3 | -1.03 | 0.66 |
@@ -87,18 +87,18 @@ Score = views (and a little likes) compared with a typical post of the same age 
 | abu-bakr-alshatri | 1 | +0.63 | 1.14 |
 | abdulrahman-alsudais | 10 | +0.20 | 1.13 |
 | abdullah-aljuhany | 11 | +0.17 | 1.11 |
-| mishary-alafasy | 9 | +0.14 | 1.09 |
+| mishary-alafasy | 9 | +0.14 | 1.08 |
 | bandar-baleela | 2 | +0.17 | 1.06 |
-| haitham-aldukhain | 3 | +0.10 | 1.04 |
+| haitham-aldukhain | 3 | +0.09 | 1.04 |
 | saud-alshuraim | 5 | +0.07 | 1.03 |
 | abdullah-almousa | 1 | +0.16 | 1.03 |
+| abdulbasit-murattal | 10 | +0.05 | 1.03 |
 | idris-abkar | 5 | +0.06 | 1.03 |
-| abdulbasit-murattal | 10 | +0.04 | 1.03 |
-| yasser-aldosari | 13 | -0.02 | 0.99 |
+| yasser-aldosari | 13 | -0.02 | 0.98 |
 | ahmed-alajmi | 2 | -0.09 | 0.97 |
 | abdulrahman-alossi | 3 | -0.20 | 0.92 |
 | ahmad-alnufais | 5 | -0.17 | 0.92 |
-| maher-almuaiqly | 17 | -0.13 | 0.92 |
+| maher-almuaiqly | 16 | -0.14 | 0.91 |
 | fares-abbad | 9 | -0.16 | 0.91 |
 | abdulbasit-mujawwad | 7 | -0.22 | 0.89 |
 | raad-alkurdi | 4 | -0.33 | 0.86 |
@@ -112,24 +112,24 @@ Score = views (and a little likes) compared with a typical post of the same age 
 |---|---|---|---|
 | sunset | 10 | +0.42 | 1.29 |
 | forest | 5 | +0.44 | 1.25 |
+| fog | 10 | +0.32 | 1.21 |
 | night | 5 | +0.38 | 1.21 |
 | canyon | 3 | +0.46 | 1.20 |
-| coast | 6 | +0.34 | 1.20 |
-| fog | 11 | +0.29 | 1.20 |
+| coast | 6 | +0.35 | 1.20 |
 | storm | 5 | +0.29 | 1.15 |
 | lake | 12 | +0.15 | 1.10 |
 | hills | 3 | +0.22 | 1.09 |
 | golden | 8 | +0.12 | 1.07 |
-| cloudsea | 12 | +0.04 | 1.03 |
-| blossom | 4 | +0.03 | 1.02 |
+| cloudsea | 12 | +0.05 | 1.03 |
+| blossom | 4 | +0.03 | 1.01 |
 | sunrise | 6 | -0.01 | 1.00 |
 | ocean | 8 | -0.09 | 0.95 |
-| snow | 6 | -0.19 | 0.91 |
+| snow | 6 | -0.19 | 0.90 |
 | tropic | 7 | -0.21 | 0.89 |
 | autumn | 6 | -0.24 | 0.88 |
 | water | 12 | -0.26 | 0.84 |
 | glacier | 7 | -0.30 | 0.84 |
-| desert | 10 | -0.29 | 0.84 |
+| desert | 10 | -0.29 | 0.83 |
 | mountains | 5 | -0.81 | 0.67 |
 
 ## Posting times (SA time)
@@ -140,8 +140,8 @@ Score = views (and a little likes) compared with a typical post of the same age 
 | Instagram | 13:15 | 24 | -0.17 |
 | Instagram | 19:45 | 25 | +0.38 |
 | YouTube | 06:00 | 9 | -0.14 |
-| YouTube | 16:15 | 51 | -0.01 |
-| YouTube | 19:45 | 56 | +0.03 |
+| YouTube | 16:15 | 51 | -0.00 |
+| YouTube | 19:45 | 55 | +0.03 |
 | YouTube | 21:45 | 2 | -0.09 |
 
 ## Best and weakest posts
@@ -149,10 +149,10 @@ Score = views (and a little likes) compared with a typical post of the same age 
 | Platform | Date | Passage | Reciter | Mood | Views | Score |
 |---|---|---|---|---|---|---|
 | Instagram | 2026-11-06 | long:2:255-257 | nasser-alqatami | forest | 345 | +2.34 |
-| YouTube | 2026-11-30 | 94:1-8 | yasser-aldosari | fog | 1071 | +1.27 |
+| YouTube | 2026-11-30 | 94:1-8 | yasser-aldosari | fog | 1071 | +1.25 |
 | Instagram | 2026-11-26 | 9:40 | saud-alshuraim | sunset | 231 | +1.23 |
 | Instagram | 2026-11-28 | 95:1-8 | maher-almuaiqly | canyon | 227 | +1.22 |
 | Instagram | 2026-11-14 | 6:162-163 | abdullah-aljuhany | desert | 224 | +1.20 |
 | YouTube | 2026-10-30 | 18:46 | yasser-aldosari | autumn | 15 | -3.74 |
 | YouTube | 2026-11-05 | 16:18 | yasser-aldosari | mountains | 14 | -3.82 |
-| YouTube | 2026-11-05 | 2:286 | saud-alshuraim | desert | 9 | -4.30 |
+| YouTube | 2026-11-05 | 2:286 | saud-alshuraim | desert | 9 | -4.29 |

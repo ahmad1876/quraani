@@ -6668,5 +6668,153 @@
     "due": "2026-12-04T18:45:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "A",
+  "made": "2026-12-04T03:59:26+02:00",
+  "passage": "82:6-12",
+  "ref": "82:6-12",
+  "reciter": "ahmed-alajmi",
+  "duration": 36.34,
+  "clips": [
+   "ai:1d13cef9eac8bc90",
+   "ai:088bf91eee6cfc2a",
+   "ai:ff1336a8f155c1f3"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "ai",
+  "hook": "O mankind, what has deceived you about your Lord, the Most Generous?",
+  "ai_visuals": true,
+  "review": {
+   "score": 7,
+   "why": "The video features peaceful scenery and Quran recitation, which engages viewers well."
+  },
+  "footage_theme": "reminder",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-05_A_82-6-12_ahmed-alajmi.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b12259f87adb08dd0b7bf32",
+    "due": "2026-12-05T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b12259fa1170022f5b1d1ab",
+    "due": "2026-12-05T17:45:00.000Z"
+   }
+  },
+  "remake_of": "2026-11-15_C"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "B",
+  "made": "2026-12-04T03:59:26+02:00",
+  "passage": "18:1-5",
+  "ref": "18:1-4",
+  "reciter": "minshawi",
+  "duration": 43.54,
+  "clips": [
+   "ai:8d1e69aa5eb644be",
+   "ai:ddc46685d5c2e29b",
+   "ai:2f39ddf8c59559cb"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "quiz",
+  "visual": "ai",
+  "hook": "Can you name this surah?",
+  "ai_visuals": true,
+  "review": {
+   "score": 6,
+   "why": "The video features Quranic recitation with nature background footage and interactive text."
+  },
+  "footage_theme": "kahf",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-05_B_18-1-5_minshawi.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1225a02171fcbd6b00ff02",
+    "due": "2026-12-05T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b1225a0bc85def9b19d7695",
+    "due": "2026-12-05T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1225a0a1170022f5b1d214",
+    "due": "2026-12-05T14:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "C",
+  "made": "2026-12-04T03:59:26+02:00",
+  "passage": "2:45-46",
+  "ref": "2:45-46",
+  "reciter": "abdulbasit-murattal",
+  "duration": 26.7,
+  "clips": [
+   "ai:956b8fb30b073a87",
+   "ai:14bbf7258b2b6b64"
+  ],
+  "hook_style": "you",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "ai",
+  "hook": "Overwhelmed? This is where to turn.",
+  "ai_visuals": true,
+  "review": {
+   "score": 6,
+   "why": "A relatable hook paired with peaceful Quran recitation and majestic landscape visuals encourages viewers to pause and listen."
+  },
+  "footage_theme": "sabr",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-05_C_2-45-46_abdulbasit-murattal.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1225a1a1170022f5b1d23f",
+    "due": "2026-12-05T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b1225a15d26d3b54cf78e3f",
+    "due": "2026-12-05T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "E",
+  "made": "2026-12-04T03:59:26+02:00",
+  "passage": "12:86-87",
+  "ref": "12:86",
+  "reciter": "mansour-alsalimi",
+  "duration": 33.94,
+  "clips": [
+   "pexels:19098826",
+   "pexels:5076787",
+   "pexels:28874226"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "story",
+  "visual": "stock",
+  "hook": "Carrying a sadness no one sees?",
+  "story": "s-grief",
+  "review": {
+   "score": 6,
+   "why": "This soothing Quran recitation video with beautiful scenery can captivate viewers and encourage them to watch until the end."
+  },
+  "footage_theme": "golden",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-05_E_12-86-87_mansour-alsalimi.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1225a22171fcbd6b00ff89",
+    "due": "2026-12-05T04:00:00.000Z"
+   }
+  }
  }
 ]

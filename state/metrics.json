@@ -1,54 +1,4 @@
 {
- "6ac222648dc991c73c738593": {
-  "platform": "instagram",
-  "due": "2026-10-04T17:45:00+00:00",
-  "date": "2026-10-04",
-  "slot": "A",
-  "passage": "67:1-5",
-  "theme": "mulk",
-  "reciter": "maher-almuaiqly",
-  "mood": "fog",
-  "duration": 27.64,
-  "link": "https://www.instagram.com/reel/DeFM3J2DkVx/",
-  "video": null,
-  "fetched": "2026-10-19T19:20:18+00:00",
-  "m": {}
- },
- "6ac22885814d657011eddaf8": {
-  "platform": "youtube",
-  "due": "2026-10-04T17:45:00+00:00",
-  "date": "2026-10-04",
-  "slot": "A",
-  "passage": "67:1-5",
-  "theme": "mulk",
-  "reciter": "maher-almuaiqly",
-  "mood": "fog",
-  "duration": 27.64,
-  "link": "https://youtube.com/shorts/5fzZVxgidgc",
-  "video": "5fzZVxgidgc",
-  "fetched": "2026-10-19T19:20:18+00:00",
-  "m": {
-   "views": 942,
-   "likes": 110,
-   "comments": 0
-  },
-  "source": "youtube"
- },
- "6ac22265ad7fd83bc51a37cc": {
-  "platform": "tiktok",
-  "due": "2026-10-04T18:45:00+00:00",
-  "date": "2026-10-04",
-  "slot": "B",
-  "passage": "3:190-194",
-  "theme": "reflection",
-  "reciter": "saad-alghamdi",
-  "mood": "water",
-  "duration": 36.14,
-  "link": "https://www.tiktok.com/@calmquraan.daily/video/7692885480672693556?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-  "video": null,
-  "fetched": "2026-10-19T19:20:18+00:00",
-  "m": {}
- },
  "6ac222655829d2489a0e9245": {
   "platform": "tiktok",
   "due": "2026-10-05T05:15:00+00:00",
@@ -9314,7 +9264,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-02T22:42:33+00:00",
+  "fetched": "2026-12-04T01:59:26+00:00",
   "m": {}
  },
  "6b0d482e3810c4125b829c9c": {
@@ -9337,9 +9287,9 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-02T22:42:33+00:00",
+  "fetched": "2026-12-04T01:59:26+00:00",
   "m": {
-   "views": 376,
+   "views": 441,
    "likes": 40,
    "comments": 0
   }
@@ -9522,10 +9472,11 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-02T22:42:33+00:00",
+  "fetched": "2026-12-04T01:59:26+00:00",
   "m": {}
  },
  "6b0e452bcf30ce2bf039be46": {
+  "source": "youtube",
   "platform": "youtube",
   "due": "2026-12-02T17:45:00+00:00",
   "date": "2026-12-02",
@@ -9544,13 +9495,12 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-02T22:42:33+00:00",
+  "fetched": "2026-12-04T01:59:26+00:00",
   "m": {
-   "views": 3,
-   "likes": 0,
+   "views": 40,
+   "likes": 1,
    "comments": 0
-  },
-  "source": "youtube"
+  }
  },
  "6b0e452ccf30ce2bf039be72": {
   "platform": "tiktok",
@@ -9571,10 +9521,11 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-02T22:42:33+00:00",
+  "fetched": "2026-12-04T01:59:26+00:00",
   "m": {}
  },
  "6b0e452d0da1630b29be235b": {
+  "source": "youtube",
   "platform": "youtube",
   "due": "2026-12-02T14:15:00+00:00",
   "date": "2026-12-02",
@@ -9593,13 +9544,12 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-02T22:42:33+00:00",
+  "fetched": "2026-12-04T01:59:26+00:00",
   "m": {
-   "views": 4,
+   "views": 19,
    "likes": 0,
    "comments": 0
-  },
-  "source": "youtube"
+  }
  },
  "6b1008c160f4a9e9a544414c": {
   "platform": "instagram",
@@ -9714,6 +9664,77 @@
   "visual": "stock",
   "review_score": 6,
   "fetched": "2026-12-03T15:51:38+00:00",
+  "m": {}
+ },
+ "6b1008bfc8fd4a300f3835f3": {
+  "platform": "instagram",
+  "due": "2026-12-03T17:45:00+00:00",
+  "date": "2026-12-03",
+  "slot": "A",
+  "passage": "93:1-11",
+  "theme": "hope",
+  "reciter": "mansour-alsalimi",
+  "mood": "storm",
+  "duration": 41.67,
+  "link": "https://www.instagram.com/reel/DgfsngOBD3N/",
+  "video": null,
+  "hook_style": "you",
+  "follow_along": false,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "story",
+  "visual": "stock",
+  "review_score": 7,
+  "fetched": "2026-12-04T01:59:26+00:00",
+  "m": {}
+ },
+ "6b1008c0e982dcd4e47d555c": {
+  "platform": "youtube",
+  "due": "2026-12-03T17:45:00+00:00",
+  "date": "2026-12-03",
+  "slot": "A",
+  "passage": "93:1-11",
+  "theme": "hope",
+  "reciter": "mansour-alsalimi",
+  "mood": "storm",
+  "duration": 41.67,
+  "link": "https://youtube.com/shorts/F7zYk7EnT8Y",
+  "video": "F7zYk7EnT8Y",
+  "hook_style": "you",
+  "follow_along": false,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "story",
+  "visual": "stock",
+  "review_score": 7,
+  "fetched": "2026-12-04T01:59:26+00:00",
+  "m": {
+   "views": 5,
+   "likes": 0,
+   "comments": 0
+  },
+  "source": "youtube"
+ },
+ "6b1008c1e982dcd4e47d5786": {
+  "platform": "tiktok",
+  "due": "2026-12-03T18:45:00+00:00",
+  "date": "2026-12-03",
+  "slot": "B",
+  "passage": "103:1-3",
+  "theme": "reminder",
+  "reciter": "mahmoud-alhusary",
+  "mood": "blossom",
+  "duration": 27.68,
+  "link": "https://tiktok.com/@calmquraan.daily/video/7715150788955278613",
+  "video": null,
+  "hook_style": "verse",
+  "follow_along": true,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "quiz",
+  "visual": "stock",
+  "review_score": 6,
+  "fetched": "2026-12-04T01:59:26+00:00",
   "m": {}
  }
 }
