@@ -6816,5 +6816,164 @@
     "due": "2026-12-05T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "A",
+  "made": "2026-12-05T11:00:40+02:00",
+  "passage": "1:1-7",
+  "ref": "1:1-7",
+  "reciter": "khalid-aljalil",
+  "duration": 36.74,
+  "clips": [
+   "ai:6bfdba01b0137410",
+   "ai:57a8d7e6a7b5a83c",
+   "ai:67fec960144c6c31",
+   "ai:5480620bb7cbdeb6",
+   "ai:50efba97b47c66a2",
+   "ai:5526611e1f0c5df4"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "live",
+  "format": "standard",
+  "visual": "ai",
+  "hook": "Do you feel what you say in every prayer?",
+  "ai_visuals": true,
+  "review": {
+   "score": 7,
+   "why": "A thoughtful opening question paired with serene nature visuals and emotional recitation keeps viewers engaged."
+  },
+  "footage_theme": "fatiha",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-06_A_1-1-7_khalid-aljalil.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b13d579440ea314297ae969",
+    "due": "2026-12-06T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b13d579791eaf0af26c44c5",
+    "due": "2026-12-06T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "B",
+  "made": "2026-12-05T11:00:40+02:00",
+  "passage": "30:21",
+  "ref": "30:21",
+  "reciter": "haitham-aldukhain",
+  "duration": 29.34,
+  "clips": [
+   "pexels:17416256",
+   "pexels:24801119",
+   "pexels:29045880",
+   "pexels:39565091",
+   "pexels:39350738",
+   "pexels:36906465"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "He placed between you love and mercy.",
+  "review": {
+   "score": 7,
+   "why": "Beautiful sunset nature footage combined with soothing Quran recitation and clean typography captivates viewers seeking spiritual reflections."
+  },
+  "footage_theme": "sunset",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-06_B_30-21_haitham-aldukhain.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b13d57a553e4aa09c06eeaa",
+    "due": "2026-12-06T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b13d57a7dfe7571aa46c5ad",
+    "due": "2026-12-06T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b13d57beaa13026b6585749",
+    "due": "2026-12-06T14:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "C",
+  "made": "2026-12-05T11:00:40+02:00",
+  "passage": "89:27-30",
+  "ref": "89:27-30",
+  "reciter": "abdulbasit-mujawwad",
+  "duration": 43.6,
+  "clips": [
+   "pexels:29393167",
+   "pexels:36024624",
+   "pexels:28903401",
+   "pexels:31226084",
+   "pexels:10931206",
+   "pexels:29792651",
+   "pexels:30762716",
+   "pexels:39367069",
+   "pexels:38649337"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "O reassured soul, return to your Lord, well-pleased and pleasing.",
+  "review": {
+   "score": 7,
+   "why": "A captivating hook and iconic, deeply emotional recitation by Abdul Basit over serene misty forest visuals will engage viewers."
+  },
+  "footage_theme": "forest",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-06_C_89-27-30_abdulbasit-mujawwad.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b13d57b553e4aa09c06eef7",
+    "due": "2026-12-06T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b13d57beaa13026b658577a",
+    "due": "2026-12-06T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "E",
+  "made": "2026-12-05T11:00:40+02:00",
+  "passage": "30:48-50",
+  "ref": "30:48",
+  "reciter": "ahmad-alnufais",
+  "duration": 36.03,
+  "clips": [
+   "ai:9b7067fc49a513b0",
+   "ai:5d00a76bcc0b0835",
+   "ai:899494fb9d24c430",
+   "ai:ee373ec99c808913"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "parable",
+  "visual": "ai",
+  "hook": "Look at the marks of Allah's mercy: the earth alive after death.",
+  "ai_visuals": true,
+  "review": {
+   "score": 8,
+   "why": "A soothing Quran recitation matched beautifully with cinematic nature scenes that reflect the verses about rain and growth."
+  },
+  "footage_theme": "mercy",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-06_E_30-48-50_ahmad-alnufais.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b13d57c553e4aa09c06f02c",
+    "due": "2026-12-06T04:00:00.000Z"
+   }
+  }
  }
 ]

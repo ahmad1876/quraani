@@ -1,12 +1,4 @@
 {
- "6ac222668dc991c73c738623": {
-  "platform": "tiktok",
-  "due": "2026-10-06T05:15:00+00:00",
-  "date": "2026-10-06",
-  "slot": "A",
-  "fetched": "2026-10-12T21:44:21+00:00",
-  "missing": 3
- },
  "6ac22267ad7fd83bc51a3813": {
   "platform": "instagram",
   "due": "2026-10-06T17:45:00+00:00",
@@ -104,24 +96,6 @@
   "slot": "C",
   "fetched": "2026-10-12T21:44:21+00:00",
   "missing": 3
- },
- "6ac387b532f9ebfdb1cdbbcf": {
-  "platform": "instagram",
-  "due": "2026-10-06T06:15:00+00:00",
-  "date": "2026-10-06",
-  "slot": "C",
-  "passage": "18:10",
-  "theme": "dua",
-  "reciter": "mansour-alsalimi",
-  "mood": "cloudsea",
-  "duration": 14.37,
-  "link": "https://www.instagram.com/reel/DeJHfExjLJy/",
-  "video": null,
-  "hook_style": null,
-  "follow_along": null,
-  "remake_of": null,
-  "fetched": "2026-10-20T17:58:30+00:00",
-  "m": {}
  },
  "6ac34befca1380ada84bc044": {
   "platform": "tiktok",
@@ -9238,7 +9212,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-04T01:59:26+00:00",
+  "fetched": "2026-12-05T09:00:40+00:00",
   "m": {}
  },
  "6b0d482e3810c4125b829c9c": {
@@ -9261,11 +9235,15 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-04T01:59:26+00:00",
+  "fetched": "2026-12-05T09:00:40+00:00",
   "m": {
-   "views": 441,
+   "views": 461,
    "likes": 40,
    "comments": 0
+  },
+  "yt": {
+   "public": true,
+   "checked": "2026-12-05T09:00:41+00:00"
   }
  },
  "6b0d482c49e9d725ccd76755": {
@@ -9450,7 +9428,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-04T01:59:26+00:00",
+  "fetched": "2026-12-05T09:00:40+00:00",
   "m": {}
  },
  "6b0e452bcf30ce2bf039be46": {
@@ -9473,11 +9451,15 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-04T01:59:26+00:00",
+  "fetched": "2026-12-05T09:00:40+00:00",
   "m": {
-   "views": 40,
+   "views": 55,
    "likes": 1,
    "comments": 0
+  },
+  "yt": {
+   "public": true,
+   "checked": "2026-12-05T09:00:41+00:00"
   }
  },
  "6b0e452ccf30ce2bf039be72": {
@@ -9499,7 +9481,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-04T01:59:26+00:00",
+  "fetched": "2026-12-05T09:00:40+00:00",
   "m": {}
  },
  "6b0e452d0da1630b29be235b": {
@@ -9522,11 +9504,15 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-04T01:59:26+00:00",
+  "fetched": "2026-12-05T09:00:40+00:00",
   "m": {
-   "views": 19,
+   "views": 29,
    "likes": 0,
    "comments": 0
+  },
+  "yt": {
+   "public": true,
+   "checked": "2026-12-05T09:00:41+00:00"
   }
  },
  "6b1008c160f4a9e9a544414c": {
@@ -9667,10 +9653,11 @@
   "format": "story",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-04T01:59:26+00:00",
+  "fetched": "2026-12-05T09:00:40+00:00",
   "m": {}
  },
  "6b1008c0e982dcd4e47d555c": {
+  "source": "youtube",
   "platform": "youtube",
   "due": "2026-12-03T17:45:00+00:00",
   "date": "2026-12-03",
@@ -9689,13 +9676,16 @@
   "format": "story",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-04T01:59:26+00:00",
+  "fetched": "2026-12-05T09:00:40+00:00",
   "m": {
-   "views": 5,
-   "likes": 0,
+   "views": 29,
+   "likes": 1,
    "comments": 0
   },
-  "source": "youtube"
+  "yt": {
+   "public": true,
+   "checked": "2026-12-05T09:00:41+00:00"
+  }
  },
  "6b1008c1e982dcd4e47d5786": {
   "platform": "tiktok",
@@ -9716,7 +9706,7 @@
   "format": "quiz",
   "visual": "stock",
   "review_score": 6,
-  "fetched": "2026-12-04T01:59:26+00:00",
+  "fetched": "2026-12-05T09:00:40+00:00",
   "m": {}
  },
  "6b10a6429016108ad1024d35": {
@@ -9911,6 +9901,50 @@
   "visual": "pattern",
   "review_score": 6,
   "fetched": "2026-12-04T20:58:06+00:00",
+  "m": {}
+ },
+ "6b1225a15d26d3b54cf78e3f": {
+  "platform": "instagram",
+  "due": "2026-12-05T06:15:00+00:00",
+  "date": "2026-12-05",
+  "slot": "C",
+  "passage": "2:45-46",
+  "theme": "sabr",
+  "reciter": "abdulbasit-murattal",
+  "mood": "sabr",
+  "duration": 26.7,
+  "link": "https://www.instagram.com/reel/DgjnLi6htUo/",
+  "video": null,
+  "hook_style": "you",
+  "follow_along": true,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "ai",
+  "review_score": 6,
+  "fetched": "2026-12-05T09:00:40+00:00",
+  "m": {}
+ },
+ "6b1225a22171fcbd6b00ff89": {
+  "platform": "tiktok",
+  "due": "2026-12-05T04:00:00+00:00",
+  "date": "2026-12-05",
+  "slot": "E",
+  "passage": "12:86-87",
+  "theme": "grief",
+  "reciter": "mansour-alsalimi",
+  "mood": "golden",
+  "duration": 33.94,
+  "link": "https://tiktok.com/@calmquraan.daily/video/7715664979688541448",
+  "video": null,
+  "hook_style": "you",
+  "follow_along": false,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "story",
+  "visual": "stock",
+  "review_score": 6,
+  "fetched": "2026-12-05T09:00:40+00:00",
   "m": {}
  }
 }
