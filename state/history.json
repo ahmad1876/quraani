@@ -6975,5 +6975,171 @@
     "due": "2026-12-06T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "A",
+  "made": "2026-12-06T10:50:59+02:00",
+  "passage": "50:16",
+  "ref": "50:16",
+  "reciter": "fares-abbad",
+  "duration": 36.48,
+  "clips": [
+   "pexels:34802046",
+   "pexels:31117953",
+   "pexels:35466391",
+   "pexels:30025721",
+   "pexels:36674796",
+   "pexels:28615722",
+   "pexels:28483365"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "reciters",
+  "visual": "stock",
+  "hook": "Same ayah. 3 voices. Which one is yours?",
+  "voices": [
+   "fares-abbad",
+   "abdulrahman-alsudais",
+   "abdullah-aljuhany"
+  ],
+  "voice_names": [
+   "Fares Abbad",
+   "Abdul Rahman Al-Sudais",
+   "Abdullah Al-Juhany"
+  ],
+  "review": {
+   "score": 7,
+   "why": "The interactive comparison format paired with soothing Quran recitation and scenic drone footage encourages viewers to listen through all three reciters."
+  },
+  "footage_theme": "coast",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-07_A_50-16_fares-abbad.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b1525a2b4760ec00e6292b6",
+    "due": "2026-12-07T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1525a31c202fc1dc6ec5d5",
+    "due": "2026-12-07T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "B",
+  "made": "2026-12-06T10:50:59+02:00",
+  "passage": "2:261",
+  "ref": "2:261",
+  "reciter": "nasser-alqatami",
+  "duration": 30.03,
+  "clips": [
+   "ai:3299a12d4ae42ebd",
+   "ai:19ec0187156dce9d",
+   "ai:dc6ecae78a3eed52"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "parable",
+  "visual": "ai",
+  "hook": "What if one good deed grew seven hundred times?",
+  "ai_visuals": true,
+  "review": {
+   "score": 7,
+   "why": "An intriguing hook question paired with matching high-quality wheat visuals and clear typography creates a peaceful, engaging video."
+  },
+  "footage_theme": "reflection",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-07_B_2-261_nasser-alqatami.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1525a31835e1e9e932c977",
+    "due": "2026-12-07T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b1525a4917a597feba5e302",
+    "due": "2026-12-07T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1525a46f7991d6c52cf46f",
+    "due": "2026-12-07T14:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "C",
+  "made": "2026-12-06T10:50:59+02:00",
+  "passage": "55:46-55",
+  "ref": "55:46-53",
+  "reciter": "abu-bakr-alshatri",
+  "duration": 43.47,
+  "clips": [
+   "ai:6af8eb8a1367e41e",
+   "ai:b058f0824933f7df",
+   "ai:d4fcbe41c4bad396",
+   "ai:f169ba3ed4b26269",
+   "ai:c14925118c6d4071",
+   "ai:b99a53c31835afad",
+   "ai:53dea31d585f454b"
+  ],
+  "hook_style": "you",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "ai",
+  "hook": "Fear standing before Him? Two gardens await.",
+  "ai_visuals": true,
+  "review": {
+   "score": 7,
+   "why": "A compelling hook question paired with serene scenic landscapes and a soothing recitation of Surah Ar-Rahman encourages viewers to keep watching."
+  },
+  "footage_theme": "jannah",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-07_C_55-46-55_abu-bakr-alshatri.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1525a58f3fff7d72d7a634",
+    "due": "2026-12-07T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b1525a5b4760ec00e629463",
+    "due": "2026-12-07T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "E",
+  "made": "2026-12-06T10:50:59+02:00",
+  "passage": "13:17",
+  "ref": "13:17",
+  "reciter": "saud-alshuraim",
+  "duration": 37.3,
+  "clips": [
+   "ai:3b41c9cd9aa150f5",
+   "ai:c31b5e84185b456f",
+   "ai:71b1b94e37b962d0",
+   "ai:908474db1d72967d"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "parable",
+  "visual": "ai",
+  "hook": "The foam passes away. What benefits people remains.",
+  "ai_visuals": true,
+  "review": {
+   "score": 6,
+   "why": "Peaceful recitation paired with clean, synchronized typography and fitting nature visuals that resonate well with its target audience."
+  },
+  "footage_theme": "reflection",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-07_E_13-17_saud-alshuraim.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1525a61c202fc1dc6ec745",
+    "due": "2026-12-07T04:00:00.000Z"
+   }
+  }
  }
 ]
