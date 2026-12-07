@@ -7141,5 +7141,163 @@
     "due": "2026-12-07T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "A",
+  "made": "2026-12-07T11:49:10+02:00",
+  "passage": "36:55-58",
+  "ref": "36:55-58",
+  "reciter": "salah-albudair",
+  "duration": 40.07,
+  "clips": [
+   "nasa:exp65:1473",
+   "nasa:exp65:1623",
+   "nasa:exp65:1173",
+   "nasa:exp65:1871",
+   "nasa:exp65:846",
+   "nasa:exp65:2463"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "live",
+  "format": "standard",
+  "visual": "nasa",
+  "hook": "The people of Paradise, busy in joy.",
+  "review": {
+   "score": 6,
+   "why": "Peaceful Quran recitation over space imagery makes for a calming and visually appealing short video, likely to hold attention of Islamic audiences."
+  },
+  "footage_theme": "earth-from-space",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-08_A_36-55-58_salah-albudair.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b1686313697a9e66e16b5d6",
+    "due": "2026-12-08T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b168632433ac411a8952069",
+    "due": "2026-12-08T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "B",
+  "made": "2026-12-07T11:49:10+02:00",
+  "passage": "36:1-12",
+  "ref": "36:1-7",
+  "reciter": "yasser-aldosari",
+  "duration": 40.94,
+  "clips": [
+   "nasa:exp65:1983",
+   "nasa:exp65:2104",
+   "nasa:exp65:1653",
+   "nasa:exp65:2591",
+   "nasa:exp65:2531",
+   "nasa:exp65:2313"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "quiz",
+  "visual": "nasa",
+  "hook": "Can you name this surah?",
+  "review": {
+   "score": 6,
+   "why": "A short Quran recitation with text and space background designed to engage viewers. No people, animals, or music present."
+  },
+  "footage_theme": "night-from-space",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-08_B_36-1-12_yasser-aldosari.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b16863312d9c240cd3bdcb9",
+    "due": "2026-12-08T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b16863312d9c240cd3bdceb",
+    "due": "2026-12-08T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b168633f1d9b08dfa10113c",
+    "due": "2026-12-08T14:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "C",
+  "made": "2026-12-07T11:49:10+02:00",
+  "passage": "20:1-8",
+  "ref": "20:1-6",
+  "reciter": "minshawi",
+  "duration": 40.74,
+  "clips": [
+   "nasa:exp65:940",
+   "nasa:exp65:1923",
+   "nasa:exp65:1593",
+   "nasa:exp65:2836",
+   "nasa:exp65:1293",
+   "nasa:exp65:521"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "quiz",
+  "visual": "nasa",
+  "hook": "Can you name this surah?",
+  "review": {
+   "score": 6,
+   "why": "The video features beautiful recitation and space imagery with English translation text, which engages viewers interested in religious content."
+  },
+  "footage_theme": "aurora",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-08_C_20-1-8_minshawi.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b16863440cf23ed6e1ae6ab",
+    "due": "2026-12-08T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b168635433ac411a8952183",
+    "due": "2026-12-08T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "E",
+  "made": "2026-12-07T11:49:10+02:00",
+  "passage": "67:12-15",
+  "ref": "67:12-14",
+  "reciter": "ahmad-alnufais",
+  "duration": 38.88,
+  "clips": [
+   "pexels:35059420",
+   "pexels:35587187",
+   "pexels:29549013",
+   "mixkit:4283",
+   "pexels:29493733",
+   "pexels:35355229",
+   "pexels:10455135",
+   "pexels:30976907"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "Those who fear their Lord unseen will have forgiveness and great reward.",
+  "review": {
+   "score": 6,
+   "why": "It features beautiful, calming Quran recitation and cinematic nature drone footage, but lacks people or dynamic movement, resulting in a moderate scroll-stop score."
+  },
+  "footage_theme": "snow",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-08_E_67-12-15_ahmad-alnufais.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1686363697a9e66e16b7e7",
+    "due": "2026-12-08T04:00:00.000Z"
+   }
+  }
  }
 ]
