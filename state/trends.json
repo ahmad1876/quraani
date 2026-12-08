@@ -1,71 +1,75 @@
 {
- "updated": "2026-12-01T17:24:03+00:00",
+ "updated": "2026-12-08T11:51:55+00:00",
  "version": 4,
- "videos": 210,
+ "videos": 209,
  "not_quran": 0,
  "weights": {
   "surah": {
+   "2": 1.167,
    "1": 1.4,
-   "91": 1.078,
-   "114": 1.077,
-   "33": 1.096,
-   "2": 1.123,
-   "56": 1.066,
-   "67": 1.053,
-   "25": 1.04,
-   "23": 1.04,
-   "112": 1.084,
-   "113": 1.047,
-   "95": 1.038,
-   "55": 1.032,
-   "106": 1.037,
-   "108": 1.029,
-   "36": 1.029,
-   "3": 1.02,
-   "49": 1.045,
-   "93": 1.038,
-   "89": 1.024,
-   "75": 1.021,
-   "15": 1.017,
-   "26": 1.016,
-   "88": 1.016,
-   "62": 1.111,
-   "7": 1.05,
-   "31": 1.053,
-   "18": 1.041,
-   "20": 1.034,
-   "105": 1.032,
-   "99": 1.026
+   "67": 1.074,
+   "113": 1.117,
+   "25": 1.056,
+   "56": 1.055,
+   "55": 1.05,
+   "111": 1.038,
+   "114": 1.038,
+   "33": 1.116,
+   "95": 1.054,
+   "112": 1.111,
+   "36": 1.056,
+   "106": 1.042,
+   "23": 1.057,
+   "91": 1.022,
+   "105": 1.045,
+   "11": 1.02,
+   "108": 1.025,
+   "49": 1.053,
+   "17": 1.06,
+   "9": 1.033,
+   "42": 1.001,
+   "80": 1.001,
+   "88": 1.001,
+   "73": 1.001,
+   "15": 1.02,
+   "12": 1.019,
+   "35": 1.015,
+   "89": 1.017,
+   "86": 1.017,
+   "7": 1.057,
+   "18": 1.06,
+   "109": 1.053,
+   "48": 1.04
   },
   "reciter": {
-   "yasser-aldosari": 1.369,
-   "mishary-alafasy": 1.338,
+   "yasser-aldosari": 1.351,
+   "mishary-alafasy": 1.108,
    "abdulrahman-alsudais": 1.4,
-   "maher-almuaiqly": 1.182,
-   "raad-alkurdi": 1.059,
-   "abdulrahman-alossi": 1.024,
-   "mansour-alsalimi": 1.054,
-   "abdulbasit-murattal": 1.286,
-   "abdulbasit-mujawwad": 1.286,
-   "minshawi": 1.194,
-   "saad-alghamdi": 1.003,
-   "nasser-alqatami": 1.057,
-   "idris-abkar": 1.032,
-   "ahmed-alajmi": 1.194,
-   "fares-abbad": 1.212,
-   "abdullah-aljuhany": 1.11,
-   "ahmad-alnufais": 1.209,
-   "haitham-aldukhain": 1.021,
-   "bandar-baleela": 1.053,
-   "saud-alshuraim": 1.128,
-   "khalid-aljalil": 1.033,
-   "wadee-alyamani": 1.017,
+   "maher-almuaiqly": 1.146,
+   "raad-alkurdi": 1.069,
+   "abdulrahman-alossi": 1.025,
+   "mansour-alsalimi": 1.046,
+   "abdulbasit-murattal": 1.357,
+   "abdulbasit-mujawwad": 1.357,
+   "minshawi": 1.06,
+   "saad-alghamdi": 1.004,
+   "nasser-alqatami": 1.05,
+   "idris-abkar": 1.034,
+   "ahmed-alajmi": 1.143,
+   "fares-abbad": 1.204,
+   "abdullah-aljuhany": 1.119,
+   "ahmad-alnufais": 1.212,
+   "haitham-aldukhain": 1.018,
+   "bandar-baleela": 1.057,
+   "saud-alshuraim": 1.176,
+   "khalid-aljalil": 1.031,
+   "wadee-alyamani": 1.023,
    "abu-bakr-alshatri": 1.024,
    "hani-alrifai": 1.026,
-   "khalifa-altunaiji": 1.018,
-   "mahmoud-alhusary": 1.111,
-   "salah-albudair": 1.024,
-   "abdullah-almousa": 1.023
+   "khalifa-altunaiji": 1.019,
+   "mahmoud-alhusary": 1.135,
+   "salah-albudair": 1.025,
+   "abdullah-almousa": 1.024
   }
  },
  "leaderboard": {
@@ -75,13 +79,13 @@
    ],
    "name": "Yasser Al-Dosari",
    "videos": 25,
-   "channels": 18,
-   "top10": 3953582,
+   "channels": 15,
+   "top10": 3512659,
    "best": {
-    "id": "UmEV53FRd4E",
-    "views": 999973,
-    "channel": "দাওয়াহ' কুরআন ও হাদীস-Dawaah Quran and Hadith ",
-    "title": "Surah Al-Mu'minun Verses [84-90]🎙️Sheikh Yaseer Al-Dosari. #سورة_المؤمنون #ياسر_الدوسري #shorts #fyp"
+    "id": "LCOkvsbiroc",
+    "views": 869379,
+    "channel": "Yahye arts",
+    "title": "Sh Yasseraldossary #yasseraldossary #ياسر_الدوسري #drawingtutorial #shortsfeed #shorts #quran #art"
    }
   },
   "misharyalafasy": {
@@ -89,14 +93,14 @@
     "mishary-alafasy"
    ],
    "name": "Mishary Rashid Alafasy",
-   "videos": 13,
-   "channels": 8,
-   "top10": 3323227,
+   "videos": 21,
+   "channels": 12,
+   "top10": 331892,
    "best": {
-    "id": "LnWiJ5mQFOU",
-    "views": 1535276,
-    "channel": "The Guided Path",
-    "title": "3 Main Questions in the Grave | The Believer’s Answer #Shorts"
+    "id": "JSeh5zE8EKs",
+    "views": 126774,
+    "channel": "Sahil Rajput",
+    "title": "Israel or America ke khilaf kuch nhi 🤡 @alafasy .#islam #gaza #alafasy #quran #tweet #israel"
    }
   },
   "sudais": {
@@ -104,14 +108,14 @@
     "abdulrahman-alsudais"
    ],
    "name": "Abdul Rahman Al-Sudais",
-   "videos": 24,
-   "channels": 16,
-   "top10": 4655336,
+   "videos": 23,
+   "channels": 10,
+   "top10": 4573290,
    "best": {
-    "id": "X26Zy7c9aVo",
-    "views": 1182326,
+    "id": "2Ni8_9d59o8",
+    "views": 1412855,
     "channel": "Quran Surah",
-    "title": "Powerfull Ayatul kursi abdur rahman sudais"
+    "title": "Surat At-Tin (The Fig) Abdul Rahman Al-Sudais"
    }
   },
   "mahermuaiqly": {
@@ -120,13 +124,13 @@
    ],
    "name": "Maher Al-Muaiqly",
    "videos": 7,
-   "channels": 6,
-   "top10": 968440,
+   "channels": 7,
+   "top10": 607382,
    "best": {
-    "id": "8ljOuRXaNAg",
-    "views": 530849,
-    "channel": "waqar art",
-    "title": "Sheikh Maher Al Muaiqly Beautiful Portrait Art 😍 | Amazing Drawing #Shorts"
+    "id": "KCAHUT3To8Q",
+    "views": 210289,
+    "channel": "Ibrahim Hagag | Makkah & Madinah \n\n",
+    "title": "Imam Masjid Al Haram | شاهد إمام الحرم المكي قبل الصلاة بدقائق 🕋🤍"
    }
   },
   "raadalkurdi": {
@@ -134,14 +138,14 @@
     "raad-alkurdi"
    ],
    "name": "Raad Muhammad Al-Kurdi",
-   "videos": 7,
+   "videos": 8,
    "channels": 3,
-   "top10": 102518,
+   "top10": 137458,
    "best": {
-    "id": "ecUdpKnsrRI",
-    "views": 27397,
+    "id": "dpz_mX0Ibd0",
+    "views": 52352,
     "channel": "رعد محمد الكردي | Raad Mohammad al Kurdi",
-    "title": "واوحى ربك الى النحل #رعد_الكردي"
+    "title": "استجيبوا لربكم من قبل ان يأتي يوم #رعد_الكردي"
    }
   },
   "abdulrahmanalossi": {
@@ -151,10 +155,10 @@
    "name": "Abdulrahman Al-Ossi",
    "videos": 18,
    "channels": 5,
-   "top10": 16172,
+   "top10": 18089,
    "best": {
     "id": "tJUPhIo6LEg",
-    "views": 3423,
+    "views": 4369,
     "channel": "Abdulrahman Al Ossi",
     "title": "عبدالرحمن العوسي #عبدالرحمن_العوسي"
    }
@@ -164,14 +168,14 @@
     "mansour-alsalimi"
    ],
    "name": "Mansour Al-Salimi",
-   "videos": 21,
-   "channels": 17,
-   "top10": 86400,
+   "videos": 19,
+   "channels": 15,
+   "top10": 60353,
    "best": {
-    "id": "wfHzAI10bPo",
-    "views": 23997,
-    "channel": "كنوز الكلام",
-    "title": "من إبداعات منصور السالمي في تلاوة القرآن"
+    "id": "gxN6AVxI1GE",
+    "views": 19508,
+    "channel": "Taqwa Lantern · قنديل التقوى",
+    "title": "تؤخر الصلاة ليش؟ | منصور السالمي | Why Do You Delay the Prayer? #shorts"
    }
   },
   "abdulbasit": {
@@ -180,12 +184,12 @@
     "abdulbasit-mujawwad"
    ],
    "name": "Abdul Basit Abdul Samad",
-   "videos": 15,
-   "channels": 12,
-   "top10": 2375073,
+   "videos": 13,
+   "channels": 8,
+   "top10": 3650565,
    "best": {
     "id": "7Qd9drQHn5c",
-    "views": 1078017,
+    "views": 2773003,
     "channel": "ABUIZZA MEDIA",
     "title": ":🤲 قلبٌ يخشع | Beautiful Quran Tilawat by Abdul Basit رحمه الله #islamicvideo"
    }
@@ -196,13 +200,13 @@
    ],
    "name": "Muhammad Siddiq Al-Minshawi",
    "videos": 24,
-   "channels": 18,
-   "top10": 1092671,
+   "channels": 20,
+   "top10": 103727,
    "best": {
-    "id": "hzPhW3uoyt0",
-    "views": 742871,
-    "channel": "Gharib khalid",
-    "title": "{سَيَجْعَلُ اللَّهُ بَعْدَ عُسْرٍ يُسْرًا} #المنشاوي #قران"
+    "id": "4ZtDd7gFaCU",
+    "views": 18455,
+    "channel": "PathToJannah",
+    "title": "Respond With What Is Better | Quran 41:34  #quran #quranrecitation #kindness #islam #hadith"
    }
   },
   "saadalghamdi": {
@@ -212,10 +216,10 @@
    "name": "Saad Al-Ghamdi",
    "videos": 1,
    "channels": 1,
-   "top10": 343,
+   "top10": 402,
    "best": {
     "id": "xQYc0DQagmY",
-    "views": 343,
+    "views": 402,
     "channel": "Grasshopper Zone",
     "title": " 114 سوره الناس ، سعد الغامدى Surah An-Nas, Saad Al-Ghamdi #quran #islam #114 #annas"
    }
@@ -225,12 +229,12 @@
     "nasser-alqatami"
    ],
    "name": "Nasser Al-Qatami",
-   "videos": 12,
-   "channels": 11,
-   "top10": 92992,
+   "videos": 14,
+   "channels": 13,
+   "top10": 72780,
    "best": {
     "id": "CNahTVVAIUk",
-    "views": 47805,
+    "views": 52068,
     "channel": "QURAN | قرآن",
     "title": "اترك أثراً طيباً ✍️🤍 || القارئ ناصر القطامي"
    }
@@ -240,14 +244,14 @@
     "idris-abkar"
    ],
    "name": "Idris Abkar",
-   "videos": 19,
+   "videos": 21,
    "channels": 12,
-   "top10": 29802,
+   "top10": 33517,
    "best": {
-    "id": "WHU3VKlOl9k",
-    "views": 6606,
-    "channel": "M_AJ",
-    "title": "قد أفلح من زكاها 🤍 سورة الشمس كاملة | إدريس أبكر #shorts #quran #قرآن"
+    "id": "IVWxN4MFA8I",
+    "views": 10210,
+    "channel": "ٱڷأوٌٱٻ ـ༈ۖ҉ـ ",
+    "title": "قال رب اغفر لي ولأخي وأدخلنا في رحمتك 🤲❤️ | إدريس أبكر | تلاوة خاشعة"
    }
   },
   "ahmedalajmi": {
@@ -256,13 +260,13 @@
    ],
    "name": "Ahmed Al-Ajmi",
    "videos": 25,
-   "channels": 5,
-   "top10": 1096254,
+   "channels": 6,
+   "top10": 581184,
    "best": {
-    "id": "HXNwVKn5aNQ",
-    "views": 370682,
-    "channel": "NourVerse",
-    "title": "﴿وَالْفَجْرِ﴾ 🤍 سورة الفجر | أحمد العجمي | تلاوة خاشعة"
+    "id": "3ZkjFS2mys0",
+    "views": 115414,
+    "channel": " نور القرآن الهادئ  :  Noor Calm Quran ",
+    "title": "Every Creature Is a Community Like You 🌿 | Surah Al-An'am 6: 38 | أحمد العجمي Surah Al-An'am 6:38"
    }
   },
   "faresabbad": {
@@ -271,11 +275,11 @@
    ],
    "name": "Fares Abbad",
    "videos": 25,
-   "channels": 6,
-   "top10": 1308789,
+   "channels": 5,
+   "top10": 1194969,
    "best": {
     "id": "ztMW5mAJRiQ",
-    "views": 342463,
+    "views": 351421,
     "channel": "القرآن كريم ",
     "title": "سورة الشمس الشيخ فارس عباد #تلاوة_خاشعة #المصحف #القرآن_الكريم #راحة_نفسية"
    }
@@ -285,12 +289,12 @@
     "abdullah-aljuhany"
    ],
    "name": "Abdullah Al-Juhany",
-   "videos": 17,
-   "channels": 16,
-   "top10": 355059,
+   "videos": 18,
+   "channels": 17,
+   "top10": 404195,
    "best": {
     "id": "PrBq284ltfE",
-    "views": 285372,
+    "views": 309312,
     "channel": "【 ترتيلات قرآنية 】",
     "title": "تعرف على اللحن الخفي | دقة في القراءة...الشيخ عبدالله الجهني😍"
    }
@@ -300,12 +304,12 @@
     "ahmad-alnufais"
    ],
    "name": "Ahmad Al-Nufais",
-   "videos": 24,
-   "channels": 20,
-   "top10": 1266615,
+   "videos": 22,
+   "channels": 19,
+   "top10": 1285499,
    "best": {
     "id": "gN4XFQ2mqaI",
-    "views": 929492,
+    "views": 982378,
     "channel": "ترتيل",
     "title": "القرآن في صدره، والليمون في يده 🧡🍋لقطة من الموسم الأول ما تنتسى لعمر مع الشيخ النفيس 😂"
    }
@@ -315,14 +319,14 @@
     "haitham-aldukhain"
    ],
    "name": "Haitham Al-Dukhain",
-   "videos": 11,
-   "channels": 9,
-   "top10": 13365,
+   "videos": 19,
+   "channels": 14,
+   "top10": 9411,
    "best": {
-    "id": "Pju9Zr_lpSI",
-    "views": 6259,
-    "channel": "هيثم الدخين | القناة الرسمية ",
-    "title": "#هيثم_الدخين #quran #راحة_نفسية #اكسبلور #دعاء # #quranrecitation"
+    "id": "T_RrlG0_-EI",
+    "views": 2177,
+    "channel": "آيات وطمأنينة",
+    "title": "سورة طه • الآيات ٨٢-٨٤ | الشيخ هيثم الدخين #قرآن #تلاوة #shorts"
    }
   },
   "bandarbaleela": {
@@ -330,12 +334,12 @@
     "bandar-baleela"
    ],
    "name": "Bandar Baleela",
-   "videos": 13,
-   "channels": 10,
-   "top10": 81855,
+   "videos": 11,
+   "channels": 8,
+   "top10": 92008,
    "best": {
     "id": "8unWRjd7mQM",
-    "views": 42339,
+    "views": 43501,
     "channel": "İslami Motivasyon",
     "title": "Mekke'nin Yeni Müftüsü Bander Baleela Kimdir? Kâbe İmamının Hayat Hikâyesi"
    }
@@ -345,14 +349,14 @@
     "saud-alshuraim"
    ],
    "name": "Saud Al-Shuraim",
-   "videos": 16,
+   "videos": 20,
    "channels": 12,
-   "top10": 477444,
+   "top10": 885659,
    "best": {
-    "id": "I5YfldtR2Xk",
-    "views": 162821,
-    "channel": "İslami Motivasyon",
-    "title": "Kâbe'nin Unutulmaz Sesi: Şeyh Suud eş-Şureym'in Hayatı"
+    "id": "b_IneHechB4",
+    "views": 505686,
+    "channel": "Voice of haramain",
+    "title": "سورة الأحزاب | سعود الشريم | تلاوة خاشعة من الحرم المكي | Surah Al-Ahzab Sheikh Saud Al-Shuraim"
    }
   },
   "khalidaljalil": {
@@ -360,14 +364,14 @@
     "khalid-aljalil"
    ],
    "name": "Khalid Al-Jalil",
-   "videos": 24,
-   "channels": 24,
-   "top10": 31207,
+   "videos": 23,
+   "channels": 22,
+   "top10": 27852,
    "best": {
-    "id": "fCC5vPW0Ix0",
-    "views": 6267,
-    "channel": "آيات و خلق  - QURAN",
-    "title": "Quran Recitation & Atlas Mountains in Morocco | خالد الجليل #shorts"
+    "id": "6K1MTRkM_9U",
+    "views": 5490,
+    "channel": "Quran Heals 07",
+    "title": "تلاوة جميلة بصوت الشيخ خالد الجليل ||  #راحة_نفسية #راحة_القلب #قرآن_الصباح"
    }
   },
   "wadeealyamani": {
@@ -376,13 +380,13 @@
    ],
    "name": "Wadee Al-Yamani",
    "videos": 24,
-   "channels": 9,
-   "top10": 8634,
+   "channels": 10,
+   "top10": 15647,
    "best": {
-    "id": "TyzQUlcPW18",
-    "views": 1508,
-    "channel": "Qur'an terjemahan ",
-    "title": "🎧 Surah Al-Adiyat · Wadee Al-Yamani #SurahAlAdiyat #AyahReelApp #quran #Shorts"
+    "id": "Ir1MQ-zuBOM",
+    "views": 6647,
+    "channel": "بيت الترتيل | Bayt Al Tarteel",
+    "title": "سورة الكهف |Surah Al-Kahf 🤍 #shorts #quran #quranrecitation"
    }
   },
   "abubakralshatri": {
@@ -390,14 +394,14 @@
     "abu-bakr-alshatri"
    ],
    "name": "Abu Bakr Al-Shatri",
-   "videos": 22,
-   "channels": 17,
-   "top10": 17299,
+   "videos": 21,
+   "channels": 15,
+   "top10": 16982,
    "best": {
-    "id": "iK5e-Gbs_Co",
-    "views": 2248,
-    "channel": "القناة الرسمية للشيخ ابو بكر الشاطري  بث مباشر",
-    "title": "الله نور السماوات والأرض ✨ آية النور بصوت أبو بكر الشاطري"
+    "id": "lvNh15r61ZM",
+    "views": 2563,
+    "channel": "Bahaa Eltahawy",
+    "title": "هل تعلم؟ قصص الأنبياء في القرآن | Did You Know? Prophets in the Quran #Shorts"
    }
   },
   "hanirifai": {
@@ -405,12 +409,12 @@
     "hani-alrifai"
    ],
    "name": "Hani Ar-Rifai",
-   "videos": 19,
-   "channels": 16,
-   "top10": 19453,
+   "videos": 20,
+   "channels": 17,
+   "top10": 19656,
    "best": {
     "id": "D2revLODq-Q",
-    "views": 7398,
+    "views": 7420,
     "channel": "قرآن بشاشة سوداء | Quran Black Screen",
     "title": "كرومات قرآن | سورة الملك من ١ الى ٢ مكررة | هاني الرفاعي | تبارك الذي بيده الملك"
    }
@@ -420,14 +424,14 @@
     "khalifa-altunaiji"
    ],
    "name": "Khalifa Al-Tunaiji",
-   "videos": 24,
-   "channels": 17,
-   "top10": 9075,
+   "videos": 22,
+   "channels": 13,
+   "top10": 10323,
    "best": {
-    "id": "2K7lbmGd5N8",
-    "views": 1704,
-    "channel": "Noor Islamic Views",
-    "title": "সূরা আল-মুমিনূন | Surah Al Muminun | Sheikh Khalifa Al-Tunaiji #short #quran #voice"
+    "id": "e0YH_jojw-8",
+    "views": 1646,
+    "channel": "Salamlb",
+    "title": "ليس عليك هداهم ولكن الله يهدي من يشاء | #سورة_البقرة :٢٧٢| القارئ #خليفة_الطنيجي"
    }
   },
   "husary": {
@@ -435,14 +439,14 @@
     "mahmoud-alhusary"
    ],
    "name": "Mahmoud Khalil Al-Husary",
-   "videos": 16,
-   "channels": 8,
-   "top10": 358442,
+   "videos": 18,
+   "channels": 9,
+   "top10": 521741,
    "best": {
-    "id": "lzN8uiU0DCw",
-    "views": 70644,
-    "channel": "قرآنا عجبا",
-    "title": "إِنَّ الَّذِينَ لَا يُؤْمِنُونَ بِالْآخِرَةِ | محمود خليل الحصري"
+    "id": "2_5OL0c7zvE",
+    "views": 277478,
+    "channel": "fathakker_islamic",
+    "title": "مدرسة الإتقان والخشوع.. الشيخ الحصري |"
    }
   },
   "salahalbudair": {
@@ -451,11 +455,11 @@
    ],
    "name": "Salah Al-Budair",
    "videos": 21,
-   "channels": 13,
-   "top10": 17256,
+   "channels": 10,
+   "top10": 18322,
    "best": {
     "id": "5d9jviiwIlg",
-    "views": 3448,
+    "views": 3517,
     "channel": "DAWN Productions",
     "title": "Surah Al A'la by Sheikh Salah Al Budair | Jumu'ah Salah #shorts #budair"
    }
@@ -465,181 +469,155 @@
     "abdullah-almousa"
    ],
    "name": "Abdullah Al-Mousa",
-   "videos": 23,
-   "channels": 14,
-   "top10": 14776,
+   "videos": 21,
+   "channels": 10,
+   "top10": 16136,
    "best": {
-    "id": "8pvJe6bHbAg",
-    "views": 1933,
-    "channel": "Night Quran",
-    "title": "Luqman's Advice to His Son | وصية لقمان لابنه | Abdullah Al-Mousa"
+    "id": "LzUXqMkpoeM",
+    "views": 3315,
+    "channel": "Quran verse",
+    "title": "ومن يتق الله يجعل له مخرجا | عبدالله الموسى"
    }
   }
  },
  "views": {
   "surah": {
-   "1": 100580585,
-   "91": 3832028,
-   "114": 3746016,
-   "33": 5829684,
-   "2": 9522520,
-   "56": 2747192,
-   "67": 1793600,
-   "25": 1025756,
-   "23": 999973,
-   "112": 4388404,
-   "113": 1363588,
-   "95": 918997,
-   "55": 651537,
-   "106": 859765,
-   "108": 539184,
-   "36": 542429,
-   "3": 239577,
-   "49": 1293713,
-   "93": 926841,
-   "89": 370682,
-   "75": 288676,
-   "15": 183907,
-   "26": 159125,
-   "88": 159324,
-   "62": 7805637,
-   "7": 1545451,
-   "31": 1770845,
-   "18": 1066280,
-   "20": 715394,
-   "105": 628702,
-   "99": 427080
+   "2": 13435560,
+   "1": 77414172,
+   "67": 2654391,
+   "113": 6630986,
+   "25": 1530640,
+   "56": 1464486,
+   "55": 1198372,
+   "111": 705425,
+   "114": 710304,
+   "33": 6466219,
+   "95": 1412855,
+   "112": 5942754,
+   "36": 1526247,
+   "106": 863966,
+   "23": 1582183,
+   "91": 228640,
+   "105": 960718,
+   "11": 202058,
+   "108": 300471,
+   "49": 1340832,
+   "17": 1738362,
+   "9": 511520,
+   "42": 355,
+   "80": 205,
+   "88": 163,
+   "73": 134,
+   "15": 201161,
+   "12": 167755,
+   "35": 113118,
+   "89": 146837,
+   "86": 136138,
+   "7": 1593000,
+   "18": 1768297,
+   "109": 1382148,
+   "48": 768252
   },
   "reciter": {
-   "mishary-alafasy": 5941734,
-   "abdulrahman-alsudais": 2596443,
-   "yasser-aldosari": 2239708,
-   "fares-abbad": 2980246,
-   "saud-alshuraim": 1859922,
-   "minshawi": 1620124,
-   "ahmed-alajmi": 370682,
-   "saad-alghamdi": 266873,
-   "abdulbasit-murattal": 79562,
-   "abdulbasit-mujawwad": 79562,
-   "maher-almuaiqly": 159324
+   "abdulrahman-alsudais": 10109490,
+   "yasser-aldosari": 3379497,
+   "abdulbasit-murattal": 1470379,
+   "abdulbasit-mujawwad": 1470379,
+   "saud-alshuraim": 2668388,
+   "minshawi": 1638165,
+   "saad-alghamdi": 468973,
+   "fares-abbad": 182929,
+   "maher-almuaiqly": 136138
   }
  },
  "counts": {
   "surah": {
-   "1": 63,
-   "91": 1,
-   "114": 2,
-   "33": 8,
-   "2": 12,
-   "56": 2,
+   "2": 14,
+   "1": 50,
    "67": 2,
-   "25": 1,
-   "23": 1,
-   "112": 5,
-   "113": 3,
+   "113": 8,
+   "25": 2,
+   "56": 2,
+   "55": 3,
+   "111": 1,
+   "114": 1,
+   "33": 7,
    "95": 1,
-   "55": 1,
+   "112": 7,
+   "36": 2,
    "106": 2,
+   "23": 3,
+   "91": 1,
+   "105": 2,
+   "11": 1,
    "108": 1,
-   "36": 1,
-   "3": 1,
    "49": 1,
-   "93": 1,
-   "89": 1,
-   "75": 1,
-   "15": 1,
-   "26": 1,
+   "17": 2,
+   "9": 1,
+   "42": 1,
+   "80": 1,
    "88": 1,
-   "62": 1,
+   "73": 1,
+   "15": 1,
+   "12": 1,
+   "35": 1,
+   "89": 2,
+   "86": 1,
    "7": 1,
-   "31": 1,
    "18": 1,
-   "20": 1,
-   "105": 1,
-   "99": 1
+   "109": 1,
+   "48": 1
   },
   "reciter": {
-   "mishary-alafasy": 4,
-   "abdulrahman-alsudais": 3,
-   "yasser-aldosari": 4,
-   "fares-abbad": 4,
-   "saud-alshuraim": 3,
-   "minshawi": 7,
-   "ahmed-alajmi": 1,
+   "abdulrahman-alsudais": 4,
+   "yasser-aldosari": 6,
+   "abdulbasit-murattal": 2,
+   "abdulbasit-mujawwad": 2,
+   "saud-alshuraim": 4,
+   "minshawi": 6,
    "saad-alghamdi": 1,
-   "abdulbasit-murattal": 1,
-   "abdulbasit-mujawwad": 1,
+   "fares-abbad": 2,
    "maher-almuaiqly": 1
   }
  },
  "top": [
   {
-   "id": "e1U5tXSMVrA",
-   "title": "تلاوة خاشعة تأسر القلوب 🌻",
-   "channel": "SOUT UL QURAN",
-   "views": 28696414,
-   "reciters": [],
-   "surahs": []
-  },
-  {
-   "id": "1Fn3TEDDTck",
-   "title": "Surah Al-Fatiha✨💞 Prayer for Guidance #quranshorts  #surahalfatiha  #quran #shortfeed  #shorts",
-   "channel": "ZahidFunVerse",
-   "views": 8520674,
+   "id": "zXhefkNs6-w",
+   "title": "Surah Al-Fatiha✨💞 Prayer for Guidance #quranshorts #surahalfatiha #quran #shortfeed #shorts #viral",
+   "channel": "Rehan Official 3939",
+   "views": 9082884,
    "reciters": [],
    "surahs": [
     1
    ]
-  },
-  {
-   "id": "R85phLp-aCw",
-   "title": "راحت بيه النعسة وهو يحفظ القرآن في المسجد 🥹💜شوفوا براءة ولادنا في المسجد..🇩🇿 #رجال_الفجر",
-   "channel": "حدود اللَّه",
-   "views": 7805637,
-   "reciters": [],
-   "surahs": [
-    62
-   ]
-  },
-  {
-   "id": "Pi0JRXhublI",
-   "title": "Duniya 🇮🇳🔥700 ki subse payari awaz#azan#quran#viralshorts#islamic#india#trending#reels#allah#fyp #pk",
-   "channel": "Kehuwine",
-   "views": 7473569,
-   "reciters": [],
-   "surahs": []
   },
   {
    "id": "3Xt1ihBD2X0",
    "title": "Surah Al-Fatiha+ Prayer for🌙✨ Guidance#quranshorts #surahalfatiha #quran #shortfeed #shorts #viral",
    "channel": "FATEEMA TV ISLAMIC ",
-   "views": 6966350,
+   "views": 8658790,
    "reciters": [],
    "surahs": [
     1
    ]
   },
   {
-   "id": "-JtCJ6F2e-s",
-   "title": "Duniya ki sab se pyari awaz😍#quran #short  #islam #shortvideo #azan #islamicstutu #shortsfeed",
-   "channel": "EXPLENOR MITHU",
-   "views": 5386779,
-   "reciters": [],
-   "surahs": []
+   "id": "q8_UKLsl9gk",
+   "title": "دعاء خاشع في اليوم التاسع من شهر رمضان المبارك دعاء خاشغ تهتز له القلوب - Doa Ramadan - علاء عقل",
+   "channel": "Rosoo Tiny TV",
+   "views": 7695003,
+   "reciters": [
+    "abdulrahman-alsudais"
+   ],
+   "surahs": [
+    2
+   ]
   },
   {
-   "id": "OMB6ZvYIkYo",
-   "title": "تلاوة خاشعة | فلنحيينة حياة طيبة ❤ | قرآن_كريم 🤍",
-   "channel": "قرآن كريم",
-   "views": 4815699,
-   "reciters": [],
-   "surahs": []
-  },
-  {
-   "id": "Dd8-TV7TZH4",
-   "title": "Surah Al-Fatihah | Beautiful Quran Recitation | Peaceful & Heart-Touching #Quran #IslamicReels",
-   "channel": "Creation of Allah",
-   "views": 4805282,
+   "id": "w0NcOlTrjvs",
+   "title": "Surah Al-Fatiha✨💞 Prayer for Guidance #quranshorts #surahalfatiha #quran #shortfeed #shorts #viral",
+   "channel": "Rehan Official 3939",
+   "views": 7304900,
    "reciters": [],
    "surahs": [
     1
@@ -649,199 +627,236 @@
    "id": "gvTSOetYjdo",
    "title": "Surah Al-Fatiha+ Prayer for🌙✨ Guidance#quranshorts #surahalfatiha #quran #shortfeed #shorts #viral",
    "channel": "FATEEMA TV ISLAMIC ",
-   "views": 4608061,
+   "views": 5567746,
    "reciters": [],
    "surahs": [
     1
    ]
   },
   {
-   "id": "RiynwDxpJnQ",
-   "title": "عَيْنًا فِيهَا تُسَمَّىٰ سَلْسَبِيلًا 🤍 | محمد اللحيدان | سورة الإنسان ١٧-١٩",
-   "channel": "QURAN_Daily",
-   "views": 4376567,
+   "id": "VusRU24Kdvw",
+   "title": "টাকা নাকি পবিত্র কুরআন? 😱 আফরিনের সিদ্ধান্ত অবাক করবে! | Islamic Story #islamicvideo#shorts",
+   "channel": "MsA - The LaughGuru",
+   "views": 5501378,
    "reciters": [],
    "surahs": []
-  },
-  {
-   "id": "0_2nQhfp0oA",
-   "title": "the power of quran Surah Al fatiha a prayer for guidance and support",
-   "channel": "ভাবনার চিরকুট ",
-   "views": 4143745,
-   "reciters": [],
-   "surahs": [
-    1
-   ]
-  },
-  {
-   "id": "fsx8o0d00b8",
-   "title": "Al Qur'an Ditemukan Utuh di Dasar Laut",
-   "channel": "PECINTA ULAMA ",
-   "views": 3931398,
-   "reciters": [],
-   "surahs": []
-  },
-  {
-   "id": "yrtQj_Vm-hg",
-   "title": "How to Pronounce ش ض ح Correctly | Surah Ash-Shams 3D Quran Tajweed",
-   "channel": "Quran Tajweed 3D",
-   "views": 3832028,
-   "reciters": [],
-   "surahs": [
-    91
-   ]
-  },
-  {
-   "id": "vjigcfQ-h-o",
-   "title": "Duniya ki sabse pyari#ishaanali11#quran #shortfeed#viralvideo#trendingshorts#yunuskhan#viral#islamic",
-   "channel": "Glow Forge DIY",
-   "views": 3606858,
-   "reciters": [],
-   "surahs": []
-  },
-  {
-   "id": "8CWKoVaWWZg",
-   "title": "Duniya ki sab se pyari awaaz 🥰 #azan #islamicvideos #islamicstutus #shortsfeed #quran #shorts #azma",
-   "channel": "XYNSAI2K",
-   "views": 3562252,
-   "reciters": [],
-   "surahs": []
-  },
-  {
-   "id": "zc-7RoTkNqM",
-   "title": "Duniya ki sab se pyari awaaz ?🥰#quran #shortsfeed #viralvideo #trendingshorts #viral #islamic",
-   "channel": "Badwal Facts 0.1",
-   "views": 3509528,
-   "reciters": [],
-   "surahs": []
-  },
-  {
-   "id": "bm12hqfvEvM",
-   "title": "Surah Al-Fatiha✨💞 Prayer for Guidance #quranshorts #surahalfatiha #quran #shortfeed #shorts #viral",
-   "channel": "jannat Echo 01",
-   "views": 3492538,
-   "reciters": [],
-   "surahs": [
-    1
-   ]
   },
   {
    "id": "pvIAjnqPxPo",
    "title": "تلاوة خاشعة القلوب السكينة 🌻",
    "channel": "SOUT UL QURAN",
-   "views": 3466280,
+   "views": 4472939,
    "reciters": [],
    "surahs": []
   },
   {
-   "id": "eD9M5bTZBXo",
-   "title": "Muslim Choices... ☝️🌸☪️ #shorts #islam #muslim #allah #foryou",
-   "channel": "Shadik Khan",
-   "views": 3218656,
+   "id": "EY5ozlvHxC4",
+   "title": "#dialogue",
+   "channel": "Kishor Drama100M",
+   "views": 4175870,
    "reciters": [],
    "surahs": []
   },
   {
-   "id": "d2mLijMFT_w",
-   "title": "✨ Surah An-Nas ❤️ Beautiful Quran Recitation with 3D Tajweed! Learn, listen & share. 🤲 #Quran #Short",
-   "channel": "ZOHAD VISION🏃",
-   "views": 3218115,
+   "id": "2lQVyhLaeRc",
+   "title": "Yuk Nambah Pengetahuan tentang Al-Quran #shorts #shortvideo #quran #education",
+   "channel": "Ar-Raudhah Channel",
+   "views": 3942879,
    "reciters": [],
-   "surahs": [
-    114
-   ]
+   "surahs": []
   },
   {
    "id": "npoCVayxguw",
    "title": "Avoid This Mistake in Surah Al-Ikhlas Last Ayat | 3D Tajweed #quran #tajweed #3d",
    "channel": "Al-Bilal Quran Institute",
-   "views": 3011077,
+   "views": 3648095,
    "reciters": [],
    "surahs": [
     112
    ]
   },
   {
-   "id": "C5CFdpysc6I",
-   "title": "Quran❤️Surah 2 Ayat 177 |सच्ची नेकी क्या है?| कुरान की नजर में गरीबों और जरूरतमंदों की मदद #shorts",
-   "channel": "SY SHORT",
-   "views": 2874196,
+   "id": "7WgJX_eLNAE",
+   "title": "Surah Al-Fatiha✨💞 Prayer for Guidance #quranshorts #surahalfatiha #quran #shortfeed #shorts #viral",
+   "channel": "Rehan Official 3939",
+   "views": 3630793,
    "reciters": [],
-   "surahs": []
-  },
-  {
-   "id": "V_OCZzYOlSI",
-   "title": "Surah al fatiha ayat 03 # #quran #kidsquran #tajweed #viral #3danimation @alafasy #makharij",
-   "channel": "Al-Bilal Quran Institute",
-   "views": 2822985,
-   "reciters": [
-    "mishary-alafasy"
-   ],
    "surahs": [
     1
    ]
   },
   {
-   "id": "2lQVyhLaeRc",
-   "title": "Yuk Nambah Pengetahuan tentang Al-Quran #shorts #shortvideo #quran #education",
-   "channel": "Ar-Raudhah Channel",
-   "views": 2723614,
+   "id": "YAHnZBPR58Y",
+   "title": "Surah Al-Fatiha✨💞 Prayer for Guidance #quranshorts  #surahalfatiha  #quran #shortfeed  #shorts",
+   "channel": "Shakir ReactZone ",
+   "views": 3388898,
    "reciters": [],
-   "surahs": []
+   "surahs": [
+    1
+   ]
   },
   {
    "id": "AJS6uRetj3Y",
    "title": "islam ki nemat badi cheez hai H M Quran recitation @munawwar38 #viral #viralvideo #viralshort",
    "channel": "🇭_🇲  ℚ𝕦𝕣𝕒𝕟 𝕣𝕖𝕔𝕚𝕥𝕒𝕥𝕚𝕠𝕟 @𝕄𝕦𝕟𝕒𝕨𝕨𝕒𝕣38",
-   "views": 2708169,
+   "views": 3229262,
    "reciters": [],
    "surahs": []
   },
   {
-   "id": "-WaZpwdhnjY",
-   "title": "عَيْنًا فِيهَا تُسَمَّىٰ سَلْسَبِيلًا 🤍 | محمد اللحيدان | سورة الإنسان ١٧-١٩",
-   "channel": "QURAN_Daily",
-   "views": 2671958,
+   "id": "5WTEIF4ZENI",
+   "title": "#duet #المصحف #Quran #QuranRecitation #Islam #quran #يوم_الجمعة #قرآن_كريم #قرآن #islam",
+   "channel": "Maikroyal",
+   "views": 3151313,
    "reciters": [],
    "surahs": []
   },
   {
-   "id": "fLI0UXZhKRg",
-   "title": "Surah AL-FATIHAH QuranRecitation #quranrecitation #alfatihah #islamicreels#shorts #viral",
-   "channel": "Fitrat ke Raaz",
-   "views": 2521110,
+   "id": "7Qd9drQHn5c",
+   "title": ":🤲 قلبٌ يخشع | Beautiful Quran Tilawat by Abdul Basit رحمه الله #islamicvideo",
+   "channel": "ABUIZZA MEDIA",
+   "views": 2773003,
+   "reciters": [
+    "abdulbasit-mujawwad",
+    "abdulbasit-murattal"
+   ],
+   "surahs": []
+  },
+  {
+   "id": "5Q10CkOSGhk",
+   "title": "🛑 STOP making this MISTAKE in Letter ض #shorts",
+   "channel": "Quran Tajweed Academy",
+   "views": 2662087,
+   "reciters": [],
+   "surahs": []
+  },
+  {
+   "id": "YgwSN4lcCiM",
+   "title": "القرآن نور القلب وسكينة الروح | Beautiful Quran Tilawat – Peace for the Heart 🤍",
+   "channel": "ABUIZZA MEDIA",
+   "views": 2499398,
+   "reciters": [],
+   "surahs": []
+  },
+  {
+   "id": "__kJLKtP2ng",
+   "title": "إِنَّ الْمُسْلِمِينَ وَالْمُسْلِمَاتِ وَالْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ..| Surah Al-Ahzab (33:35)",
+   "channel": "Peace Of Islam",
+   "views": 2490812,
    "reciters": [],
    "surahs": [
-    1
+    33
    ]
   },
   {
-   "id": "Ee94CdLf4KE",
-   "title": "Amazing beautiful Qur'an recitation #shortvideo #muslimcontent #islam #islamicvideo #muslim",
-   "channel": "Sheilah Mmbusia",
-   "views": 2361450,
-   "reciters": [],
-   "surahs": []
-  },
-  {
-   "id": "GC0_SarVIm4",
-   "title": "Surah AL-FATIHAH QuranRecitation #quranrecitation #alfatihah #islamicreels#shorts #viral",
-   "channel": "Fitrat ke Raaz",
-   "views": 2341692,
-   "reciters": [],
-   "surahs": [
-    1
-   ]
-  },
-  {
-   "id": "Hhci3FDNPUk",
+   "id": "-xE0d-kaKuQ",
    "title": "Surah Al-Fatiha✨💞 Prayer for Guidance #quranshorts #surahalfatiha #quran #shortfeed #shorts #viral",
-   "channel": "The fact sound 2 ",
-   "views": 2199933,
+   "channel": "Rehan Official 3939",
+   "views": 2361236,
    "reciters": [],
    "surahs": [
     1
    ]
+  },
+  {
+   "id": "wo4TpzbPncs",
+   "title": "Quran ✅ka paigam Surah 2 Ayat 177 इंसानियत की खिदमत करो #shorts #viral #muslim",
+   "channel": "SY SHORT",
+   "views": 2031747,
+   "reciters": [],
+   "surahs": []
+  },
+  {
+   "id": "lEUpPXBYZcM",
+   "title": "Surah Al-Fatiha+ Prayer for🌙✨ Guidance#quranshorts #surahalfatiha #quran #shortfeed #shorts #viral",
+   "channel": "FATEEMA TV ISLAMIC ",
+   "views": 2003135,
+   "reciters": [],
+   "surahs": [
+    1
+   ]
+  },
+  {
+   "id": "AgsIRB8qSNk",
+   "title": "Fathers love ❤️ #viral #shortvideo #shorts #trending #quran #viralvideo #islamicvideo #youtubeshorts",
+   "channel": "PeacefulIslam431",
+   "views": 1939345,
+   "reciters": [],
+   "surahs": []
+  },
+  {
+   "id": "oN7GJvZGIaE",
+   "title": "Surah Al-Fatiha | Beautiful Quran Recitation | Islamic Shorts 🤲🕋",
+   "channel": "Life With Antor",
+   "views": 1905665,
+   "reciters": [],
+   "surahs": [
+    1
+   ]
+  },
+  {
+   "id": "1ZGHCE025NI",
+   "title": "Surah AL-FATIHAH 📖🤲🍁 | Quran Recitation–Egzon Ibrahimi | سورة الفاتحة #quranrecitation #alfatihah",
+   "channel": "Amazing Flora Studio",
+   "views": 1879338,
+   "reciters": [],
+   "surahs": [
+    1
+   ]
+  },
+  {
+   "id": "RuT0j6qvUFQ",
+   "title": "تلاوة خاشعة تلامس القلوب 🌻",
+   "channel": "SOUT UL QURAN",
+   "views": 1787262,
+   "reciters": [],
+   "surahs": []
+  },
+  {
+   "id": "WJjjXKkjHzs",
+   "title": "نعمة السمع.. ما بيقراش وحفظ سورة الكهف",
+   "channel": "بصيرة",
+   "views": 1768297,
+   "reciters": [],
+   "surahs": [
+    18
+   ]
+  },
+  {
+   "id": "Ep0qk53ZYo4",
+   "title": "Duniya ki sab se pyari awaaz#azan #islamicvideos #islamicstutus #shortsfeed #quran #shorts #azma😁👍",
+   "channel": "FilmyBox",
+   "views": 1747002,
+   "reciters": [],
+   "surahs": []
+  },
+  {
+   "id": "6-KH160lVX0",
+   "title": "Surah AL-FATIHAH 📖🤲🌿|  Quran Recitation–Egzon Ibrahimi | سورة الفاتحة#quranrecitation #alfatihah",
+   "channel": "Grovexa",
+   "views": 1731237,
+   "reciters": [],
+   "surahs": [
+    1
+   ]
+  },
+  {
+   "id": "LUJaYvUHZcs",
+   "title": "Unlock Perfect Tajweed for Surah Al-Falaq Ayah 3 | 3D View #quran #shorts #tajweed",
+   "channel": "Quran Sound Science",
+   "views": 1708251,
+   "reciters": [],
+   "surahs": [
+    113
+   ]
+  },
+  {
+   "id": "cqOW7CPxTPc",
+   "title": "تلاوة خاشعة | صوت_رخيم | فالله خير حافظا 💚 قرآن كريم ❤",
+   "channel": "قرآن كريم",
+   "views": 1687469,
+   "reciters": [],
+   "surahs": []
   }
  ]
 }
