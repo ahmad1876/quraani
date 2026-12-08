@@ -7299,5 +7299,164 @@
     "due": "2026-12-08T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "A",
+  "made": "2026-12-08T04:58:53+02:00",
+  "passage": "94:1-8",
+  "ref": "94:1-8",
+  "reciter": "ahmed-alajmi",
+  "duration": 26.7,
+  "clips": [
+   "pexels:27104653",
+   "pexels:39392679",
+   "pexels:33348578",
+   "pexels:38262011",
+   "pexels:36735753"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "Going through something hard? Listen.",
+  "review": {
+   "score": 6,
+   "why": "Peaceful nature background with Quran recitation, engaging for spiritual viewers."
+  },
+  "footage_theme": "mountains",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-09_A_94-1-8_ahmed-alajmi.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b177876633bd0885ba9ad37",
+    "due": "2026-12-09T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b177876633bd0885ba9ad85",
+    "due": "2026-12-09T17:45:00.000Z"
+   }
+  },
+  "remake_of": "2026-11-30_B"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "B",
+  "made": "2026-12-08T04:58:53+02:00",
+  "passage": "21:87-88",
+  "ref": "21:87-88",
+  "reciter": "mishary-alafasy",
+  "duration": 38.53,
+  "clips": [
+   "pexels:15086974",
+   "pexels:28903401",
+   "pexels:36024624",
+   "pexels:15086976",
+   "pexels:32099665",
+   "pexels:34721610",
+   "pexels:35864804",
+   "pexels:29064708"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "story",
+  "visual": "stock",
+  "hook": "The prayer of Yunus from the darkness.",
+  "story": "s-yunus",
+  "review": {
+   "score": 6,
+   "why": "The video features calming nature footage and Quran recitation with captions, appealing to a specific audience interested in Islamic content."
+  },
+  "footage_theme": "forest",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-09_B_21-87-88_mishary-alafasy.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1778772b7208a7613fab8e",
+    "due": "2026-12-09T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b177877b0e92e6cb1bac7da",
+    "due": "2026-12-09T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b177878fefd84487b39e560",
+    "due": "2026-12-09T14:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "C",
+  "made": "2026-12-08T04:58:53+02:00",
+  "passage": "2:74",
+  "ref": "2:74",
+  "reciter": "abdulrahman-alossi",
+  "duration": 41.0,
+  "clips": [
+   "pexels:3703531",
+   "pexels:28615718",
+   "pexels:20118891",
+   "pexels:30070780"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "parable",
+  "visual": "stock",
+  "hook": "Is your heart harder than a rock?",
+  "review": {
+   "score": 8,
+   "why": "Peaceful nature background with Quran recitation, clear Arabic text and English translation, very engaging for target audience."
+  },
+  "footage_theme": "tropic",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-09_C_2-74_abdulrahman-alossi.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b177878fefd84487b39e5f3",
+    "due": "2026-12-09T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b177879fefd84487b39e63d",
+    "due": "2026-12-09T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "E",
+  "made": "2026-12-08T04:58:53+02:00",
+  "passage": "2:186",
+  "ref": "2:186",
+  "reciter": "ahmad-alnufais",
+  "duration": 38.78,
+  "clips": [
+   "ai:384da8bab6fbdf9e",
+   "ai:0e1187ca84cb75ac",
+   "ai:0b96c88277401206",
+   "ai:edf1cc6b2b103c2b",
+   "ai:2488b922d1fcf1d5",
+   "ai:e2dc20ebf1b33edb"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "story",
+  "visual": "ai",
+  "hook": "Wondering if Allah hears your dua?",
+  "ai_visuals": true,
+  "story": "s-dua",
+  "review": {
+   "score": 6,
+   "why": "The video features beautiful Quran recitation with stunning nature background imagery and English translations, very engaging for meditation or spiritual reflection."
+  },
+  "footage_theme": "dua",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-09_E_2-186_ahmad-alnufais.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1778798f7a00e624eccb9a",
+    "due": "2026-12-09T04:00:00.000Z"
+   }
+  }
  }
 ]

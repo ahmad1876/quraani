@@ -1,10 +1,4 @@
 {
- "2026-11-07": {
-  "A": "1:1-6|mishary-alafasy",
-  "B": "20:114|abdulbasit-murattal",
-  "C": "2:285|yasser-aldosari",
-  "E": "73:1-5|maher-almuaiqly"
- },
  "2026-11-08": {
   "A": "2:255|abdullah-aljuhany",
   "B": "55:1-6|mahmoud-alhusary",
@@ -192,5 +186,11 @@
   "B": "36:1-7|yasser-aldosari",
   "C": "20:1-6|minshawi",
   "E": "67:12-14|ahmad-alnufais"
+ },
+ "2026-12-09": {
+  "A": "94:1-8|ahmed-alajmi",
+  "B": "21:87-88|mishary-alafasy",
+  "C": "2:74|abdulrahman-alossi",
+  "E": "2:186|ahmad-alnufais"
  }
 }
