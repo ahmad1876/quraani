@@ -7458,5 +7458,174 @@
     "due": "2026-12-09T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "A",
+  "made": "2026-12-09T02:05:24+02:00",
+  "passage": "1:1-7",
+  "ref": "1:1-7",
+  "reciter": "abdullah-aljuhany",
+  "duration": 40.38,
+  "clips": [
+   "pexels:38475576",
+   "pexels:37704436",
+   "pexels:8832087",
+   "pexels:16754848",
+   "pexels:31643898",
+   "pexels:38111235",
+   "pexels:33536363",
+   "pexels:39657538"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "live",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "Do you feel what you say in every prayer?",
+  "review": {
+   "score": 7,
+   "why": "A thoughtful opening hook paired with serene nature visuals and melodious recitation creates a calming, engaging experience for the target audience."
+  },
+  "footage_theme": "water",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-10_A_1-1-7_abdullah-aljuhany.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b189e62c3b2b8bca2040c17",
+    "due": "2026-12-10T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b189e62b49ffbcc705f7111",
+    "due": "2026-12-10T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "B",
+  "made": "2026-12-09T02:05:24+02:00",
+  "passage": "55:26-28",
+  "ref": "55:26-28",
+  "reciter": "abdulbasit-mujawwad",
+  "duration": 34.77,
+  "clips": [
+   "ai:c7e38140afa8fdae",
+   "ai:e7c3237d2a1e7c09",
+   "ai:4540a06f5e40e8a6",
+   "ai:cda8ac870b232d89",
+   "ai:9f922b95b2b54c57",
+   "ai:799dc7f94f5dbc92"
+  ],
+  "hook_style": "you",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "ai",
+  "hook": "Everything you see will perish, except Him.",
+  "ai_visuals": true,
+  "review": {
+   "score": 6,
+   "why": "Beautiful nature scenery paired with a legendary, soulful Quran recitation provides an aesthetically pleasing and calming viewing experience."
+  },
+  "footage_theme": "akhirah",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-10_B_55-26-28_abdulbasit-mujawwad.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b189e63b49ffbcc705f7166",
+    "due": "2026-12-10T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b189e63545de43913998c08",
+    "due": "2026-12-10T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b189e64545de43913998c33",
+    "due": "2026-12-10T14:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "C",
+  "made": "2026-12-09T02:05:24+02:00",
+  "passage": "40:60",
+  "ref": "40:60",
+  "reciter": "saud-alshuraim",
+  "duration": 37.28,
+  "clips": [
+   "pexels:39201728",
+   "pexels:24801119",
+   "pexels:36738427",
+   "pexels:39350738",
+   "pexels:35678651",
+   "pexels:11858037",
+   "pexels:36744510"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "reciters",
+  "visual": "stock",
+  "hook": "Same ayah. 3 voices. Which one is yours?",
+  "voices": [
+   "saud-alshuraim",
+   "abdullah-aljuhany",
+   "khalid-aljalil"
+  ],
+  "voice_names": [
+   "Saud Al-Shuraim",
+   "Abdullah Al-Juhany",
+   "Khalid Al-Jalil"
+  ],
+  "review": {
+   "score": 7,
+   "why": "The interactive '3 voices' comparison hook effectively encourages viewers to listen to the end and engage in the comments."
+  },
+  "footage_theme": "sunset",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-10_C_40-60_saud-alshuraim.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b189e64db94c08c06d78029",
+    "due": "2026-12-10T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b189e65545de43913999075",
+    "due": "2026-12-10T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "E",
+  "made": "2026-12-09T02:05:24+02:00",
+  "passage": "36:33-36",
+  "ref": "36:33-35",
+  "reciter": "ahmed-alajmi",
+  "duration": 35.07,
+  "clips": [
+   "ai:d82cb8a010dd5d30",
+   "ai:98aa4e0fc1033aa9",
+   "ai:fb2b91d4c0a707cc",
+   "ai:18868557baff7fc9"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "parable",
+  "visual": "ai",
+  "hook": "Think it is too late for your heart to come alive?",
+  "ai_visuals": true,
+  "review": {
+   "score": 8,
+   "why": "A thoughtful opening hook paired with serene, contextually matched nature visuals and beautiful Quran recitation creates a captivating, reflective viewing experience."
+  },
+  "footage_theme": "reflection",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-10_E_36-33-36_ahmed-alajmi.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b189e66a02a31f15ad49aba",
+    "due": "2026-12-10T04:00:00.000Z"
+   }
+  }
  }
 ]
