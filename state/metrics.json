@@ -1,22 +1,4 @@
 {
- "6ac8972b9db755aaaacb7319": {
-  "platform": "instagram",
-  "due": "2026-10-10T11:15:00+00:00",
-  "date": "2026-10-10",
-  "slot": "B",
-  "passage": "19:93-96",
-  "theme": "hope",
-  "reciter": "haitham-aldukhain",
-  "mood": "desert",
-  "duration": 32.67,
-  "link": "https://www.instagram.com/reel/DeT9DWeFFQN/",
-  "video": null,
-  "hook_style": null,
-  "follow_along": null,
-  "remake_of": null,
-  "fetched": "2026-10-24T16:35:18+00:00",
-  "m": {}
- },
  "6ac8972cf07e682de6a9b693": {
   "platform": "youtube",
   "due": "2026-10-10T14:15:00+00:00",
@@ -39,24 +21,6 @@
    "comments": 3
   },
   "source": "youtube"
- },
- "6ac8972c7d9f9f33012bf38f": {
-  "platform": "instagram",
-  "due": "2026-10-10T06:15:00+00:00",
-  "date": "2026-10-10",
-  "slot": "C",
-  "passage": "94:1-8",
-  "theme": "hope",
-  "reciter": "nasser-alqatami",
-  "mood": "tropic",
-  "duration": 30.4,
-  "link": "https://www.instagram.com/reel/DeTatduACQI/",
-  "video": null,
-  "hook_style": null,
-  "follow_along": null,
-  "remake_of": null,
-  "fetched": "2026-10-24T16:35:18+00:00",
-  "m": {}
  },
  "6ac8972a987e694c3c473b58": {
   "platform": "instagram",
@@ -8724,7 +8688,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-08T11:51:36+00:00",
+  "fetched": "2026-12-09T12:45:24+00:00",
   "m": {}
  },
  "6b0d482e3810c4125b829c9c": {
@@ -8747,7 +8711,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-08T11:51:36+00:00",
+  "fetched": "2026-12-09T12:45:24+00:00",
   "m": {
    "views": 473,
    "likes": 40,
@@ -8755,7 +8719,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-08T11:51:39+00:00"
+   "checked": "2026-12-09T12:45:25+00:00"
   }
  },
  "6b0d482c49e9d725ccd76755": {
@@ -8940,7 +8904,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-08T11:51:36+00:00",
+  "fetched": "2026-12-09T12:45:24+00:00",
   "m": {}
  },
  "6b0e452bcf30ce2bf039be46": {
@@ -8963,15 +8927,15 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-08T11:51:36+00:00",
+  "fetched": "2026-12-09T12:45:24+00:00",
   "m": {
-   "views": 59,
+   "views": 60,
    "likes": 1,
    "comments": 0
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-08T11:51:39+00:00"
+   "checked": "2026-12-09T12:45:25+00:00"
   }
  },
  "6b0e452ccf30ce2bf039be72": {
@@ -8993,7 +8957,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-08T11:51:36+00:00",
+  "fetched": "2026-12-09T12:45:24+00:00",
   "m": {}
  },
  "6b0e452d0da1630b29be235b": {
@@ -9016,7 +8980,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-08T11:51:36+00:00",
+  "fetched": "2026-12-09T12:45:24+00:00",
   "m": {
    "views": 40,
    "likes": 0,
@@ -9024,7 +8988,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-08T11:51:39+00:00"
+   "checked": "2026-12-09T12:45:25+00:00"
   }
  },
  "6b1008c160f4a9e9a544414c": {
@@ -9165,7 +9129,7 @@
   "format": "story",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-08T11:51:36+00:00",
+  "fetched": "2026-12-09T12:45:24+00:00",
   "m": {}
  },
  "6b1008c0e982dcd4e47d555c": {
@@ -9188,7 +9152,7 @@
   "format": "story",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-08T11:51:36+00:00",
+  "fetched": "2026-12-09T12:45:24+00:00",
   "m": {
    "views": 37,
    "likes": 1,
@@ -9196,7 +9160,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-08T11:51:39+00:00"
+   "checked": "2026-12-09T12:45:25+00:00"
   }
  },
  "6b1008c1e982dcd4e47d5786": {
@@ -9218,7 +9182,7 @@
   "format": "quiz",
   "visual": "stock",
   "review_score": 6,
-  "fetched": "2026-12-08T11:51:36+00:00",
+  "fetched": "2026-12-09T12:45:24+00:00",
   "m": {}
  },
  "6b10a6429016108ad1024d35": {
@@ -9434,7 +9398,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-08T11:51:36+00:00",
+  "fetched": "2026-12-09T12:45:24+00:00",
   "m": {}
  },
  "6b1225a22171fcbd6b00ff89": {
@@ -9456,7 +9420,7 @@
   "format": "story",
   "visual": "stock",
   "review_score": 6,
-  "fetched": "2026-12-08T11:51:36+00:00",
+  "fetched": "2026-12-09T12:45:24+00:00",
   "m": {}
  },
  "6b12259f87adb08dd0b7bf32": {
@@ -9628,7 +9592,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-08T11:51:36+00:00",
+  "fetched": "2026-12-09T12:45:24+00:00",
   "m": {}
  },
  "6b13d57c553e4aa09c06f02c": {
@@ -9650,7 +9614,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 8,
-  "fetched": "2026-12-08T11:51:36+00:00",
+  "fetched": "2026-12-09T12:45:24+00:00",
   "m": {}
  },
  "6b13d579440ea314297ae969": {
@@ -9822,7 +9786,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-08T11:51:36+00:00",
+  "fetched": "2026-12-09T12:45:24+00:00",
   "m": {}
  },
  "6b1525a61c202fc1dc6ec745": {
@@ -9844,7 +9808,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-08T11:51:36+00:00",
+  "fetched": "2026-12-09T12:45:24+00:00",
   "m": {}
  },
  "6b1525a2b4760ec00e6292b6": {
@@ -10017,7 +9981,7 @@
   "format": "quiz",
   "visual": "nasa",
   "review_score": 6,
-  "fetched": "2026-12-08T11:51:36+00:00",
+  "fetched": "2026-12-09T12:45:24+00:00",
   "m": {}
  },
  "6b16863440cf23ed6e1ae6ab": {
@@ -10039,7 +10003,7 @@
   "format": "quiz",
   "visual": "nasa",
   "review_score": 6,
-  "fetched": "2026-12-08T11:51:36+00:00",
+  "fetched": "2026-12-09T12:45:24+00:00",
   "m": {}
  },
  "6b168635433ac411a8952183": {
@@ -10061,7 +10025,7 @@
   "format": "quiz",
   "visual": "nasa",
   "review_score": 6,
-  "fetched": "2026-12-08T11:51:36+00:00",
+  "fetched": "2026-12-09T12:45:24+00:00",
   "m": {}
  },
  "6b1686363697a9e66e16b7e7": {
@@ -10083,7 +10047,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 6,
-  "fetched": "2026-12-08T11:51:36+00:00",
+  "fetched": "2026-12-09T12:45:24+00:00",
   "m": {}
  },
  "6b1686313697a9e66e16b5d6": {
@@ -10191,5 +10155,93 @@
    "public": true,
    "checked": "2026-12-09T00:05:26+00:00"
   }
+ },
+ "6b177877b0e92e6cb1bac7da": {
+  "platform": "instagram",
+  "due": "2026-12-09T11:15:00+00:00",
+  "date": "2026-12-09",
+  "slot": "B",
+  "passage": "21:87-88",
+  "theme": "dua",
+  "reciter": "mishary-alafasy",
+  "mood": "forest",
+  "duration": 38.53,
+  "link": "https://www.instagram.com/reel/DgucvAahsvV/",
+  "video": null,
+  "hook_style": "verse",
+  "follow_along": true,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "story",
+  "visual": "stock",
+  "review_score": 6,
+  "fetched": "2026-12-09T12:45:24+00:00",
+  "m": {}
+ },
+ "6b177878fefd84487b39e5f3": {
+  "platform": "tiktok",
+  "due": "2026-12-09T10:15:00+00:00",
+  "date": "2026-12-09",
+  "slot": "C",
+  "passage": "2:74",
+  "theme": "",
+  "reciter": "abdulrahman-alossi",
+  "mood": "tropic",
+  "duration": 41.0,
+  "link": "https://tiktok.com/@calmquraan.daily/video/7717245832319208711",
+  "video": null,
+  "hook_style": "you",
+  "follow_along": false,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "parable",
+  "visual": "stock",
+  "review_score": 8,
+  "fetched": "2026-12-09T12:45:24+00:00",
+  "m": {}
+ },
+ "6b177879fefd84487b39e63d": {
+  "platform": "instagram",
+  "due": "2026-12-09T06:15:00+00:00",
+  "date": "2026-12-09",
+  "slot": "C",
+  "passage": "2:74",
+  "theme": "",
+  "reciter": "abdulrahman-alossi",
+  "mood": "tropic",
+  "duration": 41.0,
+  "link": "https://www.instagram.com/reel/Dgt6YquPg22/",
+  "video": null,
+  "hook_style": "you",
+  "follow_along": false,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "parable",
+  "visual": "stock",
+  "review_score": 8,
+  "fetched": "2026-12-09T12:45:24+00:00",
+  "m": {}
+ },
+ "6b1778798f7a00e624eccb9a": {
+  "platform": "tiktok",
+  "due": "2026-12-09T04:00:00+00:00",
+  "date": "2026-12-09",
+  "slot": "E",
+  "passage": "2:186",
+  "theme": "dua",
+  "reciter": "ahmad-alnufais",
+  "mood": "dua",
+  "duration": 38.78,
+  "link": "https://tiktok.com/@calmquraan.daily/video/7717149706601630977",
+  "video": null,
+  "hook_style": "you",
+  "follow_along": false,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "story",
+  "visual": "ai",
+  "review_score": 6,
+  "fetched": "2026-12-09T12:45:24+00:00",
+  "m": {}
  }
 }
