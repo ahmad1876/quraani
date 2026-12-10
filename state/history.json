@@ -7627,5 +7627,197 @@
     "due": "2026-12-10T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "A",
+  "made": "2026-12-10T06:07:23+02:00",
+  "passage": "18:27-28",
+  "ref": "18:27-28",
+  "reciter": "abdulrahman-alsudais",
+  "duration": 35.08,
+  "clips": [
+   "pattern:hankin:teal:916936",
+   "pattern:hankin:teal:338956",
+   "pattern:hankin:teal:733986"
+  ],
+  "hook_style": "you",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "pattern",
+  "hook": "Who do you spend your evenings with?",
+  "review": {
+   "score": 5,
+   "why": "Clean geometric background and an engaging opening hook question, though static text graphics offer limited visual dynamism for general audiences."
+  },
+  "footage_theme": "hankin-teal",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-11_A_18-27-28_abdulrahman-alsudais.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b1a29f9ea9a707d3942e801",
+    "due": "2026-12-11T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1a29f9daef79825d7a5d4e",
+    "due": "2026-12-11T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "B",
+  "made": "2026-12-10T06:07:23+02:00",
+  "passage": "65:3",
+  "ref": "65:3",
+  "reciter": "mahmoud-alhusary",
+  "duration": 31.2,
+  "clips": [
+   "pexels:33813924",
+   "pexels:39321129",
+   "pexels:28578792",
+   "pexels:33813928",
+   "pexels:32191728",
+   "pexels:37806182"
+  ],
+  "hook_style": "you",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "story",
+  "visual": "stock",
+  "hook": "Worried about tomorrow? Rely on Him.",
+  "story": "s-done",
+  "review": {
+   "score": 8,
+   "why": "A comforting, relatable hook paired with serene nature scenery and peaceful Quran recitation creates strong viewer retention."
+  },
+  "footage_theme": "golden",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-11_B_65-3_mahmoud-alhusary.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b1a29faea9a707d3942e802",
+    "due": "2026-12-11T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1a29fadaef79825d7a5d4f",
+    "due": "2026-12-11T14:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "C",
+  "made": "2026-12-10T06:07:23+02:00",
+  "passage": "18:45-46",
+  "ref": "18:45",
+  "reciter": "saad-alghamdi",
+  "duration": 33.78,
+  "clips": [
+   "ai:bbac20d9b91650c2",
+   "ai:f5bf83b9f69a8d77",
+   "ai:2a7d0d8f03c3363c",
+   "ai:6b39609a86883f7d",
+   "ai:d64be24801dc3f10",
+   "ai:1d9e71801fcdcd07"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "kahf",
+  "visual": "ai",
+  "hook": "It's Friday. Have you read Surah Al-Kahf today?",
+  "ai_visuals": true,
+  "review": {
+   "score": 6,
+   "why": "A thoughtful Friday reminder with clean typography and calming scenic b-roll, though typical for Quran recitation content."
+  },
+  "footage_theme": "dunya",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-11_C_18-45-46_saad-alghamdi.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1a29fbdaef79825d7a5d50",
+    "due": "2026-12-11T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b1a29fb563a660e279a052e",
+    "due": "2026-12-11T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "E",
+  "made": "2026-12-10T06:07:23+02:00",
+  "passage": "2:286",
+  "ref": "2:286",
+  "reciter": "bandar-baleela",
+  "duration": 41.67,
+  "clips": [
+   "pexels:32194310",
+   "pexels:39552222",
+   "pexels:35630519",
+   "pexels:36915013",
+   "pexels:39552214",
+   "pexels:39173405",
+   "pexels:12278146",
+   "pexels:12114126"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "Feel like it's more than you can carry?",
+  "review": {
+   "score": 8,
+   "why": "A relatable emotional hook paired with comforting recitation, clean typography, and scenic cloudscapes creates strong viewer retention."
+  },
+  "footage_theme": "cloudsea",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-11_E_2-286_bandar-baleela.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1a29fc563a660e279a0531",
+    "due": "2026-12-11T04:00:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "L",
+  "made": "2026-12-10T06:07:23+02:00",
+  "passage": "long:18:1-10",
+  "ref": "18:1-10",
+  "reciter": "ahmad-alnufais",
+  "duration": 117.84,
+  "clips": [
+   "nasa:exp65:1713",
+   "nasa:exp65:2979",
+   "nasa:exp65:1563",
+   "nasa:exp65:1743",
+   "nasa:exp65:1151",
+   "nasa:exp65:2051",
+   "nasa:exp65:1691",
+   "nasa:exp65:1541",
+   "nasa:exp65:971",
+   "nasa:exp65:547"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "nasa",
+  "hook": "The ten verses that protect from the Dajjal.",
+  "review": {
+   "score": 7,
+   "why": "A strong spiritual hook about protection from the Dajjal combined with scenic Earth views and clear typography engages religious audiences effectively."
+  },
+  "footage_theme": "earth-from-space",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-11_L_18-1-10_ahmad-alnufais.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1a29fceaf8fcd7aca441e3",
+    "due": "2026-12-11T18:45:00.000Z"
+   }
+  }
  }
 ]
