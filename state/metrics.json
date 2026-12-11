@@ -58,65 +58,6 @@
   "fetched": "2026-10-27T18:41:56+00:00",
   "m": {}
  },
- "6acb37b8f91f772d45bce680": {
-  "platform": "instagram",
-  "due": "2026-10-12T11:15:00+00:00",
-  "date": "2026-10-12",
-  "slot": "B",
-  "passage": "21:87-88",
-  "theme": "dua",
-  "reciter": "abdullah-aljuhany",
-  "mood": "cloudsea",
-  "duration": 28.34,
-  "link": "https://www.instagram.com/reel/DeZGskvFYPU/",
-  "video": null,
-  "hook_style": null,
-  "follow_along": null,
-  "remake_of": null,
-  "fetched": "2026-10-26T15:18:48+00:00",
-  "m": {}
- },
- "6acb37b9f91f772d45bce6b8": {
-  "platform": "youtube",
-  "due": "2026-10-12T14:15:00+00:00",
-  "date": "2026-10-12",
-  "slot": "B",
-  "passage": "21:87-88",
-  "theme": "dua",
-  "reciter": "abdullah-aljuhany",
-  "mood": "cloudsea",
-  "duration": 28.34,
-  "link": "https://youtube.com/shorts/CJAaD_I3wIc",
-  "video": "CJAaD_I3wIc",
-  "hook_style": null,
-  "follow_along": null,
-  "remake_of": null,
-  "fetched": "2026-10-26T15:18:48+00:00",
-  "m": {
-   "views": 1057,
-   "likes": 205,
-   "comments": 2
-  },
-  "source": "youtube"
- },
- "6acb37b9f91f772d45bce6e4": {
-  "platform": "tiktok",
-  "due": "2026-10-12T10:15:00+00:00",
-  "date": "2026-10-12",
-  "slot": "C",
-  "passage": "26:78-89",
-  "theme": "tawakkul",
-  "reciter": "saud-alshuraim",
-  "mood": "snow",
-  "duration": 42.17,
-  "link": "https://www.tiktok.com/@calmquraan.daily/video/7695722941752855829?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-  "video": null,
-  "hook_style": null,
-  "follow_along": null,
-  "remake_of": null,
-  "fetched": "2026-10-26T15:18:48+00:00",
-  "m": {}
- },
  "6acc8b4f712ba82086af129e": {
   "platform": "instagram",
   "due": "2026-10-13T06:15:00+00:00",
@@ -8451,7 +8392,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b0d482e3810c4125b829c9c": {
@@ -8474,15 +8415,15 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {
-   "views": 482,
+   "views": 484,
    "likes": 40,
    "comments": 0
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-10T15:22:31+00:00"
+   "checked": "2026-12-11T16:23:24+00:00"
   }
  },
  "6b0d482c49e9d725ccd76755": {
@@ -8667,7 +8608,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b0e452bcf30ce2bf039be46": {
@@ -8690,15 +8631,15 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {
-   "views": 60,
+   "views": 62,
    "likes": 1,
    "comments": 0
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-10T15:22:31+00:00"
+   "checked": "2026-12-11T16:23:24+00:00"
   }
  },
  "6b0e452ccf30ce2bf039be72": {
@@ -8720,7 +8661,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b0e452d0da1630b29be235b": {
@@ -8743,15 +8684,15 @@
   "format": "standard",
   "visual": "stock",
   "review_score": null,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {
-   "views": 40,
+   "views": 42,
    "likes": 0,
    "comments": 0
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-10T15:22:31+00:00"
+   "checked": "2026-12-11T16:23:24+00:00"
   }
  },
  "6b1008c160f4a9e9a544414c": {
@@ -8892,7 +8833,7 @@
   "format": "story",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b1008c0e982dcd4e47d555c": {
@@ -8915,7 +8856,7 @@
   "format": "story",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {
    "views": 39,
    "likes": 1,
@@ -8923,7 +8864,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-10T15:22:31+00:00"
+   "checked": "2026-12-11T16:23:24+00:00"
   }
  },
  "6b1008c1e982dcd4e47d5786": {
@@ -8945,7 +8886,7 @@
   "format": "quiz",
   "visual": "stock",
   "review_score": 6,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b10a6429016108ad1024d35": {
@@ -9161,7 +9102,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b1225a22171fcbd6b00ff89": {
@@ -9183,7 +9124,7 @@
   "format": "story",
   "visual": "stock",
   "review_score": 6,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b12259f87adb08dd0b7bf32": {
@@ -9355,7 +9296,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b13d57c553e4aa09c06f02c": {
@@ -9377,7 +9318,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 8,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b13d579440ea314297ae969": {
@@ -9549,7 +9490,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b1525a61c202fc1dc6ec745": {
@@ -9571,7 +9512,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b1525a2b4760ec00e6292b6": {
@@ -9744,7 +9685,7 @@
   "format": "quiz",
   "visual": "nasa",
   "review_score": 6,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b16863440cf23ed6e1ae6ab": {
@@ -9766,7 +9707,7 @@
   "format": "quiz",
   "visual": "nasa",
   "review_score": 6,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b168635433ac411a8952183": {
@@ -9788,7 +9729,7 @@
   "format": "quiz",
   "visual": "nasa",
   "review_score": 6,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b1686363697a9e66e16b7e7": {
@@ -9810,7 +9751,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 6,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b1686313697a9e66e16b5d6": {
@@ -9938,7 +9879,7 @@
   "format": "story",
   "visual": "stock",
   "review_score": 6,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b177878fefd84487b39e5f3": {
@@ -9960,7 +9901,7 @@
   "format": "parable",
   "visual": "stock",
   "review_score": 8,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b177879fefd84487b39e63d": {
@@ -9982,7 +9923,7 @@
   "format": "parable",
   "visual": "stock",
   "review_score": 8,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b1778798f7a00e624eccb9a": {
@@ -10004,7 +9945,7 @@
   "format": "story",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b177876633bd0885ba9ad37": {
@@ -10154,10 +10095,11 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b189e64545de43913998c33": {
+  "source": "youtube",
   "platform": "youtube",
   "due": "2026-12-10T14:15:00+00:00",
   "date": "2026-12-10",
@@ -10176,16 +10118,15 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {
-   "views": 1,
+   "views": 28,
    "likes": 0,
    "comments": 0
   },
-  "source": "youtube",
   "yt": {
    "public": true,
-   "checked": "2026-12-10T15:22:31+00:00"
+   "checked": "2026-12-11T16:23:24+00:00"
   }
  },
  "6b189e64db94c08c06d78029": {
@@ -10207,7 +10148,7 @@
   "format": "reciters",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b189e65545de43913999075": {
@@ -10229,7 +10170,7 @@
   "format": "reciters",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-10T15:22:30+00:00",
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  },
  "6b189e62c3b2b8bca2040c17": {
@@ -10349,6 +10290,60 @@
   "visual": "stock",
   "review_score": 8,
   "fetched": "2026-12-11T06:36:01+00:00",
+  "m": {}
+ },
+ "6b1a29faea9a707d3942e802": {
+  "platform": "instagram",
+  "due": "2026-12-11T11:15:00+00:00",
+  "date": "2026-12-11",
+  "slot": "B",
+  "passage": "65:3",
+  "theme": "tawakkul",
+  "reciter": "mahmoud-alhusary",
+  "mood": "golden",
+  "duration": 31.2,
+  "link": "https://www.instagram.com/reel/DgzmWh8t_pq/",
+  "video": null,
+  "hook_style": "you",
+  "follow_along": true,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "story",
+  "visual": "stock",
+  "review_score": 8,
+  "fetched": "2026-12-11T16:23:23+00:00",
+  "m": {}
+ },
+ "6b1a29fadaef79825d7a5d4f": {
+  "platform": "youtube",
+  "due": "2026-12-11T14:15:00+00:00",
+  "date": "2026-12-11",
+  "slot": "B",
+  "passage": "65:3",
+  "reciter": "mahmoud-alhusary",
+  "fetched": "2026-12-11T16:23:23+00:00",
+  "missing": 1
+ },
+ "6b1a29fbdaef79825d7a5d50": {
+  "platform": "tiktok",
+  "due": "2026-12-11T10:15:00+00:00",
+  "date": "2026-12-11",
+  "slot": "C",
+  "passage": "18:45-46",
+  "theme": "",
+  "reciter": "saad-alghamdi",
+  "mood": "dunya",
+  "duration": 33.78,
+  "link": "https://tiktok.com/@calmquraan.daily/video/7717987956270664967",
+  "video": null,
+  "hook_style": "verse",
+  "follow_along": false,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "kahf",
+  "visual": "ai",
+  "review_score": 6,
+  "fetched": "2026-12-11T16:23:23+00:00",
   "m": {}
  }
 }
