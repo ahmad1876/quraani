@@ -7819,5 +7819,198 @@
     "due": "2026-12-11T18:45:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "A",
+  "made": "2026-12-11T08:36:01+02:00",
+  "passage": "3:8-9",
+  "ref": "3:8-9",
+  "reciter": "idris-abkar",
+  "duration": 38.87,
+  "clips": [
+   "nasa:exp65:2555",
+   "nasa:exp65:2234",
+   "nasa:exp65:1983",
+   "nasa:exp65:2104",
+   "nasa:exp65:2531",
+   "nasa:exp65:2313"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "live",
+  "format": "standard",
+  "visual": "nasa",
+  "hook": "Our Lord, do not let our hearts deviate after You have guided us.",
+  "review": {
+   "score": 4,
+   "why": "Peaceful recitation and clean captions over Earth timelapse footage, though standard formatting lacks a strong visual hook for general viewers."
+  },
+  "footage_theme": "night-from-space",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-12_A_3-8-9_idris-abkar.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b1b9cae8bef3245b35fef03",
+    "due": "2026-12-12T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1b9cae04d05f6a73756fcf",
+    "due": "2026-12-12T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "B",
+  "made": "2026-12-11T08:36:01+02:00",
+  "passage": "3:8",
+  "ref": "3:8",
+  "reciter": "saud-alshuraim",
+  "duration": 36.4,
+  "clips": [
+   "pexels:38542182",
+   "pexels:33356707",
+   "pexels:34515943",
+   "pexels:27694678",
+   "pexels:30094293",
+   "pexels:39552215",
+   "pexels:27770490"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "reciters",
+  "visual": "stock",
+  "hook": "Same ayah. 3 voices. Which one is yours?",
+  "voices": [
+   "saud-alshuraim",
+   "abdullah-aljuhany",
+   "salah-albudair"
+  ],
+  "voice_names": [
+   "Saud Al-Shuraim",
+   "Abdullah Al-Juhany",
+   "Salah Al-Budair"
+  ],
+  "review": {
+   "score": 7,
+   "why": "A strong interactive hook comparing three recitations over scenic misty mountains encourages viewers to watch completely and comment."
+  },
+  "footage_theme": "fog",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-12_B_3-8_saud-alshuraim.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1b9caf04d05f6a73756fd1",
+    "due": "2026-12-12T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b1b9cb004d05f6a73756fe0",
+    "due": "2026-12-12T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1b9cb004d05f6a73756fe1",
+    "due": "2026-12-12T14:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "C",
+  "made": "2026-12-11T08:36:01+02:00",
+  "passage": "13:28",
+  "ref": "13:28",
+  "reciter": "saud-alshuraim",
+  "duration": 37.5,
+  "clips": [
+   "pexels:39126332",
+   "pexels:30560393",
+   "pexels:30560632",
+   "pexels:28315077",
+   "pexels:30054113",
+   "pexels:38957094",
+   "pexels:28920412"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "reciters",
+  "visual": "stock",
+  "hook": "Same ayah. 3 voices. Which one is yours?",
+  "voices": [
+   "saud-alshuraim",
+   "saad-alghamdi",
+   "abdullah-aljuhany"
+  ],
+  "voice_names": [
+   "Saud Al-Shuraim",
+   "Saad Al-Ghamdi",
+   "Abdullah Al-Juhany"
+  ],
+  "review": {
+   "score": 7,
+   "why": "The engaging 3-voice comparison prompt encourages viewers to listen to the end, paired with soothing recitations and scenic night visuals."
+  },
+  "footage_theme": "night",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-12_C_13-28_saud-alshuraim.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1b9cb1661563a3c28b7dc4",
+    "due": "2026-12-12T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b1b9cb1623bb28540509cc4",
+    "due": "2026-12-12T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "E",
+  "made": "2026-12-11T08:36:01+02:00",
+  "passage": "112:1-4",
+  "ref": "112:1-4",
+  "reciter": "yasser-aldosari",
+  "duration": 43.17,
+  "clips": [
+   "pexels:10344364",
+   "pexels:35466391",
+   "pexels:39394633",
+   "pexels:28195838",
+   "pexels:31071158",
+   "pexels:35230515",
+   "pexels:28874103",
+   "pexels:36674796",
+   "pexels:30991021"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "reciters",
+  "visual": "stock",
+  "hook": "Same ayah. 4 voices. Which one is yours?",
+  "voices": [
+   "yasser-aldosari",
+   "saud-alshuraim",
+   "fares-abbad",
+   "ahmed-alajmi"
+  ],
+  "voice_names": [
+   "Yasser Al-Dosari",
+   "Saud Al-Shuraim",
+   "Fares Abbad",
+   "Ahmed Al-Ajmi"
+  ],
+  "review": {
+   "score": 7,
+   "why": "Engaging interactive prompt comparing beloved reciters against beautiful nature visuals keeps viewers watching to choose their favorite."
+  },
+  "footage_theme": "coast",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-12_E_112-1-4_yasser-aldosari.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1b9cb204d05f6a73756fe2",
+    "due": "2026-12-12T04:00:00.000Z"
+   }
+  }
  }
 ]
