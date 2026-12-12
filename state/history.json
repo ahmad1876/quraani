@@ -8012,5 +8012,186 @@
     "due": "2026-12-12T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "A",
+  "made": "2026-12-12T08:32:25+02:00",
+  "passage": "1:1-7",
+  "ref": "1:1-6",
+  "reciter": "maher-almuaiqly",
+  "duration": 37.9,
+  "clips": [
+   "pexels:36166627",
+   "pexels:30209746",
+   "pexels:35052258",
+   "pexels:32486345",
+   "pexels:37591340",
+   "mixkit:51689",
+   "pexels:39633159",
+   "pexels:38246027"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "The prayer we repeat in every rak'ah.",
+  "review": {
+   "score": 5,
+   "why": "Beautiful mountain visuals and clear recitation create a peaceful atmosphere, though the format is very common."
+  },
+  "footage_theme": "mountains",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-13_A_1-1-7_maher-almuaiqly.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b1ced77bc9ba00e324efee8",
+    "due": "2026-12-13T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1ced78bc9ba00e324eff4e",
+    "due": "2026-12-13T17:45:00.000Z"
+   }
+  },
+  "remake_of": "2026-11-30_A"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "B",
+  "made": "2026-12-12T08:32:25+02:00",
+  "passage": "2:201",
+  "ref": "2:201",
+  "reciter": "saud-alshuraim",
+  "duration": 37.53,
+  "clips": [
+   "pexels:35059420",
+   "pexels:10455135",
+   "pexels:36230533",
+   "pexels:29549013",
+   "pexels:29493732",
+   "mixkit:4283",
+   "pexels:19722431",
+   "pexels:30976907"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "reciters",
+  "visual": "stock",
+  "hook": "Same ayah. 3 voices. Which one is yours?",
+  "voices": [
+   "saud-alshuraim",
+   "abdullah-aljuhany",
+   "khalid-aljalil"
+  ],
+  "voice_names": [
+   "Saud Al-Shuraim",
+   "Abdullah Al-Juhany",
+   "Khalid Al-Jalil"
+  ],
+  "review": {
+   "score": 7,
+   "why": "The interactive 3-reciter comparison hook paired with serene winter visuals keeps viewers watching until the end to choose their favorite."
+  },
+  "footage_theme": "snow",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-13_B_2-201_saud-alshuraim.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1ced786424bceeb200298a",
+    "due": "2026-12-13T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b1ced79f30f22d706ae3aeb",
+    "due": "2026-12-13T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1ced79f30f22d706ae3aec",
+    "due": "2026-12-13T14:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "C",
+  "made": "2026-12-12T08:32:25+02:00",
+  "passage": "94:5-6",
+  "ref": "94:5-6",
+  "reciter": "ahmed-alajmi",
+  "duration": 36.84,
+  "clips": [
+   "nasa:exp65:2437",
+   "nasa:exp65:1923",
+   "nasa:exp65:1593",
+   "nasa:exp65:1293",
+   "nasa:exp65:2836"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "reciters",
+  "visual": "nasa",
+  "hook": "Same ayah. 4 voices. Which one is yours?",
+  "voices": [
+   "ahmed-alajmi",
+   "abdulbasit-murattal",
+   "yasser-aldosari",
+   "maher-almuaiqly"
+  ],
+  "voice_names": [
+   "Ahmed Al-Ajmi",
+   "Abdul Basit Abdul Samad",
+   "Yasser Al-Dosari",
+   "Maher Al-Muaiqly"
+  ],
+  "review": {
+   "score": 7,
+   "why": "Comparing four renowned reciters with an engaging interactive hook and serene visuals creates strong retention and viewer engagement."
+  },
+  "footage_theme": "aurora",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-13_C_94-5-6_ahmed-alajmi.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1ced7aeb81417f37f316a2",
+    "due": "2026-12-13T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b1ced7a6424bceeb200298c",
+    "due": "2026-12-13T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "E",
+  "made": "2026-12-12T08:32:25+02:00",
+  "passage": "50:9-11",
+  "ref": "50:9-11",
+  "reciter": "mansour-alsalimi",
+  "duration": 39.5,
+  "clips": [
+   "ai:4edd6d0dcd8cd79f",
+   "ai:4f571236e86768b6",
+   "ai:5b47d536e03489c9",
+   "ai:b0ed5130288e93b7"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "parable",
+  "visual": "ai",
+  "hook": "Have you thanked Him for today's bread?",
+  "ai_visuals": true,
+  "review": {
+   "score": 7,
+   "why": "A reflective hook and beautifully paired scenic nature clips matching the recited Quranic verses create a peaceful, engaging devotional experience."
+  },
+  "footage_theme": "shukr",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-13_E_50-9-11_mansour-alsalimi.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1ced7bbc9ba00e324eff52",
+    "due": "2026-12-13T04:00:00.000Z"
+   }
+  }
  }
 ]
