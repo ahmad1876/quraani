@@ -8193,5 +8193,166 @@
     "due": "2026-12-13T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "A",
+  "made": "2026-12-13T07:13:16+02:00",
+  "passage": "28:24",
+  "ref": "28:24",
+  "reciter": "idris-abkar",
+  "duration": 41.07,
+  "clips": [
+   "pattern:hankin:teal:942168",
+   "pattern:hankin:teal:539266",
+   "pattern:hankin:teal:350809"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "live",
+  "format": "standard",
+  "visual": "pattern",
+  "hook": "My Lord, I am in need of whatever good You send down to me.",
+  "review": {
+   "score": 4,
+   "why": "Beautiful recitation and clear text, but the static geometric background offers limited visual stimulation to stop fast-scrolling viewers."
+  },
+  "footage_theme": "hankin-teal",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-14_A_28-24_idris-abkar.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b1e2c4974fb133409332735",
+    "due": "2026-12-14T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1e2c4974fb133409332736",
+    "due": "2026-12-14T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "B",
+  "made": "2026-12-13T07:13:16+02:00",
+  "passage": "6:59",
+  "ref": "6:59",
+  "reciter": "yasser-aldosari",
+  "duration": 36.4,
+  "clips": [
+   "pattern:hankin:dusk:169602",
+   "pattern:hankin:dusk:725306",
+   "pattern:hankin:dusk:563462"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "pattern",
+  "hook": "With Him are the keys of the unseen.",
+  "review": {
+   "score": 5,
+   "why": "Beautiful Quranic recitation with clean synchronized subtitles, but the static geometric background offers limited visual stimulation to stop casual scrollers."
+  },
+  "footage_theme": "hankin-dusk",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-14_B_6-59_yasser-aldosari.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1e2c4a4e5641fbcca1e81e",
+    "due": "2026-12-14T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b1e2c4a4e5641fbcca1e81f",
+    "due": "2026-12-14T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1e2c4bcc218f1d9786b82f",
+    "due": "2026-12-14T14:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "C",
+  "made": "2026-12-13T07:13:16+02:00",
+  "passage": "21:83-84",
+  "ref": "21:83-84",
+  "reciter": "ahmed-alajmi",
+  "duration": 34.78,
+  "clips": [
+   "nasa:exp65:1268",
+   "nasa:exp65:1244",
+   "nasa:exp65:764",
+   "nasa:exp65:457",
+   "nasa:exp65:1451"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "nasa",
+  "hook": "In pain? Pray like Ayyub prayed.",
+  "review": {
+   "score": 6,
+   "why": "A relatable emotional hook paired with soothing recitation and clean typography over Earth footage engages spiritual viewers effectively."
+  },
+  "footage_theme": "earth-from-space",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-14_C_21-83-84_ahmed-alajmi.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1e2c4c57640054285a043b",
+    "due": "2026-12-14T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b1e2c4c2efac0defcfa0380",
+    "due": "2026-12-14T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "E",
+  "made": "2026-12-13T07:13:16+02:00",
+  "passage": "67:1",
+  "ref": "67:1",
+  "reciter": "abdulbasit-murattal",
+  "duration": 40.14,
+  "clips": [
+   "nasa:exp65:2234",
+   "nasa:exp65:1983",
+   "nasa:exp65:2313",
+   "nasa:exp65:2531",
+   "nasa:exp65:2591",
+   "nasa:exp65:1653"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "reciters",
+  "visual": "nasa",
+  "hook": "Same ayah. 4 voices. Which one is yours?",
+  "voices": [
+   "abdulbasit-murattal",
+   "abdulrahman-alsudais",
+   "yasser-aldosari",
+   "maher-almuaiqly"
+  ],
+  "voice_names": [
+   "Abdul Basit Abdul Samad",
+   "Abdul Rahman Al-Sudais",
+   "Yasser Al-Dosari",
+   "Maher Al-Muaiqly"
+  ],
+  "review": {
+   "score": 7,
+   "why": "Comparing four iconic reciters of the same ayah creates an engaging hook that encourages viewers to watch completely and comment."
+  },
+  "footage_theme": "night-from-space",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-14_E_67-1_abdulbasit-murattal.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1e2c4d57640054285a043c",
+    "due": "2026-12-14T04:00:00.000Z"
+   }
+  }
  }
 ]
