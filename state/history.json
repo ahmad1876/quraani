@@ -8354,5 +8354,166 @@
     "due": "2026-12-14T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "A",
+  "made": "2026-12-14T06:23:31+02:00",
+  "passage": "39:21",
+  "ref": "39:21",
+  "reciter": "saad-alghamdi",
+  "duration": 32.04,
+  "clips": [
+   "ai:da65e2f252e82154",
+   "ai:7e42e910ed717b32",
+   "ai:338b20a7cd343614",
+   "ai:a9b6f56da82b01d5"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "parable",
+  "visual": "ai",
+  "hook": "Do you see where every season is heading?",
+  "ai_visuals": true,
+  "review": {
+   "score": 7,
+   "why": "High-quality scenic footage nicely mirrors the verse's meaning, complemented by clear typography, an engaging hook question, and beautiful recitation."
+  },
+  "footage_theme": "reflection",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-15_A_39-21_saad-alghamdi.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b1f71c15764005428bc498e",
+    "due": "2026-12-15T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1f71c1409ff95798af82fd",
+    "due": "2026-12-15T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "B",
+  "made": "2026-12-14T06:23:31+02:00",
+  "passage": "6:95-96",
+  "ref": "6:95-96",
+  "reciter": "ahmad-alnufais",
+  "duration": 42.53,
+  "clips": [
+   "ai:fbf3c18a9e4e592c",
+   "ai:548200a7cbbc8eea",
+   "ai:7f3534dca9a2235c",
+   "ai:c92d6343c34a4e86"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "parable",
+  "visual": "ai",
+  "hook": "Who opens the seed you could never open?",
+  "ai_visuals": true,
+  "review": {
+   "score": 7,
+   "why": "Engaging opening question paired with aesthetic macro seed visuals and beautiful Quranic recitation matching the verses perfectly."
+  },
+  "footage_theme": "tawheed",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-15_B_6-95-96_ahmad-alnufais.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1f71c25764005428bc4995",
+    "due": "2026-12-15T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b1f71c35764005428bc4998",
+    "due": "2026-12-15T11:15:00.000Z"
+   },
+   "youtube": {
+    "id": "6b1f71c35f81751efe4ae13f",
+    "due": "2026-12-15T14:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "C",
+  "made": "2026-12-14T06:23:31+02:00",
+  "passage": "20:25-28",
+  "ref": "20:25-28",
+  "reciter": "abdulrahman-alsudais",
+  "duration": 35.47,
+  "clips": [
+   "pattern:hankin:teal:949654",
+   "pattern:hankin:teal:893537",
+   "pattern:hankin:teal:397326"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "reciters",
+  "visual": "pattern",
+  "hook": "Same ayah. 3 voices. Which one is yours?",
+  "voices": [
+   "abdulrahman-alsudais",
+   "yasser-aldosari",
+   "ahmed-alajmi"
+  ],
+  "voice_names": [
+   "Abdul Rahman Al-Sudais",
+   "Yasser Al-Dosari",
+   "Ahmed Al-Ajmi"
+  ],
+  "review": {
+   "score": 6,
+   "why": "The interactive 'choose your voice' hook encourages comments, supported by clean typography, though the geometric visual remains mostly static."
+  },
+  "footage_theme": "hankin-teal",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-15_C_20-25-28_abdulrahman-alsudais.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1f71c44e5641fbcc02ffca",
+    "due": "2026-12-15T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b1f71c44e5641fbcc02ffcb",
+    "due": "2026-12-15T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "E",
+  "made": "2026-12-14T06:23:31+02:00",
+  "passage": "76:7-12",
+  "ref": "76:7-9",
+  "reciter": "maher-almuaiqly",
+  "duration": 39.43,
+  "clips": [
+   "nasa:exp65:1203",
+   "nasa:exp65:2013",
+   "nasa:exp65:2175",
+   "nasa:exp65:1419",
+   "nasa:exp65:2411",
+   "nasa:exp65:791"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "nasa",
+  "hook": "They fulfil their vows and fear a Day whose evil will be widespread.",
+  "review": {
+   "score": 5,
+   "why": "Clear typography and beautiful recitation paired with atmospheric Earth imagery offer a soothing, reflective experience for religious audiences."
+  },
+  "footage_theme": "earth-from-space",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-15_E_76-7-12_maher-almuaiqly.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b1f71c44e5641fbcc02ffcc",
+    "due": "2026-12-15T04:00:00.000Z"
+   }
+  }
  }
 ]
