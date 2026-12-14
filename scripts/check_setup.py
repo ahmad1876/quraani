@@ -22,6 +22,18 @@ def report(name: str, good: bool, detail: str = "") -> None:
     print(f"[{'OK' if good else 'MISSING'}] {name}" + (f" - {detail}" if detail else ""), flush=True)
 
 
+def check_hadiths() -> None:
+    """The hadith format: the daily run does the same check before it picks a hadith."""
+    try:
+        import hadith_check
+        items = json.loads((ROOT / "catalog" / "hadiths.json").read_text(encoding="utf-8"))
+        good = hadith_check.usable(items)
+        report("Hadith texts and links", len(good) == len(items), f"{len(good)} of {len(items)} match the source data"
+               + ("" if len(good) == len(items) else "; the daily run leaves out the others (see above)"))
+    except Exception as e:
+        report("Hadith texts and links", False, f"the source data could not be checked: {str(e)[:200]}")
+
+
 def main() -> int:
     # Buffer
     try:
@@ -91,6 +103,8 @@ def main() -> int:
             report("Footage download", r.status in (200, 206), good[0]["url"].split("/")[2])
     except Exception as e:
         report("Footage library", False, str(e)[:200])
+
+    check_hadiths()
 
     # Hosting
     import storage

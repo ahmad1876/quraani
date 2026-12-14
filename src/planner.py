@@ -361,9 +361,10 @@ def pick_format(fmt: str, history: list[dict], rng: random.Random, cfg: dict, da
                 return {"passage": got[0][0], "reciter": got[0][1], "story": st["lines"], "story_id": st["id"]}
         return None
     if fmt == "hadith":
+        import hadith_check  # only hadiths that match the source data (it raises when it cannot check)
+        items = hadith_check.usable(hadiths())
         # every hadith once before any comes back: the ones never posted first, then the longest ago
         last = {h["hadith"]: i for i, h in enumerate(history) if h.get("hadith")}
-        items = hadiths()
         weight = lambda h: PRIORITY_WEIGHT.get(h.get("priority", 2), 1.0)
         order = _weighted_order([h for h in items if h["id"] not in last], weight, rng) + \
             sorted([h for h in items if h["id"] in last], key=lambda h: last[h["id"]])
