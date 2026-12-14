@@ -1,0 +1,994 @@
+[
+ {
+  "id": "ibn-masud-tears",
+  "title": "The Prophet weeps when Ibn Mas'ud recites An-Nisa 4:41",
+  "passage": "4:41-42",
+  "surah": 4,
+  "start": 41,
+  "end": 42,
+  "theme": "akhirah",
+  "priority": 1,
+  "link": "recited",
+  "verse_note": "Ibn Mas'ud was reciting this verse, An-Nisa 4:41, when the Prophet ﷺ told him to stop.",
+  "hook": "The verse that brought the Prophet ﷺ to tears",
+  "lines": [
+   "The Prophet ﷺ said to Ibn Mas'ud: \"Recite the Quran to me.\"",
+   "Ibn Mas'ud said: \"Shall I recite it to you, when it was revealed to you?\"",
+   "The Prophet ﷺ said: \"I like to hear it from another person.\"",
+   "So Ibn Mas'ud recited Surah An-Nisa, until he reached this verse.",
+   "The Prophet ﷺ said: \"Stop!\" His eyes were overflowing with tears."
+  ],
+  "source_line": "Sahih al-Bukhari 5055 · Sahih Muslim 800a",
+  "narrator": "Abdullah ibn Mas'ud",
+  "grade": "agreed",
+  "text": {
+   "ref": "bukhari:5055",
+   "label": "Sahih al-Bukhari 5055",
+   "translator": "Muhsin Khan",
+   "en": "Narrated 'Abdullah (bin Mas'ud): Allah's Messenger (ﷺ) said (to me), \"Recite the Qur'an to me.\" I said, \"Shall I recite (it) to you while it has been revealed to you?\" He said, \"I like to hear it from another person.\" So I recited Surat An-Nisa (The Women) till I reached the Verse: 'How (will it be) then when We bring from each nation a witness, and We bring you (O Muhammad) as a witness against these people.' (4.41) Then he said to me, \"Stop!\" Thereupon I saw his eyes overflowing with tears.",
+   "ar": "حَدَّثَنَا صَدَقَةُ، أَخْبَرَنَا يَحْيَى، عَنْ سُفْيَانَ، عَنْ سُلَيْمَانَ، عَنْ إِبْرَاهِيمَ، عَنْ عَبِيدَةَ، عَنْ عَبْدِ اللَّهِ، قَالَ يَحْيَى بَعْضُ الْحَدِيثِ عَنْ عَمْرِو بْنِ مُرَّةَ، قَالَ لِي النَّبِيُّ صلى الله عليه وسلم. ـ حَدَّثَنَا مُسَدَّدٌ عَنْ يَحْيَى عَنْ سُفْيَانَ عَنِ الأَعْمَشِ عَنْ إِبْرَاهِيمَ عَنْ عَبِيدَةَ عَنْ عَبْدِ اللَّهِ قَالَ الأَعْمَشُ وَبَعْضُ الْحَدِيثِ حَدَّثَنِي عَمْرُو بْنُ مُرَّةَ عَنْ إِبْرَاهِيمَ وَعَنْ أَبِيهِ عَنْ أَبِي الضُّحَى عَنْ عَبْدِ اللَّهِ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" اقْرَأْ عَلَىَّ \". قَالَ قُلْتُ أَقْرَأُ عَلَيْكَ وَعَلَيْكَ أُنْزِلَ قَالَ \" إِنِّي أَشْتَهِي أَنْ أَسْمَعَهُ مِنْ غَيْرِي \". قَالَ فَقَرَأْتُ النِّسَاءَ حَتَّى إِذَا بَلَغْتُ {فَكَيْفَ إِذَا جِئْنَا مِنْ كُلِّ أُمَّةٍ بِشَهِيدٍ وَجِئْنَا بِكَ عَلَى هَؤُلاَءِ شَهِيدًا}. قَالَ لِي \" كُفَّ ـ أَوْ أَمْسِكْ ـ \". فَرَأَيْتُ عَيْنَيْهِ تَذْرِفَانِ."
+  },
+  "refs": [
+   {
+    "ref": "bukhari:5055",
+    "label": "Sahih al-Bukhari 5055",
+    "book": "Virtues of the Qur'an",
+    "url": "https://sunnah.com/bukhari:5055"
+   },
+   {
+    "ref": "bukhari:5050",
+    "label": "Sahih al-Bukhari 5050",
+    "book": "Virtues of the Qur'an",
+    "url": "https://sunnah.com/bukhari:5050"
+   },
+   {
+    "ref": "bukhari:4582",
+    "label": "Sahih al-Bukhari 4582",
+    "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))",
+    "url": "https://sunnah.com/bukhari:4582"
+   },
+   {
+    "ref": "muslim:800a",
+    "label": "Sahih Muslim 800a",
+    "book": "The Book of Prayer - Travellers",
+    "url": "https://sunnah.com/muslim:800a"
+   }
+  ],
+  "background": "Abdullah ibn Mas'ud learned more than seventy surahs directly from the Prophet ﷺ (Sahih al-Bukhari 5000). The Prophet ﷺ named him first among four men to learn the Quran from (Sahih al-Bukhari 3808).",
+  "background_refs": [
+   {
+    "ref": "bukhari:5000",
+    "label": "Sahih al-Bukhari 5000",
+    "book": "Virtues of the Qur'an",
+    "url": "https://sunnah.com/bukhari:5000"
+   },
+   {
+    "ref": "bukhari:3808",
+    "label": "Sahih al-Bukhari 3808",
+    "book": "Merits of the Helpers in Madinah (Ansaar)",
+    "url": "https://sunnah.com/bukhari:3808"
+   }
+  ],
+  "notes": "A virtue of listening to the Quran and of weeping at it. No ruling is taken from it on which the four madhabs differ."
+ },
+ {
+  "id": "ubayy-named",
+  "title": "Allah tells the Prophet to recite Surah Al-Bayyinah to Ubayy ibn Ka'b",
+  "passage": "98:1-5",
+  "surah": 98,
+  "start": 1,
+  "end": 5,
+  "theme": "reflection",
+  "priority": 1,
+  "link": "recited",
+  "verse_note": "Allah ordered the Prophet ﷺ to recite this surah, Al-Bayyinah (98), to Ubayy. This video recites its opening verses.",
+  "hook": "Allah told the Prophet ﷺ to recite this surah to one man",
+  "lines": [
+   "The Prophet ﷺ said to Ubayy ibn Ka'b:",
+   "\"Allah has ordered me to recite this surah to you.\"",
+   "Ubayy asked: \"Did Allah mention me by name?\"",
+   "The Prophet ﷺ said: \"Yes.\" And Ubayy wept."
+  ],
+  "source_line": "Sahih al-Bukhari 4959 · Sahih Muslim 799b",
+  "narrator": "Anas ibn Malik",
+  "grade": "agreed",
+  "text": {
+   "ref": "bukhari:4959",
+   "label": "Sahih al-Bukhari 4959",
+   "translator": "Muhsin Khan",
+   "en": "Narrated Anas bin Malik: The Prophet (ﷺ) said to Ubai (bin Ka'b), \"Allah has ordered me to recite to you: 'Those who disbelieve among the people of the Scripture and among the idolators are not going to stop (from their disbelief).'\" (Sura 98). Ubai said, \"Did Allah mention me by name?\" The Prophet (ﷺ) said, \"Yes.\" On that, Ubai wept.",
+   "ar": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا غُنْدَرٌ، حَدَّثَنَا شُعْبَةُ، سَمِعْتُ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ ـ رضى الله عنه ـ قَالَ النَّبِيُّ صلى الله عليه وسلم لأُبَىٍّ. \" إِنَّ اللَّهَ أَمَرَنِي أَنْ أَقْرَأَ عَلَيْكَ {لَمْ يَكُنِ الَّذِينَ كَفَرُوا} \". قَالَ وَسَمَّانِي قَالَ \" نَعَمْ \". فَبَكَى."
+  },
+  "refs": [
+   {
+    "ref": "bukhari:4959",
+    "label": "Sahih al-Bukhari 4959",
+    "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))",
+    "url": "https://sunnah.com/bukhari:4959"
+   },
+   {
+    "ref": "bukhari:3809",
+    "label": "Sahih al-Bukhari 3809",
+    "book": "Merits of the Helpers in Madinah (Ansaar)",
+    "url": "https://sunnah.com/bukhari:3809"
+   },
+   {
+    "ref": "muslim:799b",
+    "label": "Sahih Muslim 799b",
+    "book": "The Book of Prayer - Travellers",
+    "url": "https://sunnah.com/muslim:799b"
+   },
+   {
+    "ref": "muslim:799e",
+    "label": "Sahih Muslim 799e",
+    "book": "The Book of the Merits of the Companions",
+    "url": "https://sunnah.com/muslim:799e"
+   }
+  ],
+  "background": "The Prophet ﷺ named Ubayy ibn Ka'b among four men to learn the Quran from (Sahih al-Bukhari 3808). In Sahih Muslim (799e), the surah is named: Al-Bayyinah, which opens with \"Lam yakunil-ladhina kafaru\".",
+  "background_refs": [
+   {
+    "ref": "bukhari:3808",
+    "label": "Sahih al-Bukhari 3808",
+    "book": "Merits of the Helpers in Madinah (Ansaar)",
+    "url": "https://sunnah.com/bukhari:3808"
+   },
+   {
+    "ref": "muslim:799e",
+    "label": "Sahih Muslim 799e",
+    "book": "The Book of the Merits of the Companions",
+    "url": "https://sunnah.com/muslim:799e"
+   }
+  ],
+  "notes": "A virtue of a Companion and of the Quran. No ruling, and no difference between the madhabs."
+ },
+ {
+  "id": "cave-two",
+  "title": "Abu Bakr and the Prophet in the cave: the third of them is Allah",
+  "passage": "9:40",
+  "surah": 9,
+  "start": 40,
+  "end": 40,
+  "theme": "hope",
+  "priority": 1,
+  "link": "about",
+  "verse_note": "This verse, At-Tawbah 9:40, speaks of this moment: \"as one of two, when they were in the cave\". Al-Bukhari also narrates this hadith in his commentary on this verse (Sahih al-Bukhari 4663).",
+  "hook": "From inside the cave, Abu Bakr could see their feet",
+  "lines": [
+   "During the Hijrah, the Prophet ﷺ and Abu Bakr hid in a cave.",
+   "Abu Bakr said: \"If any of them looks under his feet, he will see us.\"",
+   "The Prophet ﷺ said: \"O Abu Bakr! What do you think of two, the third of whom is Allah?\""
+  ],
+  "source_line": "Sahih al-Bukhari 3653 · Sahih Muslim 2381",
+  "narrator": "Abu Bakr as-Siddiq",
+  "grade": "agreed",
+  "text": {
+   "ref": "bukhari:3653",
+   "label": "Sahih al-Bukhari 3653",
+   "translator": "Muhsin Khan",
+   "en": "Narrated Abu Bakr: I said to the Prophet (ﷺ) while I was in the Cave, \"If any of them should look under his feet, he would see us.\" He said, \"O Abu Bakr! What do you think of two (persons) the third of whom is Allah?\"",
+   "ar": "حَدَّثَنَا مُحَمَّدُ بْنُ سِنَانٍ، حَدَّثَنَا هَمَّامٌ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، عَنْ أَبِي بَكْرٍ ـ رضى الله عنه ـ قَالَ قُلْتُ لِلنَّبِيِّ صلى الله عليه وسلم وَأَنَا فِي الْغَارِ لَوْ أَنَّ أَحَدَهُمْ نَظَرَ تَحْتَ قَدَمَيْهِ لأَبْصَرَنَا. فَقَالَ \" مَا ظَنُّكَ يَا أَبَا بَكْرٍ بِاثْنَيْنِ اللَّهُ ثَالِثُهُمَا \"."
+  },
+  "refs": [
+   {
+    "ref": "bukhari:3653",
+    "label": "Sahih al-Bukhari 3653",
+    "book": "Companions of the Prophet",
+    "url": "https://sunnah.com/bukhari:3653"
+   },
+   {
+    "ref": "bukhari:4663",
+    "label": "Sahih al-Bukhari 4663",
+    "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))",
+    "url": "https://sunnah.com/bukhari:4663"
+   },
+   {
+    "ref": "bukhari:3922",
+    "label": "Sahih al-Bukhari 3922",
+    "book": "Merits of the Helpers in Madinah (Ansaar)",
+    "url": "https://sunnah.com/bukhari:3922"
+   },
+   {
+    "ref": "muslim:2381",
+    "label": "Sahih Muslim 2381",
+    "book": "The Book of the Merits of the Companions",
+    "url": "https://sunnah.com/muslim:2381"
+   }
+  ],
+  "background": "In the Hijrah from Makkah to Madinah, the Prophet ﷺ and Abu Bakr reached a cave on the mountain of Thawr and stayed there for three nights (Sahih al-Bukhari 3905). Abu Bakr said: \"I saw the feet of the polytheists very close to us as we were in the cave\" (Sahih Muslim 2381).",
+  "background_refs": [
+   {
+    "ref": "bukhari:3905",
+    "label": "Sahih al-Bukhari 3905",
+    "book": "Merits of the Helpers in Madinah (Ansaar)",
+    "url": "https://sunnah.com/bukhari:3905"
+   },
+   {
+    "ref": "muslim:2381",
+    "label": "Sahih Muslim 2381",
+    "book": "The Book of the Merits of the Companions",
+    "url": "https://sunnah.com/muslim:2381"
+   }
+  ],
+  "notes": "Trust in Allah, and a virtue of Abu Bakr. All four Sunni madhabs accept it the same way."
+ },
+ {
+  "id": "kahf-sakinah",
+  "title": "Tranquility comes down on a man reciting Surah Al-Kahf",
+  "passage": "18:1-5",
+  "surah": 18,
+  "start": 1,
+  "end": 5,
+  "theme": "kahf",
+  "priority": 1,
+  "link": "named",
+  "verse_note": "The man in this hadith was reciting Surah Al-Kahf. This video recites its opening verses.",
+  "hook": "A cloud came down while he recited Surah Al-Kahf",
+  "lines": [
+   "A man was reciting Surah Al-Kahf. His horse was tied beside him.",
+   "A cloud came down over him, and it came closer and closer.",
+   "His horse began to jump, as if afraid of something.",
+   "In the morning, the man told the Prophet ﷺ.",
+   "He said: \"That was the Sakinah (tranquility). It came down because of the Quran.\""
+  ],
+  "source_line": "Sahih al-Bukhari 5011 · Sahih Muslim 795a",
+  "narrator": "Al-Bara' ibn Azib",
+  "grade": "agreed",
+  "text": {
+   "ref": "bukhari:5011",
+   "label": "Sahih al-Bukhari 5011",
+   "translator": "Muhsin Khan",
+   "en": "Narrated Al-Bara': A man was reciting Surat Al-Kahf and his horse was tied with two ropes beside him. A cloud came down and spread over that man, and it kept on coming closer and closer to him till his horse started jumping (as if afraid of something). When it was morning, the man came to the Prophet, and told him of that experience. The Prophet (ﷺ) said, \"That was As-Sakina (tranquility) which descended because of (the recitation of) the Qur'an.\"",
+   "ar": "حَدَّثَنَا عَمْرُو بْنُ خَالِدٍ، حَدَّثَنَا زُهَيْرٌ، حَدَّثَنَا أَبُو إِسْحَاقَ، عَنِ الْبَرَاءِ، قَالَ كَانَ رَجُلٌ يَقْرَأُ سُورَةَ الْكَهْفِ وَإِلَى جَانِبِهِ حِصَانٌ مَرْبُوطٌ بِشَطَنَيْنِ فَتَغَشَّتْهُ سَحَابَةٌ فَجَعَلَتْ تَدْنُو وَتَدْنُو وَجَعَلَ فَرَسُهُ يَنْفِرُ فَلَمَّا أَصْبَحَ أَتَى النَّبِيَّ صلى الله عليه وسلم فَذَكَرَ ذَلِكَ لَهُ فَقَالَ \" تِلْكَ السَّكِينَةُ تَنَزَّلَتْ بِالْقُرْآنِ \"."
+  },
+  "refs": [
+   {
+    "ref": "bukhari:5011",
+    "label": "Sahih al-Bukhari 5011",
+    "book": "Virtues of the Qur'an",
+    "url": "https://sunnah.com/bukhari:5011"
+   },
+   {
+    "ref": "bukhari:3614",
+    "label": "Sahih al-Bukhari 3614",
+    "book": "Virtues and Merits of the Prophet (pbuh) and his Companions",
+    "url": "https://sunnah.com/bukhari:3614"
+   },
+   {
+    "ref": "muslim:795a",
+    "label": "Sahih Muslim 795a",
+    "book": "The Book of Prayer - Travellers",
+    "url": "https://sunnah.com/muslim:795a"
+   }
+  ],
+  "background": "In another narration from Al-Bara' (Sahih al-Bukhari 3614), the man was reciting Al-Kahf in his prayer, and the Prophet ﷺ said to him: \"O so-and-so! Recite.\"",
+  "background_refs": [
+   {
+    "ref": "bukhari:3614",
+    "label": "Sahih al-Bukhari 3614",
+    "book": "Virtues and Merits of the Prophet (pbuh) and his Companions",
+    "url": "https://sunnah.com/bukhari:3614"
+   }
+  ],
+  "notes": "A virtue of reciting the Quran. No ruling, and no difference between the madhabs."
+ },
+ {
+  "id": "safa-warning",
+  "title": "The warning on As-Safa and the revelation of Surah Al-Masad",
+  "passage": "111:1-5",
+  "surah": 111,
+  "start": 1,
+  "end": 5,
+  "theme": "reminder",
+  "priority": 2,
+  "link": "revealed",
+  "verse_note": "Allah revealed this surah, Al-Masad (111), after this event.",
+  "hook": "The Prophet ﷺ climbed As-Safa and called the clans of Quraysh",
+  "lines": [
+   "He said: \"If I told you horsemen were coming up this mountain, would you believe me?\"",
+   "They said: \"We have never heard you tell a lie.\"",
+   "He said: \"I am a warner to you of a severe punishment ahead.\"",
+   "Abu Lahab said: \"May you perish! Is this why you gathered us?\"",
+   "Then Allah revealed this surah."
+  ],
+  "source_line": "Sahih al-Bukhari 4971 · Sahih Muslim 208a",
+  "narrator": "Abdullah ibn Abbas",
+  "grade": "agreed",
+  "text": {
+   "ref": "bukhari:4971",
+   "label": "Sahih al-Bukhari 4971",
+   "translator": "Muhsin Khan",
+   "en": "Narrated Ibn 'Abbas: When the Verse: 'And warn your tribe of near kindred.' (26.214) was revealed, Allah's Messenger (ﷺ) went out, and when he had ascended As-Safa mountain, he shouted, \"O Sabahah!\" The people said, \"Who is that?\" Then they gathered around him, whereupon he said, \"Do you see? If I inform you that cavalrymen are proceeding up the side of this mountain, will you believe me?\" They said, \"We have never heard you telling a lie.\" Then he said, \"I am a plain warner to you of a coming severe punishment.\" Abu Lahab said, \"May you perish! You gathered us only for this reason?\" Then Abu Lahab went away. So the \"Surat-ul-Lahab\": 'Perish the hands of Abu Lahab!' (111.1) was revealed.",
+   "ar": "حَدَّثَنَا يُوسُفُ بْنُ مُوسَى، حَدَّثَنَا أَبُو أُسَامَةَ، حَدَّثَنَا الأَعْمَشُ، حَدَّثَنَا عَمْرُو بْنُ مُرَّةَ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ ـ رضى الله عنهما ـ قَالَ لَمَّا نَزَلَتْ {وَأَنْذِرْ عَشِيرَتَكَ الأَقْرَبِينَ} وَرَهْطَكَ مِنْهُمُ الْمُخْلَصِينَ، خَرَجَ رَسُولُ اللَّهِ صلى الله عليه وسلم حَتَّى صَعِدَ الصَّفَا فَهَتَفَ \" يَا صَبَاحَاهْ \". فَقَالُوا مَنْ هَذَا، فَاجْتَمَعُوا إِلَيْهِ. فَقَالَ \" أَرَأَيْتُمْ إِنْ أَخْبَرْتُكُمْ أَنَّ خَيْلاً تَخْرُجُ مِنْ سَفْحِ هَذَا الْجَبَلِ أَكُنْتُمْ مُصَدِّقِيَّ \". قَالُوا مَا جَرَّبْنَا عَلَيْكَ كَذِبًا. قَالَ \" فَإِنِّي نَذِيرٌ لَكُمْ بَيْنَ يَدَىْ عَذَابٍ شَدِيدٍ \". قَالَ أَبُو لَهَبٍ تَبًّا لَكَ مَا جَمَعْتَنَا إِلاَّ لِهَذَا ثُمَّ قَامَ فَنَزَلَتْ {تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ} وَقَدْ تَبَّ هَكَذَا قَرَأَهَا الأَعْمَشُ يَوْمَئِذٍ."
+  },
+  "refs": [
+   {
+    "ref": "bukhari:4971",
+    "label": "Sahih al-Bukhari 4971",
+    "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))",
+    "url": "https://sunnah.com/bukhari:4971"
+   },
+   {
+    "ref": "bukhari:4770",
+    "label": "Sahih al-Bukhari 4770",
+    "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))",
+    "url": "https://sunnah.com/bukhari:4770"
+   },
+   {
+    "ref": "muslim:208a",
+    "label": "Sahih Muslim 208a",
+    "book": "The Book of Faith",
+    "url": "https://sunnah.com/muslim:208a"
+   }
+  ],
+  "background": "This was in Makkah, after Allah revealed: \"And warn your closest kindred\" (Ash-Shu'ara 26:214). In another narration, he called out to the clans of Quraysh: \"O Bani Fihr! O Bani Adi!\" (Sahih al-Bukhari 4770).",
+  "background_refs": [
+   {
+    "ref": "bukhari:4770",
+    "label": "Sahih al-Bukhari 4770",
+    "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))",
+    "url": "https://sunnah.com/bukhari:4770"
+   }
+  ],
+  "notes": "The reason a surah was revealed. No ruling, and no difference between the madhabs."
+ },
+ {
+  "id": "moon-split",
+  "title": "The moon splits in two",
+  "passage": "54:1-5",
+  "surah": 54,
+  "start": 1,
+  "end": 5,
+  "theme": "akhirah",
+  "priority": 1,
+  "link": "about",
+  "verse_note": "This surah opens with this event: \"The Hour has come near, and the moon has split\" (Al-Qamar 54:1). Al-Bukhari narrates this hadith in his commentary on this surah.",
+  "hook": "When the moon split in two",
+  "lines": [
+   "The people of Makkah asked the Prophet ﷺ to show them a miracle.",
+   "The moon split into two parts.",
+   "One part stayed over the mountain, and the other part went beyond it.",
+   "The Prophet ﷺ said: \"Be witnesses.\""
+  ],
+  "source_line": "Sahih al-Bukhari 4864 · Sahih Muslim 2800c",
+  "narrator": "Abdullah ibn Mas'ud",
+  "grade": "agreed",
+  "text": {
+   "ref": "bukhari:4864",
+   "label": "Sahih al-Bukhari 4864",
+   "translator": "Muhsin Khan",
+   "en": "Narrated Ibn Masud: During the lifetime of Allah's Messenger (ﷺ) the moon was split into two parts; one part remained over the mountain, and the other part went beyond the mountain. On that, Allah's Messenger (ﷺ) said, \"Witness this miracle.\"",
+   "ar": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا يَحْيَى، عَنْ شُعْبَةَ، وَسُفْيَانَ، عَنِ الأَعْمَشِ، عَنْ إِبْرَاهِيمَ، عَنْ أَبِي مَعْمَرٍ، عَنِ ابْنِ مَسْعُودٍ، قَالَ انْشَقَّ الْقَمَرُ عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فِرْقَتَيْنِ، فِرْقَةً فَوْقَ الْجَبَلِ وَفِرْقَةً دُونَهُ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" اشْهَدُوا \"."
+  },
+  "refs": [
+   {
+    "ref": "bukhari:4864",
+    "label": "Sahih al-Bukhari 4864",
+    "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))",
+    "url": "https://sunnah.com/bukhari:4864"
+   },
+   {
+    "ref": "bukhari:3636",
+    "label": "Sahih al-Bukhari 3636",
+    "book": "Virtues and Merits of the Prophet (pbuh) and his Companions",
+    "url": "https://sunnah.com/bukhari:3636"
+   },
+   {
+    "ref": "bukhari:3869",
+    "label": "Sahih al-Bukhari 3869",
+    "book": "Merits of the Helpers in Madinah (Ansaar)",
+    "url": "https://sunnah.com/bukhari:3869"
+   },
+   {
+    "ref": "muslim:2800c",
+    "label": "Sahih Muslim 2800c",
+    "book": "Characteristics of the Day of Judgment, Paradise, and Hell",
+    "url": "https://sunnah.com/muslim:2800c"
+   }
+  ],
+  "background": "The people of Makkah had asked the Prophet ﷺ to show them a miracle (Sahih al-Bukhari 3637). Ibn Mas'ud was with him at Mina when the moon split (Sahih al-Bukhari 3869).",
+  "background_refs": [
+   {
+    "ref": "bukhari:3637",
+    "label": "Sahih al-Bukhari 3637",
+    "book": "Virtues and Merits of the Prophet (pbuh) and his Companions",
+    "url": "https://sunnah.com/bukhari:3637"
+   },
+   {
+    "ref": "bukhari:3869",
+    "label": "Sahih al-Bukhari 3869",
+    "book": "Merits of the Helpers in Madinah (Ansaar)",
+    "url": "https://sunnah.com/bukhari:3869"
+   }
+  ],
+  "notes": "A miracle that all Sunni scholars accept. No ruling, and no difference between the madhabs."
+ },
+ {
+  "id": "highest-companion",
+  "title": "The verse the Prophet recited in his final illness (An-Nisa 4:69)",
+  "passage": "4:69-70",
+  "surah": 4,
+  "start": 69,
+  "end": 70,
+  "theme": "jannah",
+  "priority": 1,
+  "link": "recited",
+  "verse_note": "Aisha heard the Prophet ﷺ recite this verse, An-Nisa 4:69, in his final illness.",
+  "hook": "The verse the Prophet ﷺ recited in his final illness",
+  "lines": [
+   "Aisha heard the Prophet ﷺ say that every prophet who falls ill is given a choice:",
+   "this world, or the Hereafter.",
+   "In his final illness, his voice became very hoarse, and she heard him recite this verse.",
+   "Then she knew: he had been given the choice."
+  ],
+  "source_line": "Sahih al-Bukhari 4586 · Sahih Muslim 2444c",
+  "narrator": "Aisha, Mother of the Believers",
+  "grade": "agreed",
+  "text": {
+   "ref": "bukhari:4586",
+   "label": "Sahih al-Bukhari 4586",
+   "translator": "Muhsin Khan",
+   "en": "Narrated 'Aisha: I heard Allah's Messenger (ﷺ) saying, \"No prophet gets sick but he is given the choice to select either this world or the Hereafter.\" 'Aisha added: During his fatal illness, his voice became very husky and I heard him saying: \"In the company of those whom is the Grace of Allah, of the prophets, the Siddiqin (those followers of the prophets who were first and foremost to believe in them), the martyrs and the pious.\" (4.69) And from this I came to know that he has been given the option.",
+   "ar": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ حَوْشَبٍ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ، عَنْ أَبِيهِ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ ـ رضى الله عنها ـ قَالَتْ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ \" مَا مِنْ نَبِيٍّ يَمْرَضُ إِلاَّ خُيِّرَ بَيْنَ الدُّنْيَا وَالآخِرَةِ \". وَكَانَ فِي شَكْوَاهُ الَّذِي قُبِضَ فِيهِ أَخَذَتْهُ بُحَّةٌ شَدِيدَةٌ فَسَمِعْتُهُ يَقُولُ {مَعَ الَّذِينَ أَنْعَمَ اللَّهُ عَلَيْهِمْ مِنَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ وَالصَّالِحِينَ} فَعَلِمْتُ أَنَّهُ خُيِّرَ."
+  },
+  "refs": [
+   {
+    "ref": "bukhari:4586",
+    "label": "Sahih al-Bukhari 4586",
+    "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))",
+    "url": "https://sunnah.com/bukhari:4586"
+   },
+   {
+    "ref": "bukhari:4435",
+    "label": "Sahih al-Bukhari 4435",
+    "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)",
+    "url": "https://sunnah.com/bukhari:4435"
+   },
+   {
+    "ref": "muslim:2444c",
+    "label": "Sahih Muslim 2444c",
+    "book": "The Book of the Merits of the Companions",
+    "url": "https://sunnah.com/muslim:2444c"
+   }
+  ],
+  "background": "In his final illness, the Prophet ﷺ stayed in Aisha's house, and he died there (Sahih al-Bukhari 4450). His last words were: \"O Allah! (with) the highest companion\" (Sahih al-Bukhari 4463).",
+  "background_refs": [
+   {
+    "ref": "bukhari:4450",
+    "label": "Sahih al-Bukhari 4450",
+    "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)",
+    "url": "https://sunnah.com/bukhari:4450"
+   },
+   {
+    "ref": "bukhari:4463",
+    "label": "Sahih al-Bukhari 4463",
+    "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)",
+    "url": "https://sunnah.com/bukhari:4463"
+   }
+  ],
+  "notes": "An event at the end of the Prophet's life. No ruling, and no difference between the madhabs."
+ },
+ {
+  "id": "grateful-servant",
+  "title": "Should I not be a thankful servant?",
+  "passage": "48:1-4",
+  "surah": 48,
+  "start": 1,
+  "end": 4,
+  "need": 2,
+  "theme": "shukr",
+  "priority": 1,
+  "link": "quoted",
+  "verse_note": "The words of forgiveness in this hadith come from this surah, Al-Fath 48:2.",
+  "hook": "His feet became swollen from praying at night",
+  "lines": [
+   "Someone said to him: \"Allah has forgiven your past and future faults.\"",
+   "He said: \"Should I not be a thankful servant?\"",
+   "Those words of forgiveness are in this surah, Al-Fath."
+  ],
+  "source_line": "Sahih al-Bukhari 4836 · Sahih Muslim 2819a",
+  "narrator": "Al-Mughirah ibn Shu'bah",
+  "grade": "agreed",
+  "text": {
+   "ref": "bukhari:4836",
+   "label": "Sahih al-Bukhari 4836",
+   "translator": "Muhsin Khan",
+   "en": "Narrated Al-Mughira: The Prophet (ﷺ) used to offer night prayers till his feet became swollen. Somebody said to him, \"Allah has forgiven you your faults of the past and those to follow.\" On that, he said, \"Shouldn't I be a thankful slave (of Allah)?\"",
+   "ar": "حَدَّثَنَا صَدَقَةُ بْنُ الْفَضْلِ، أَخْبَرَنَا ابْنُ عُيَيْنَةَ، حَدَّثَنَا زِيَادٌ، أَنَّهُ سَمِعَ الْمُغِيرَةَ، يَقُولُ قَامَ النَّبِيُّ صلى الله عليه وسلم حَتَّى تَوَرَّمَتْ قَدَمَاهُ فَقِيلَ لَهُ غَفَرَ اللَّهُ لَكَ مَا تَقَدَّمَ مِنْ ذَنْبِكَ وَمَا تَأَخَّرَ قَالَ \" أَفَلاَ أَكُونُ عَبْدًا شَكُورًا \"."
+  },
+  "refs": [
+   {
+    "ref": "bukhari:4836",
+    "label": "Sahih al-Bukhari 4836",
+    "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))",
+    "url": "https://sunnah.com/bukhari:4836"
+   },
+   {
+    "ref": "bukhari:1130",
+    "label": "Sahih al-Bukhari 1130",
+    "book": "Prayer at Night (Tahajjud)",
+    "url": "https://sunnah.com/bukhari:1130"
+   },
+   {
+    "ref": "muslim:2819a",
+    "label": "Sahih Muslim 2819a",
+    "book": "Characteristics of the Day of Judgment, Paradise, and Hell",
+    "url": "https://sunnah.com/muslim:2819a"
+   }
+  ],
+  "background": "Surah Al-Fath was revealed as the Prophet ﷺ returned from Al-Hudaybiyah (Sahih Muslim 1786a). Aisha also asked him why he prayed so long, and he gave the same answer (Sahih al-Bukhari 4837).",
+  "background_refs": [
+   {
+    "ref": "muslim:1786a",
+    "label": "Sahih Muslim 1786a",
+    "book": "The Book of Jihad and Expeditions",
+    "url": "https://sunnah.com/muslim:1786a"
+   },
+   {
+    "ref": "bukhari:4837",
+    "label": "Sahih al-Bukhari 4837",
+    "book": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))",
+    "url": "https://sunnah.com/bukhari:4837"
+   }
+  ],
+  "notes": "Thankfulness shown through worship. Night prayer is recommended in all four madhabs; no difference between them."
+ },
+ {
+  "id": "abu-bakr-speech",
+  "title": "Abu Bakr on the day the Prophet died: Ali 'Imran 3:144",
+  "passage": "3:144-145",
+  "surah": 3,
+  "start": 144,
+  "end": 145,
+  "theme": "reminder",
+  "priority": 1,
+  "link": "recited",
+  "verse_note": "Abu Bakr recited this verse, Ali 'Imran 3:144, on the day the Prophet ﷺ died.",
+  "hook": "The day the Prophet ﷺ died",
+  "lines": [
+   "Umar stood up and said: \"By Allah! The Messenger of Allah is not dead!\"",
+   "Then Abu Bakr came. He uncovered his face, kissed him and wept.",
+   "He said to the people: \"Whoever worshipped Muhammad, Muhammad has died.\"",
+   "\"But whoever worshipped Allah, Allah is alive and will never die.\"",
+   "Then he recited this verse."
+  ],
+  "source_line": "Sahih al-Bukhari 1241",
+  "narrator": "Aisha and Abdullah ibn Abbas",
+  "grade": "bukhari",
+  "text": {
+   "ref": "bukhari:1241",
+   "label": "Sahih al-Bukhari 1241, 1242",
+   "translator": "Muhsin Khan",
+   "en": "Narrated 'Aisha: Abu Bakr came riding his horse from his dwelling place in As-Sunh. He got down from it, entered the Mosque and did not speak with anybody till he came to me and went directly to the Prophet, who was covered with a marked blanket. Abu Bakr uncovered his face. He knelt down and kissed him and then started weeping and said, \"My father and my mother be sacrificed for you, O Allah's Prophet! Allah will not combine two deaths on you. You have died the death which was written for you.\" Narrated Abu Salama from Ibn 'Abbas: Abu Bakr came out and 'Umar was addressing the people, and Abu Bakr told him to sit down but 'Umar refused. Abu Bakr again told him to sit down but 'Umar again refused. Then Abu Bakr recited the Tashah-hud (i.e. none has the right to be worshipped but Allah and Muhammad is Allah's Messenger (ﷺ)) and the people attended to Abu Bakr and left 'Umar. Abu Bakr said, \"Amma ba'du, whoever amongst you worshipped Muhammad, then Muhammad is dead, but whoever worshipped Allah, Allah is alive and will never die. Allah said: 'Muhammad is no more than an Apostle and indeed (many) Apostles have passed away before him ..(up to the) grateful.'\" (3.144) (The narrator added, \"By Allah, it was as if the people never knew that Allah had revealed this verse before till Abu Bakr recited it and then whoever heard it, started reciting it.\")",
+   "ar": "حَدَّثَنَا بِشْرُ بْنُ مُحَمَّدٍ، أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنِي مَعْمَرٌ، وَيُونُسُ، عَنِ الزُّهْرِيِّ، قَالَ أَخْبَرَنِي أَبُو سَلَمَةَ، أَنَّ عَائِشَةَ ـ رضى الله عنها ـ زَوْجَ النَّبِيِّ صلى الله عليه وسلم أَخْبَرَتْهُ قَالَتْ أَقْبَلَ أَبُو بَكْرٍ ـ رضى الله عنه ـ عَلَى فَرَسِهِ مِنْ مَسْكَنِهِ بِالسُّنْحِ حَتَّى نَزَلَ، فَدَخَلَ الْمَسْجِدَ، فَلَمْ يُكَلِّمِ النَّاسَ، حَتَّى نَزَلَ فَدَخَلَ عَلَى عَائِشَةَ ـ رضى الله عنها ـ فَتَيَمَّمَ النَّبِيَّ صلى الله عليه وسلم وَهُوَ مُسَجًّى بِبُرْدِ حِبَرَةٍ، فَكَشَفَ عَنْ وَجْهِهِ، ثُمَّ أَكَبَّ عَلَيْهِ فَقَبَّلَهُ ثُمَّ بَكَى فَقَالَ بِأَبِي أَنْتَ يَا نَبِيَّ اللَّهِ، لاَ يَجْمَعُ اللَّهُ عَلَيْكَ مَوْتَتَيْنِ، أَمَّا الْمَوْتَةُ الَّتِي كُتِبَتْ عَلَيْكَ فَقَدْ مُتَّهَا. قَالَ أَبُو سَلَمَةَ فَأَخْبَرَنِي ابْنُ عَبَّاسٍ ـ رضى الله عنهما ـ أَنَّ أَبَا بَكْرٍ ـ رضى الله عنه ـ خَرَجَ وَعُمَرُ ـ رضى الله عنه ـ يُكَلِّمُ النَّاسَ. فَقَالَ اجْلِسْ. فَأَبَى. فَقَالَ اجْلِسْ. فَأَبَى، فَتَشَهَّدَ أَبُو بَكْرٍ ـ رضى الله عنه ـ فَمَالَ إِلَيْهِ النَّاسُ، وَتَرَكُوا عُمَرَ فَقَالَ أَمَّا بَعْدُ، فَمَنْ كَانَ مِنْكُمْ يَعْبُدُ مُحَمَّدًا صلى الله عليه وسلم فَإِنَّ مُحَمَّدًا صلى الله عليه وسلم قَدْ مَاتَ، وَمَنْ كَانَ يَعْبُدُ اللَّهَ فَإِنَّ اللَّهَ حَىٌّ لاَ يَمُوتُ، قَالَ اللَّهُ تَعَالَى {وَمَا مُحَمَّدٌ إِلاَّ رَسُولٌ} إِلَى {الشَّاكِرِينَ} وَاللَّهِ لَكَأَنَّ النَّاسَ لَمْ يَكُونُوا يَعْلَمُونَ أَنَّ اللَّهَ أَنْزَلَ الآيَةَ حَتَّى تَلاَهَا أَبُو بَكْرٍ ـ رضى الله عنه ـ فَتَلَقَّاهَا مِنْهُ النَّاسُ، فَمَا يُسْمَعُ بَشَرٌ إِلاَّ يَتْلُوهَا."
+  },
+  "refs": [
+   {
+    "ref": "bukhari:1241",
+    "label": "Sahih al-Bukhari 1241, 1242",
+    "book": "Funerals (Al-Janaa'iz)",
+    "url": "https://sunnah.com/bukhari:1241"
+   },
+   {
+    "ref": "bukhari:3667",
+    "label": "Sahih al-Bukhari 3667, 3668",
+    "book": "Companions of the Prophet",
+    "url": "https://sunnah.com/bukhari:3667"
+   },
+   {
+    "ref": "bukhari:4452",
+    "label": "Sahih al-Bukhari 4452, 4453, 4454",
+    "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)",
+    "url": "https://sunnah.com/bukhari:4452"
+   }
+  ],
+  "background": "The Prophet ﷺ died in Aisha's house (Sahih al-Bukhari 4450). Umar stood up and said: \"By Allah! Allah's Messenger is not dead!\" (Sahih al-Bukhari 3667).",
+  "background_refs": [
+   {
+    "ref": "bukhari:4450",
+    "label": "Sahih al-Bukhari 4450",
+    "book": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)",
+    "url": "https://sunnah.com/bukhari:4450"
+   },
+   {
+    "ref": "bukhari:3667",
+    "label": "Sahih al-Bukhari 3667, 3668",
+    "book": "Companions of the Prophet",
+    "url": "https://sunnah.com/bukhari:3667"
+   }
+  ],
+  "notes": "In Sahih al-Bukhari only (Sahih Muslim does not have it). It is sahih, and no disputed ruling is taken from it."
+ },
+ {
+  "id": "mother-mercy",
+  "title": "A mother among the captives: Allah is more merciful",
+  "passage": "39:53-54",
+  "surah": 39,
+  "start": 53,
+  "end": 54,
+  "theme": "mercy",
+  "priority": 1,
+  "link": "theme",
+  "verse_note": "We chose this verse because it has the same message: \"do not despair of the mercy of Allah\" (Az-Zumar 39:53).",
+  "hook": "A mother among the captives was searching",
+  "lines": [
+   "When she found a child among them, she held it to her chest and nursed it.",
+   "The Prophet ﷺ asked: \"Would this woman throw her child into the Fire?\"",
+   "The Companions said: \"By Allah, never, as long as she has the power not to.\"",
+   "He said: \"Allah is more merciful to His servants than this woman is to her child.\""
+  ],
+  "source_line": "Sahih al-Bukhari 5999 · Sahih Muslim 2754",
+  "narrator": "Umar ibn al-Khattab",
+  "grade": "agreed",
+  "text": {
+   "ref": "muslim:2754",
+   "label": "Sahih Muslim 2754",
+   "translator": "Abdul Hamid Siddiqui",
+   "en": "Umar b. Khattab reported that there were brought some prisoners to Allah's Messenger (ﷺ) amongst whom there was also a woman, who was searching (for someone) and when she found a child amongst the prisoners, she took hold of it, pressed it against her chest and provided it suck. Thereupon Allah's Messenger (ﷺ) said: Do you think this woman would ever afford to throw her child in the Fire? We said: By Allah, so far as it lies in her power, she would never throw the child in Fire. Thereupon Allah's Messenger (ﷺ) said: Allah is more kind to His servants than this woman is to her child.",
+   "ar": "حَدَّثَنِي الْحَسَنُ بْنُ عَلِيٍّ الْحُلْوَانِيُّ، وَمُحَمَّدُ بْنُ سَهْلٍ التَّمِيمِيُّ، - وَاللَّفْظُ لِحَسَنٍ - حَدَّثَنَا ابْنُ أَبِي مَرْيَمَ، حَدَّثَنَا أَبُو غَسَّانَ، حَدَّثَنِي زَيْدُ بْنُ أَسْلَمَ، عَنْ أَبِيهِ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، أَنَّهُ قَالَ قَدِمَ عَلَى رَسُولِ اللَّهِ صلى الله عليه وسلم بِسَبْىٍ فَإِذَا امْرَأَةٌ مِنَ السَّبْىِ تَبْتَغِي إِذَا وَجَدَتْ صَبِيًّا فِي السَّبْىِ أَخَذَتْهُ فَأَلْصَقَتْهُ بِبَطْنِهَا وَأَرْضَعَتْهُ فَقَالَ لَنَا رَسُولُ اللَّهِ صلى الله عليه وسلم \" أَتَرَوْنَ هَذِهِ الْمَرْأَةَ طَارِحَةً وَلَدَهَا فِي النَّارِ \" . قُلْنَا لاَ وَاللَّهِ وَهِيَ تَقْدِرُ عَلَى أَنْ لاَ تَطْرَحَهُ . فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" لَلَّهُ أَرْحَمُ بِعِبَادِهِ مِنْ هَذِهِ بِوَلَدِهَا \" ."
+  },
+  "refs": [
+   {
+    "ref": "muslim:2754",
+    "label": "Sahih Muslim 2754",
+    "book": "The Book of Repentance",
+    "url": "https://sunnah.com/muslim:2754"
+   },
+   {
+    "ref": "bukhari:5999",
+    "label": "Sahih al-Bukhari 5999",
+    "book": "Good Manners and Form (Al-Adab)",
+    "url": "https://sunnah.com/bukhari:5999"
+   }
+  ],
+  "background": "Umar ibn al-Khattab was with the Prophet ﷺ and saw this. Al-Bukhari narrates it in his Book of Good Manners, and Muslim in his Book of Repentance.",
+  "background_refs": [],
+  "notes": "Allah's mercy. No ruling, and no difference between the madhabs."
+ },
+ {
+  "id": "ibrahim-tears",
+  "title": "The Prophet weeps at the death of his son Ibrahim",
+  "passage": "2:155-157",
+  "surah": 2,
+  "start": 155,
+  "end": 157,
+  "need": 156,
+  "theme": "grief",
+  "priority": 1,
+  "link": "theme",
+  "verse_note": "We chose this passage because it has the same message: \"Indeed we belong to Allah, and indeed to Him we will return\" (Al-Baqarah 2:156).",
+  "hook": "The day the Prophet ﷺ lost his baby son",
+  "lines": [
+   "His son Ibrahim was in his last breaths, and the Prophet's eyes began to shed tears.",
+   "Abdur-Rahman ibn Awf said: \"Even you are weeping, O Messenger of Allah?\"",
+   "He said: \"This is mercy.\"",
+   "\"The eyes shed tears and the heart grieves, but we say only what pleases our Lord.\"",
+   "\"O Ibrahim, we are grieved by your parting.\""
+  ],
+  "source_line": "Sahih al-Bukhari 1303 · Sahih Muslim 2315",
+  "narrator": "Anas ibn Malik",
+  "grade": "agreed",
+  "text": {
+   "ref": "bukhari:1303",
+   "label": "Sahih al-Bukhari 1303",
+   "translator": "Muhsin Khan",
+   "en": "Narrated Anas bin Malik: We went with Allah's Messenger (ﷺ) to the blacksmith Abu Saif, and he was the husband of the wet-nurse of Ibrahim (the son of the Prophet). Allah's Messenger (ﷺ) took Ibrahim and kissed him and smelled him and later we entered Abu Saif's house and at that time Ibrahim was in his last breaths, and the eyes of Allah's Messenger (ﷺ) started shedding tears. 'Abdur Rahman bin 'Auf said, \"O Allah's Apostle, even you are weeping!\" He said, \"O Ibn 'Auf, this is mercy.\" Then he wept more and said, \"The eyes are shedding tears and the heart is grieved, and we will not say except what pleases our Lord, O Ibrahim! Indeed we are grieved by your separation.\"",
+   "ar": "حَدَّثَنَا الْحَسَنُ بْنُ عَبْدِ الْعَزِيزِ، حَدَّثَنَا يَحْيَى بْنُ حَسَّانَ، حَدَّثَنَا قُرَيْشٌ ـ هُوَ ابْنُ حَيَّانَ ـ عَنْ ثَابِتٍ، عَنْ أَنَسِ بْنِ مَالِكٍ ـ رضى الله عنه ـ قَالَ دَخَلْنَا مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم عَلَى أَبِي سَيْفٍ الْقَيْنِ ـ وَكَانَ ظِئْرًا لإِبْرَاهِيمَ ـ عَلَيْهِ السَّلاَمُ ـ فَأَخَذَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِبْرَاهِيمَ فَقَبَّلَهُ وَشَمَّهُ، ثُمَّ دَخَلْنَا عَلَيْهِ بَعْدَ ذَلِكَ، وَإِبْرَاهِيمُ يَجُودُ بِنَفْسِهِ، فَجَعَلَتْ عَيْنَا رَسُولِ اللَّهِ صلى الله عليه وسلم تَذْرِفَانِ. فَقَالَ لَهُ عَبْدُ الرَّحْمَنِ بْنُ عَوْفٍ ـ رضى الله عنه ـ وَأَنْتَ يَا رَسُولَ اللَّهِ فَقَالَ \" يَا ابْنَ عَوْفٍ إِنَّهَا رَحْمَةٌ \". ثُمَّ أَتْبَعَهَا بِأُخْرَى فَقَالَ صلى الله عليه وسلم \" إِنَّ الْعَيْنَ تَدْمَعُ، وَالْقَلْبَ يَحْزَنُ، وَلاَ نَقُولُ إِلاَّ مَا يَرْضَى رَبُّنَا، وَإِنَّا بِفِرَاقِكَ يَا إِبْرَاهِيمُ لَمَحْزُونُونَ \". رَوَاهُ مُوسَى عَنْ سُلَيْمَانَ بْنِ الْمُغِيرَةِ عَنْ ثَابِتٍ عَنْ أَنَسٍ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم."
+  },
+  "refs": [
+   {
+    "ref": "bukhari:1303",
+    "label": "Sahih al-Bukhari 1303",
+    "book": "Funerals (Al-Janaa'iz)",
+    "url": "https://sunnah.com/bukhari:1303"
+   },
+   {
+    "ref": "muslim:2315",
+    "label": "Sahih Muslim 2315",
+    "book": "The Book of Virtues",
+    "url": "https://sunnah.com/muslim:2315"
+   }
+  ],
+  "background": "Ibrahim was the Prophet's young son. The Prophet ﷺ named him after his forefather Ibrahim, and gave him to Umm Saif, the wife of a blacksmith called Abu Saif, to nurse (Sahih Muslim 2315).",
+  "background_refs": [
+   {
+    "ref": "muslim:2315",
+    "label": "Sahih Muslim 2315",
+    "book": "The Book of Virtues",
+    "url": "https://sunnah.com/muslim:2315"
+   }
+  ],
+  "notes": "Tears of grief, with no wailing. All four madhabs permit this; no difference between them."
+ },
+ {
+  "id": "taif-mountains",
+  "title": "The angel of the mountains: I hope for their children",
+  "passage": "9:128-129",
+  "surah": 9,
+  "start": 128,
+  "end": 129,
+  "theme": "mercy",
+  "priority": 1,
+  "link": "theme",
+  "verse_note": "We chose this verse because it has the same message: \"Grievous to him is what you suffer; he is concerned over you\" (At-Tawbah 9:128).",
+  "hook": "Aisha asked: \"Was any day harder for you than Uhud?\"",
+  "lines": [
+   "He said: \"The worst was when I presented myself to Ibn Abd Yalil, and he did not respond.\"",
+   "\"I left in deep sorrow. Then Jibril called me from a cloud above me:\"",
+   "\"Allah has sent you the angel of the mountains.\"",
+   "The angel said: \"If you wish, I will bring the two mountains down on them.\"",
+   "He said: \"No. I hope Allah will bring from them children who worship Him alone.\""
+  ],
+  "source_line": "Sahih al-Bukhari 3231 · Sahih Muslim 1795",
+  "narrator": "Aisha, Mother of the Believers",
+  "grade": "agreed",
+  "text": {
+   "ref": "bukhari:3231",
+   "label": "Sahih al-Bukhari 3231",
+   "translator": "Muhsin Khan",
+   "en": "Narrated 'Aisha: That she asked the Prophet (ﷺ), \"Have you encountered a day harder than the day (of the battle) of Uhud?\" The Prophet (ﷺ) replied, \"Your tribes have troubled me a lot, and the worse trouble was the trouble on the day of 'Aqaba when I presented myself to Ibn 'Abd-Yalail bin 'Abd-Kulal and he did not respond to my demand. So I departed, overwhelmed with excessive sorrow, and proceeded on, and could not relax till I found myself at Qarnath-Tha-alib where I lifted my head towards the sky to see a cloud shading me unexpectedly. I looked up and saw Gabriel in it. He called me saying, 'Allah has heard your people's saying to you, and what they have replied back to you, Allah has sent the Angel of the Mountains to you so that you may order him to do whatever you wish to these people.' The Angel of the Mountains called and greeted me, and then said, \"O Muhammad! Order what you wish. If you like, I will let Al-Akh-Shabain (i.e. two mountains) fall on them.\" The Prophet (ﷺ) said, \"No but I hope that Allah will let them beget children who will worship Allah Alone, and will worship None besides Him.\"",
+   "ar": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا ابْنُ وَهْبٍ، قَالَ أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ، قَالَ حَدَّثَنِي عُرْوَةُ، أَنَّ عَائِشَةَ ـ رضى الله عنها ـ زَوْجَ النَّبِيِّ صلى الله عليه وسلم حَدَّثَتْهُ أَنَّهَا قَالَتْ لِلنَّبِيِّ صلى الله عليه وسلم هَلْ أَتَى عَلَيْكَ يَوْمٌ كَانَ أَشَدَّ مِنْ يَوْمِ أُحُدٍ قَالَ \" لَقَدْ لَقِيتُ مِنْ قَوْمِكِ مَا لَقِيتُ، وَكَانَ أَشَدُّ مَا لَقِيتُ مِنْهُمْ يَوْمَ الْعَقَبَةِ، إِذْ عَرَضْتُ نَفْسِي عَلَى ابْنِ عَبْدِ يَالِيلَ بْنِ عَبْدِ كُلاَلٍ، فَلَمْ يُجِبْنِي إِلَى مَا أَرَدْتُ، فَانْطَلَقْتُ وَأَنَا مَهْمُومٌ عَلَى وَجْهِي، فَلَمْ أَسْتَفِقْ إِلاَّ وَأَنَا بِقَرْنِ الثَّعَالِبِ، فَرَفَعْتُ رَأْسِي، فَإِذَا أَنَا بِسَحَابَةٍ قَدْ أَظَلَّتْنِي، فَنَظَرْتُ فَإِذَا فِيهَا جِبْرِيلُ فَنَادَانِي فَقَالَ إِنَّ اللَّهَ قَدْ سَمِعَ قَوْلَ قَوْمِكَ لَكَ وَمَا رَدُّوا عَلَيْكَ، وَقَدْ بَعَثَ إِلَيْكَ مَلَكَ الْجِبَالِ لِتَأْمُرَهُ بِمَا شِئْتَ فِيهِمْ، فَنَادَانِي مَلَكُ الْجِبَالِ، فَسَلَّمَ عَلَىَّ ثُمَّ قَالَ يَا مُحَمَّدُ، فَقَالَ ذَلِكَ فِيمَا شِئْتَ، إِنْ شِئْتَ أَنْ أُطْبِقَ عَلَيْهِمِ الأَخْشَبَيْنِ، فَقَالَ النَّبِيُّ صلى الله عليه وسلم بَلْ أَرْجُو أَنْ يُخْرِجَ اللَّهُ مِنْ أَصْلاَبِهِمْ مَنْ يَعْبُدُ اللَّهَ وَحْدَهُ لاَ يُشْرِكُ بِهِ شَيْئًا \"."
+  },
+  "refs": [
+   {
+    "ref": "bukhari:3231",
+    "label": "Sahih al-Bukhari 3231",
+    "book": "Beginning of Creation",
+    "url": "https://sunnah.com/bukhari:3231"
+   },
+   {
+    "ref": "muslim:1795",
+    "label": "Sahih Muslim 1795",
+    "book": "The Book of Jihad and Expeditions",
+    "url": "https://sunnah.com/muslim:1795"
+   }
+  ],
+  "background": "At the Battle of Uhud, the Prophet's face was injured and his helmet was crushed (Sahih Muslim 1790a). But when Aisha asked, he named another day as harder.",
+  "background_refs": [
+   {
+    "ref": "muslim:1790a",
+    "label": "Sahih Muslim 1790a",
+    "book": "The Book of Jihad and Expeditions",
+    "url": "https://sunnah.com/muslim:1790a"
+   }
+  ],
+  "notes": "The Prophet's mercy to those who turned him away. No ruling, and no difference between the madhabs."
+ },
+ {
+  "id": "bedouin-cloak",
+  "title": "A Bedouin pulls the Prophet's cloak, and he smiles",
+  "passage": "3:159",
+  "surah": 3,
+  "start": 159,
+  "end": 159,
+  "theme": "character",
+  "priority": 1,
+  "link": "theme",
+  "verse_note": "We chose this verse because it has the same message: \"So by mercy from Allah, you were lenient with them\" (Ali 'Imran 3:159).",
+  "hook": "A Bedouin pulled the cloak of the Prophet ﷺ",
+  "lines": [
+   "He pulled it so hard that its thick hem left a mark on his shoulder.",
+   "Then he said: \"Order something for me from Allah's wealth that you have.\"",
+   "The Prophet ﷺ turned to him and smiled,",
+   "and ordered that a gift be given to him."
+  ],
+  "source_line": "Sahih al-Bukhari 3149 · Sahih Muslim 1057a",
+  "narrator": "Anas ibn Malik",
+  "grade": "agreed",
+  "text": {
+   "ref": "bukhari:3149",
+   "label": "Sahih al-Bukhari 3149",
+   "translator": "Muhsin Khan",
+   "en": "Narrated Anas bin Malik: While I was walking with the Prophet (ﷺ) who was wearing a Najrani outer garment with a thick hem, a bedouin came upon the Prophet (ﷺ) and pulled his garment so violently that I could recognize the impress of the hem of the garment on his shoulder, caused by the violence of his pull. Then the bedouin said, \"Order for me something from Allah's Fortune which you have.\" The Prophet (ﷺ) turned to him and smiled, and ordered that a gift be given to him.",
+   "ar": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، حَدَّثَنَا مَالِكٌ، عَنْ إِسْحَاقَ بْنِ عَبْدِ اللَّهِ، عَنْ أَنَسِ بْنِ مَالِكٍ ـ رضى الله عنه قَالَ كُنْتُ أَمْشِي مَعَ النَّبِيِّ صلى الله عليه وسلم وَعَلَيْهِ بُرْدٌ نَجْرَانِيٌّ غَلِيظُ الْحَاشِيَةِ، فَأَدْرَكَهُ أَعْرَابِيٌّ فَجَذَبَهُ جَذْبَةً شَدِيدَةً، حَتَّى نَظَرْتُ إِلَى صَفْحَةِ عَاتِقِ النَّبِيِّ صلى الله عليه وسلم قَدْ أَثَّرَتْ بِهِ حَاشِيَةُ الرِّدَاءِ مِنْ شِدَّةِ جَذْبَتِهِ، ثُمَّ قَالَ مُرْ لِي مِنْ مَالِ اللَّهِ الَّذِي عِنْدَكَ. فَالْتَفَتَ إِلَيْهِ، فَضَحِكَ ثُمَّ أَمَرَ لَهُ بِعَطَاءٍ."
+  },
+  "refs": [
+   {
+    "ref": "bukhari:3149",
+    "label": "Sahih al-Bukhari 3149",
+    "book": "One-fifth of Booty to the Cause of Allah (Khumus)",
+    "url": "https://sunnah.com/bukhari:3149"
+   },
+   {
+    "ref": "bukhari:6088",
+    "label": "Sahih al-Bukhari 6088",
+    "book": "Good Manners and Form (Al-Adab)",
+    "url": "https://sunnah.com/bukhari:6088"
+   },
+   {
+    "ref": "muslim:1057a",
+    "label": "Sahih Muslim 1057a",
+    "book": "The Book of Zakat",
+    "url": "https://sunnah.com/muslim:1057a"
+   }
+  ],
+  "background": "Anas ibn Malik was walking with the Prophet ﷺ and saw this himself. Anas served the Prophet ﷺ for ten years (Sahih al-Bukhari 6038).",
+  "background_refs": [
+   {
+    "ref": "bukhari:6038",
+    "label": "Sahih al-Bukhari 6038",
+    "book": "Good Manners and Form (Al-Adab)",
+    "url": "https://sunnah.com/bukhari:6038"
+   }
+  ],
+  "notes": "Patience and generosity. No ruling on which the madhabs differ."
+ },
+ {
+  "id": "anas-ten-years",
+  "title": "Ten years of service and not one harsh word",
+  "passage": "68:1-7",
+  "surah": 68,
+  "start": 1,
+  "end": 7,
+  "need": 4,
+  "theme": "character",
+  "priority": 1,
+  "link": "theme",
+  "verse_note": "We chose this passage because it has the same message: \"And indeed, you are of a great moral character\" (Al-Qalam 68:4).",
+  "hook": "Ten years serving the Prophet ﷺ. Not one harsh word.",
+  "lines": [
+   "When the Prophet ﷺ came to Madinah, Abu Talha brought him the young Anas.",
+   "Anas said: \"I served the Prophet ﷺ for ten years.\"",
+   "\"He never said 'Uff' (a word of annoyance) to me.\"",
+   "\"He never asked: Why did you do this? Or: Why did you not do that?\""
+  ],
+  "source_line": "Sahih al-Bukhari 6038 · Sahih Muslim 2309a",
+  "narrator": "Anas ibn Malik",
+  "grade": "agreed",
+  "text": {
+   "ref": "bukhari:6038",
+   "label": "Sahih al-Bukhari 6038",
+   "translator": "Muhsin Khan",
+   "en": "Narrated Anas: I served the Prophet (ﷺ) for ten years, and he never said to me, \"Uf\" (a minor harsh word denoting impatience) and never blamed me by saying, \"Why did you do so or why didn't you do so?\"",
+   "ar": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، سَمِعَ سَلاَّمَ بْنَ مِسْكِينٍ، قَالَ سَمِعْتُ ثَابِتًا، يَقُولُ حَدَّثَنَا أَنَسٌ ـ رضى الله عنه ـ قَالَ خَدَمْتُ النَّبِيَّ صلى الله عليه وسلم عَشْرَ سِنِينَ، فَمَا قَالَ لِي أُفٍّ. وَلاَ لِمَ صَنَعْتَ وَلاَ أَلاَّ صَنَعْتَ."
+  },
+  "refs": [
+   {
+    "ref": "bukhari:6038",
+    "label": "Sahih al-Bukhari 6038",
+    "book": "Good Manners and Form (Al-Adab)",
+    "url": "https://sunnah.com/bukhari:6038"
+   },
+   {
+    "ref": "muslim:2309a",
+    "label": "Sahih Muslim 2309a",
+    "book": "The Book of Virtues",
+    "url": "https://sunnah.com/muslim:2309a"
+   }
+  ],
+  "background": "When the Prophet ﷺ came to Madinah, Abu Talha took Anas by the hand to him and said: \"Anas is a prudent young boy, and he will serve you\" (Sahih Muslim 2309c).",
+  "background_refs": [
+   {
+    "ref": "muslim:2309c",
+    "label": "Sahih Muslim 2309c",
+    "book": "The Book of Virtues",
+    "url": "https://sunnah.com/muslim:2309c"
+   }
+  ],
+  "notes": "The Prophet's character. No ruling, and no difference between the madhabs."
+ },
+ {
+  "id": "khadijah-salam",
+  "title": "Allah sends His greeting of peace to Khadijah",
+  "passage": "35:34-35",
+  "surah": 35,
+  "start": 34,
+  "end": 35,
+  "need": 35,
+  "theme": "jannah",
+  "priority": 1,
+  "link": "theme",
+  "verse_note": "We chose this passage because it has the same message: \"There touches us not in it any fatigue\" (Fatir 35:35).",
+  "hook": "Allah sent His greeting of peace to Khadijah",
+  "lines": [
+   "Jibril came to the Prophet ﷺ and said: \"Here is Khadijah, coming with a dish of food.\"",
+   "\"When she reaches you, greet her with peace from her Lord, and from me.\"",
+   "\"And give her good news of a house in Paradise, with no noise and no fatigue in it.\""
+  ],
+  "source_line": "Sahih al-Bukhari 3820 · Sahih Muslim 2432",
+  "narrator": "Abu Hurayrah",
+  "grade": "agreed",
+  "text": {
+   "ref": "bukhari:3820",
+   "label": "Sahih al-Bukhari 3820",
+   "translator": "Muhsin Khan",
+   "en": "Narrated Abu Huraira: Gabriel came to the Prophet (ﷺ) and said, \"O Allah's Messenger (ﷺ)! This is Khadija coming to you with a dish having meat soup (or some food or drink). When she reaches you, greet her on behalf of her Lord (i.e. Allah) and on my behalf, and give her the glad tidings of having a Qasab palace in Paradise wherein there will be neither any noise nor any fatigue (trouble).\"",
+   "ar": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنْ عُمَارَةَ، عَنْ أَبِي زُرْعَةَ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ أَتَى جِبْرِيلُ النَّبِيَّ صلى الله عليه وسلم فَقَالَ يَا رَسُولَ اللَّهِ هَذِهِ خَدِيجَةُ قَدْ أَتَتْ مَعَهَا إِنَاءٌ فِيهِ إِدَامٌ أَوْ طَعَامٌ أَوْ شَرَابٌ، فَإِذَا هِيَ أَتَتْكَ فَاقْرَأْ عَلَيْهَا السَّلاَمَ مِنْ رَبِّهَا وَمِنِّي، وَبَشِّرْهَا بِبَيْتٍ فِي الْجَنَّةِ مِنْ قَصَبٍ، لاَ صَخَبَ فِيهِ وَلاَ نَصَبَ."
+  },
+  "refs": [
+   {
+    "ref": "bukhari:3820",
+    "label": "Sahih al-Bukhari 3820",
+    "book": "Merits of the Helpers in Madinah (Ansaar)",
+    "url": "https://sunnah.com/bukhari:3820"
+   },
+   {
+    "ref": "bukhari:7497",
+    "label": "Sahih al-Bukhari 7497",
+    "book": "Oneness, Uniqueness of Allah (Tawheed)",
+    "url": "https://sunnah.com/bukhari:7497"
+   },
+   {
+    "ref": "muslim:2432",
+    "label": "Sahih Muslim 2432",
+    "book": "The Book of the Merits of the Companions",
+    "url": "https://sunnah.com/muslim:2432"
+   }
+  ],
+  "background": "Khadijah was the Prophet's wife, and he did not marry any other woman until she died (Sahih Muslim 2436). When the first revelation came, she comforted him: \"Never! By Allah, Allah will never disgrace you\" (Sahih al-Bukhari 3).",
+  "background_refs": [
+   {
+    "ref": "muslim:2436",
+    "label": "Sahih Muslim 2436",
+    "book": "The Book of the Merits of the Companions",
+    "url": "https://sunnah.com/muslim:2436"
+   },
+   {
+    "ref": "bukhari:3",
+    "label": "Sahih al-Bukhari 3",
+    "book": "Revelation",
+    "url": "https://sunnah.com/bukhari:3"
+   }
+  ],
+  "notes": "A virtue of Khadijah. No ruling, and no difference between the madhabs."
+ },
+ {
+  "id": "with-those-you-love",
+  "title": "You will be with those you love",
+  "passage": "4:69-70",
+  "surah": 4,
+  "start": 69,
+  "end": 70,
+  "theme": "jannah",
+  "priority": 1,
+  "link": "theme",
+  "verse_note": "We chose this verse because it has the same message: \"those will be with the ones upon whom Allah has bestowed favor\" (An-Nisa 4:69).",
+  "hook": "\"When is the Hour?\" a man asked the Prophet ﷺ",
+  "lines": [
+   "The Prophet ﷺ asked him: \"What have you prepared for it?\"",
+   "He said: \"Nothing, except that I love Allah and His Messenger.\"",
+   "The Prophet ﷺ said: \"You will be with those whom you love.\"",
+   "Anas said: \"We had never been so glad as we were to hear that.\""
+  ],
+  "source_line": "Sahih al-Bukhari 3688 · Sahih Muslim 2639d",
+  "narrator": "Anas ibn Malik",
+  "grade": "agreed",
+  "text": {
+   "ref": "bukhari:3688",
+   "label": "Sahih al-Bukhari 3688",
+   "translator": "Muhsin Khan",
+   "en": "Narrated Anas: A man asked the Prophet (ﷺ) about the Hour (i.e. Day of Judgment) saying, \"When will the Hour be?\" The Prophet (ﷺ) said, \"What have you prepared for it?\" The man said, \"Nothing, except that I love Allah and His Apostle.\" The Prophet (ﷺ) said, \"You will be with those whom you love.\" We had never been so glad as we were on hearing that saying of the Prophet (i.e., \"You will be with those whom you love.\") Therefore, I love the Prophet, Abu Bakr and 'Umar, and I hope that I will be with them because of my love for them though my deeds are not similar to theirs.",
+   "ar": "حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ ـ رضى الله عنه ـ أَنَّ رَجُلاً، سَأَلَ النَّبِيَّ صلى الله عليه وسلم عَنِ السَّاعَةِ، فَقَالَ مَتَى السَّاعَةُ قَالَ \" وَمَاذَا أَعْدَدْتَ لَهَا \". قَالَ لاَ شَىْءَ إِلاَّ أَنِّي أُحِبُّ اللَّهَ وَرَسُولَهُ صلى الله عليه وسلم. فَقَالَ \" أَنْتَ مَعَ مَنْ أَحْبَبْتَ \". قَالَ أَنَسٌ فَمَا فَرِحْنَا بِشَىْءٍ فَرَحَنَا بِقَوْلِ النَّبِيِّ صلى الله عليه وسلم \" أَنْتَ مَعَ مَنْ أَحْبَبْتَ \". قَالَ أَنَسٌ فَأَنَا أُحِبُّ النَّبِيَّ صلى الله عليه وسلم وَأَبَا بَكْرٍ وَعُمَرَ، وَأَرْجُو أَنْ أَكُونَ مَعَهُمْ بِحُبِّي إِيَّاهُمْ، وَإِنْ لَمْ أَعْمَلْ بِمِثْلِ أَعْمَالِهِمْ."
+  },
+  "refs": [
+   {
+    "ref": "bukhari:3688",
+    "label": "Sahih al-Bukhari 3688",
+    "book": "Companions of the Prophet",
+    "url": "https://sunnah.com/bukhari:3688"
+   },
+   {
+    "ref": "bukhari:6171",
+    "label": "Sahih al-Bukhari 6171",
+    "book": "Good Manners and Form (Al-Adab)",
+    "url": "https://sunnah.com/bukhari:6171"
+   },
+   {
+    "ref": "muslim:2639d",
+    "label": "Sahih Muslim 2639d",
+    "book": "The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship",
+    "url": "https://sunnah.com/muslim:2639d"
+   }
+  ],
+  "background": "In another narration, the man said he had not prepared much prayer, fasting or charity (Sahih al-Bukhari 6171).",
+  "background_refs": [
+   {
+    "ref": "bukhari:6171",
+    "label": "Sahih al-Bukhari 6171",
+    "book": "Good Manners and Form (Al-Adab)",
+    "url": "https://sunnah.com/bukhari:6171"
+   }
+  ],
+  "notes": "Love of Allah and His Messenger. No ruling, and no difference between the madhabs."
+ }
+]

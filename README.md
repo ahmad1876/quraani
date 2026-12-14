@@ -12,15 +12,16 @@ Each video is:
   - `nasa`: public-domain 4K footage filmed from the International Space Station (`catalog/footage.json`, `"src": "nasa"`): 46 clips of Earth by day, cities at night and auroras. NASA's own footage needs no permission and no credit (we never use the NASA logo or suggest NASA endorses us). The compilations are 50 minutes long, so each clip is a short window cut straight from NASA's server at render time and cropped to 9:16. `scripts/nasa_footage.py` adds more: it finds stretches with no cut or fade and checks them for people.
   - `pattern`: an Islamic geometric star pattern drawn in code (`src/procedural.py`, Hankin's method on the octagon-and-square tiling). The stars open and close as the pattern slowly turns, in gold on emerald, midnight blue, dusk or teal, faint behind the text. Nothing to license or credit. Its starting weight is 0.3 (the others 1.0 to 1.2): one dark, slow design for the whole video is the opposite of the moving first second Shorts need.
   - `ai`: pictures from Cloudflare Workers AI's free daily allowance (`src/ai_visuals.py`, FLUX.1 schnell, about 100 pictures a day free), each turned into a slow camera move. Every picture is checked by the same person/animal detector, and videos with AI pictures are labelled as AI-made on every platform (Buffer's AI flag and a line in the caption). Only used once its two keys are set (setup step 5).
-- one of seven formats (config `formats`, `src/make.py`):
+- one of eight formats (config `formats`, `src/make.py`):
   - `standard`: as described above.
   - `parable`: a parable from the Quran told scene by scene (`catalog/parables.json`, 14 parables: the seed that grows seven ears (2:261), the good tree (14:24-26), the light verse (24:35), the dead earth brought to life (36:33-36) and more). With AI pictures on, each scene of the parable is its own picture, in order; without, it uses the other sources.
   - `reciters`: one short ayah by 3 to 5 reciters in a row, numbered, ending with "Which voice is yours? Comment its number" (`catalog/reciters_ayat.json`). Every voice recites exactly the same words.
   - `story`: 2 or 3 short lines at the top lead into the passage, one at a time, before the surah header comes in (`catalog/stories.json`, 18 stories: parents, hardship, despair, grief, money...). They are reflections written for the passage, never presented as true events or as hadith.
   - `quiz`: "Can you name this surah?": the surah's name is hidden until the last seconds, and the caption and title never give it away.
+  - `hadith`: an authentic hadith, told as a story (`catalog/hadiths.json`, 16 hadiths, see "The hadiths" below). The opening line comes first, then the hadith in short lines at the top, one line at a time, while the recitation plays. A small gold line above them gives the source, for example "Sahih al-Bukhari 3149 · Sahih Muslim 1057a". The surah header comes in after the last line. Each hadith has a link to the passage that the video recites: a person in the hadith recites it, Allah revealed it after the event, it tells of the same event, the hadith quotes it, or it has the same message (the caption tells which).
   - `kahf`: every Friday, slot C is a Surah Al-Kahf passage opening with "It's Friday. Have you read Surah Al-Kahf today?" (config `friday_kahf`).
   - `ramadan`: during Ramadan, slot A posts one passage a day from juz 1 to juz 30 ("Ramadan day 12: ...", "the last ten nights" from day 21; `catalog/ramadan.json`, config `ramadan`). The start date (8 February 2027) is an estimate: correct it once the moon is sighted.
-  The free slots get a format by weight: `standard` starts at about 30%, parables and stories at about 18% each (the pattern behind the top Quran Shorts, see `state/playbook.md`), reciters 17% and the quiz 14%; then the stats and the Gemini research move the weights toward what does best. Every format keeps at least an 8% chance, so none stops being measured.
+  The free slots get a format by weight: `standard` starts at about 25%, parables, stories and hadiths at about 16% each (the pattern behind the top Quran Shorts, see `state/playbook.md`), reciters 14% and the quiz 12%; then the stats and the Gemini research move the weights toward what does best. Every format keeps at least an 8% chance, so none stops being measured.
 - exported as a clean H.264 MP4. Posts are marked "not AI-generated" on Buffer, except videos with AI pictures, which are marked AI-generated: the recitation and the other footage are real.
 
 Total cost: R0. GitHub Actions, GitHub Pages, Buffer Free (3 channels, 10 queued posts each), the YouTube Data API and the Quran APIs are free. No card anywhere.
@@ -72,6 +73,34 @@ What changed: large text on a dark box that reads at a glance, a new shot about 
    4. Add two repo secrets: `CLOUDFLARE_ACCOUNT_ID` (the account ID) and `CLOUDFLARE_API_TOKEN` (the token).
    The free allowance (10,000 neurons a day) is about 100 pictures; a day of videos uses about 15.
 6. Actions > Quraani daily > Run workflow > `check`. Then Settings > Pages > Deploy from a branch > `gh-pages` / root. Run `check` again until all lines say OK, then run `daily` once.
+
+## The hadiths
+
+`catalog/hadiths.json` has 16 hadiths for the `hadith` format. Each one tells a true event with a clear lesson: the Prophet ﷺ weeps when Ibn Mas'ud recites An-Nisa, Abu Bakr in the cave, the moon splits, a Bedouin pulls the Prophet's cloak, a mother among the captives, the angel of the mountains, and more.
+
+How the hadiths were chosen:
+
+- Each hadith is in Sahih al-Bukhari or Sahih Muslim. 15 of the 16 are in both books, from the same Companion (agreed upon). One, the words of Abu Bakr on the day the Prophet ﷺ died, is in Sahih al-Bukhari only. Its caption says this.
+- No hadith in the list gives a ruling on which the four Sunni madhabs disagree. No hadith in the list has words about the attributes of Allah that the schools explain in different ways. The `notes` field of each record tells why the hadith is safe on these points.
+- Some well-known hadiths were left out for these reasons, for example: the man who gave water to a dog (the purity of dogs), the Bedouin who urinated in the mosque (purification), the hadith of Jibril (more than one explanation of a sign of the Hour), the Ansari guest (an attribute of Allah), and Ubayy and Ayat al-Kursi (whether some verses are better than others).
+
+The texts and the links:
+
+- The full English and Arabic texts come from the hadith-api data by fawazahmed0 (on jsDelivr). This data has the sunnah.com translations: Muhsin Khan for al-Bukhari, Abdul Hamid Siddiqui for Muslim.
+- Only the punctuation was tidied: missing closing quotes and full stops, and extra spaces. No word was changed. `python scripts/check_hadiths.py` downloads the data again and checks this for every hadith. It also checks each reference and each link.
+- The lines on the screen tell the same narration in short, plain English, close to the translation. When a detail comes from a second narration, that narration is in the list of sources.
+- The links go to sunnah.com and use its numbers. In Sahih Muslim, a letter after the number (800a, 2639d) gives one narration under that number. The sunnah.com pages were not opened during this work, because the site blocks automated requests. Open some links once before the first posts, to make sure that they show the correct hadith.
+
+The caption has the opening line, the full hadith with its reference and translator, the grade, a short background, a sunnah.com link for each narration, and the recitation with its link to the hadith. On YouTube, the Arabic text is added when it fits. Instagram and TikTok allow 2,200 characters, and YouTube allows 5,000 bytes. When a caption is too long, optional parts go first, in this order: the Arabic text, the follow line, the footage credit, the note on the verse, the links in the background, the background, the links to the other narrations. The full hadith, the grade, the main links, the recitation line and the AI label always stay (`captions.build_hadith`).
+
+To add a hadith, add a record to `catalog/hadiths.json` with the same fields, then run `python scripts/check_hadiths.py`:
+
+- `passage`, `surah`, `start`, `end`: the passage that the video recites. `need` (optional) is the last ayah that the video must recite.
+- `link` and `verse_note`: how the passage connects to the hadith (`recited`, `revealed`, `about`, `quoted`, `named` or `theme`). For `theme`, the note must say that we chose the verse.
+- `hook` and `lines`: the opening line and the lines on the screen (90 characters or less each).
+- `text`: the full narration (`ref`, `label`, `translator`, `en`, `ar`). `refs` and `background_refs`: the narrations with their sunnah.com links. `grade`: `agreed`, `bukhari` or `muslim`. `source_line`: the gold line on the screen.
+
+The recitation must be long enough for all the lines (`make.hadith_min_seconds`). A hadith with long lines fits fewer reciters. To see one hadith video: `python scripts/make_one.py hadith:cave-two yasser-aldosari` renders it and shows its Instagram caption.
 
 ## Changing things
 

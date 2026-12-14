@@ -45,8 +45,10 @@ def limits(passage: dict) -> tuple[float, float]:
     """(longest, shortest) video length in seconds for this passage."""
     if passage.get("long"):
         return LONG_MAX_SEC, LONG_MIN_SEC
-    # config "min_seconds": very short videos did worst (under 20 s: 706 views against 1,053 for 32 s and over)
-    return MAX_SEC, max(MIN_SEC, float(config().get("min_seconds", MIN_SEC)))
+    # config "min_seconds": very short videos did worst (under 20 s: 706 views against 1,053 for 32 s and over).
+    # A passage's own "min_sec" can ask for more (a hadith video needs time for the hadith's lines).
+    floor = max(MIN_SEC, float(config().get("min_seconds", MIN_SEC)))
+    return MAX_SEC, max(floor, float(passage.get("min_sec") or 0))
 
 
 def plan_span(passage: dict, reciter_key: str):
@@ -63,7 +65,7 @@ def hook_text(passage: dict, style: str = "verse") -> str:
     return passage.get("hook", "")
 
 
-FORMATS = ("standard", "parable", "reciters", "story", "quiz", "kahf", "ramadan")
+FORMATS = ("standard", "parable", "reciters", "story", "quiz", "kahf", "ramadan", "hadith")
 QUIZ_HOOK = "Can you name this surah?"
 QUIZ_QUESTION = "Which surah is this? Answer before the end"
 QUIZ_QUESTION_AR = "ما اسم هذه السورة؟"
@@ -84,6 +86,48 @@ def story_timing(states: list[dict], dur: float) -> tuple[list[dict], float]:
         timed.append({**st, "start": s0, "end": e0, "fade_in": 0.35 if k == 0 else 0.3,
                       "fade_out": 0.45 if last else 0})
     return timed, end
+
+
+# The hadith format: the opening line, then the hadith told in short lines at the top, one at a time,
+# while the recitation plays; the surah header comes in after the last line.
+HADITH_HOLD = 1.0    # the last line stays this much longer before the header comes in
+HADITH_FADE = 0.25   # one line fades out, then the next fades in
+
+
+def beat_seconds(text: str) -> float:
+    """How long one line of a hadith stays on screen: time to read about 16 characters a second while
+    the recitation plays, 2.8 s at least and 6.2 s at most."""
+    return max(2.8, min(6.2, 1.2 + len(text) / 16))
+
+
+def hadith_seconds(h: dict, hook: bool = True) -> float:
+    """When the last line of a hadith goes (the opening line first when hook is on)."""
+    return (HOOK_END_S if hook else 0.0) + sum(beat_seconds(t) for t in h["lines"]) + HADITH_HOLD
+
+
+def hadith_min_seconds(h: dict) -> float:
+    """The shortest recitation for a hadith video: every line, then 2.5 s of the surah header."""
+    return min(MAX_SEC - 1.5, hadith_seconds(h) + 2.5)
+
+
+def hadith_timing(beats: list[dict], lines: list[str], dur: float, start: float) -> tuple[list[dict], float]:
+    """Timed overlays for the hadith's lines (one PNG each, one at a time) from `start`, and when the
+    header comes. A short recitation makes every line a little shorter (2.2 s at least)."""
+    want = [beat_seconds(t) for t in lines]
+    room = dur - 2.0 - start - HADITH_HOLD
+    k = min(1.0, room / sum(want)) if want and room > 0 else 1.0
+    t, timed = start, []
+    for i, (b, d) in enumerate(zip(beats, want)):
+        last = i == len(beats) - 1
+        end = t + max(2.2, d * k) + (HADITH_HOLD if last else 0.0)
+        timed.append({**b, "start": t, "end": end, "fade_in": HADITH_FADE, "fade_out": 0.45 if last else HADITH_FADE})
+        t = end
+    header_from = min(dur - 2.0, t)
+    if timed and timed[-1]["end"] > header_from:  # never under the header: the planner gives enough time
+        timed = [x for x in timed if x["start"] < header_from - 1.0]
+        if timed:
+            timed[-1] = {**timed[-1], "end": header_from, "fade_out": 0.45}
+    return timed, header_from
 
 
 def visual_of(clip_ids: list[str]) -> str:
@@ -167,17 +211,22 @@ def make_video(passage: dict, reciter_key: str, out_mp4: Path, *, history: list 
                local_footage: str | None = None, english: bool = True, clip_ids: list[str] | None = None,
                hook_title: bool = True, hook_style: str = "verse", comment_prompt: bool = False,
                follow_along: bool = False, lang: str = "", fmt: str = "standard", visual: str = "stock",
-               story: list[str] | None = None, hook_override: str = "", prompts: list[str] | None = None) -> dict:
+               story: list[str] | None = None, hook_override: str = "", prompts: list[str] | None = None,
+               hadith: dict | None = None) -> dict:
     """fmt: the kind of video (see FORMATS); visual: the background source (footage.VISUALS).
     story: lines shown one by one at the top first (fmt "story"); hook_override: a fixed opening line
-    (Friday Al-Kahf, Ramadan); prompts: AI scenes in order (fmt "parable").
+    (Friday Al-Kahf, Ramadan); prompts: AI scenes in order (fmt "parable"); hadith: a record of
+    catalog/hadiths.json (fmt "hadith"): its opening line, then its lines one at a time under its source.
     hook_style: which opening line to show ("verse" or "you", see hook_text).
     comment_prompt: ask for a short comment at the start (captions.prompt, by theme).
     follow_along: each Arabic word turns gold while it is recited (reciters with word timings).
     lang: "ar" makes the Arabic-only version: no English line, Arabic opening line and names."""
     history = history or []
+    hadith = hadith if fmt == "hadith" else None
+    if fmt == "hadith" and not hadith:
+        raise ValueError("a hadith video needs its hadith")
     hook_style = hook_style if hook_style == "you" and passage.get("hook_you") else "verse"
-    arabic = lang == "ar"
+    arabic = lang == "ar" and not hadith  # the hadith's lines are in English
     english = english and not arabic
     rec = recitation.reciters()[reciter_key]
     ch = passage["surah"]
@@ -208,9 +257,11 @@ def make_video(passage: dict, reciter_key: str, out_mp4: Path, *, history: list 
     # 4) text overlays + final render
     chap = quran.chapter(ch)
     backdrop = compose.text_shade([c["path"] for c in clips])
-    ask = captions.prompt(passage.get("theme", ""))[:2] if comment_prompt else None
+    ask = (captions.PROMPT_SALAWAT if hadith else captions.prompt(passage.get("theme", "")))[:2] if comment_prompt else None
     if fmt == "quiz":
         hook = QUIZ_HOOK
+    elif hadith:
+        hook = hadith["hook"]
     elif hook_override:
         hook = hook_override
     elif arabic:
@@ -227,9 +278,16 @@ def make_video(passage: dict, reciter_key: str, out_mp4: Path, *, history: list 
                         hook=("" if fmt == "story" and story else hook) if hook_title else "",
                         reciter_en=re.sub(r"\s*\(.*?\)", "", rec["name_en"]) if english else "",
                         prompt=ask, follow_along=follow_along, story=story if fmt == "story" else None,
-                        titles=titles)
+                        titles=titles, beats=hadith["lines"] if hadith else None,
+                        source=hadith.get("source_line", "") if hadith else "")
     if fmt == "story" and ov["story"]:
         ov["timed"], ov["header_from"] = story_timing(ov["story"], dur)
+    elif hadith and ov["beats"]:
+        start = HOOK_END_S if ov["hook"] and dur > HOOK_END_S + 2 else 0.0
+        ov["timed"], ov["header_from"] = hadith_timing(ov["beats"], hadith["lines"], dur, start)
+        if ov["source"]:  # the source stays from the first frame (the cover) until the header comes in
+            ov["timed"].insert(0, {**ov["source"], "start": 0.0, "end": ov["header_from"], "fade_in": 0,
+                                   "fade_out": 0.45})
     elif fmt == "quiz":
         ov["timed"] = [{**ov["titles"]["q"], "start": HOOK_END_S, "end": reveal},
                        {**ov["titles"]["a"], "start": reveal, "end": dur + 0.5}]
@@ -266,6 +324,7 @@ def make_video(passage: dict, reciter_key: str, out_mp4: Path, *, history: list 
         "follow_along": bool(follow_along and any(u.get("words") for u in ov["units"])),
         "theme": passage.get("theme", ""),
         "translation": join_translation([quran.verse(f"{ch}:{k}")["translation"] for k in range(a, b + 1)]),
+        **({"hadith": hadith} if hadith else {}),
     }
 
 

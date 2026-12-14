@@ -100,11 +100,13 @@ def caption_meta(entry: dict) -> dict:
     ch, a, b = int(ch), int(a), int(b)
     passage = planner.by_id().get(entry["passage"], {})
     rec = recitation.reciters()[entry["reciter"]]
+    hadith = planner.hadith_by_id(entry.get("hadith"))
     return {
         "passage": entry["passage"], "ref": entry["ref"], "surah": ch, "duration": entry.get("duration"),
         "surah_en": quran.chapter(ch)["name_en"], "reciter": entry["reciter"], "reciter_en": rec["name_en"],
         "hook": entry.get("hook") or make.hook_text(passage, entry.get("hook_style", "verse")),
-        "theme": passage.get("theme", ""), "format": entry.get("format", "standard"),
+        "theme": (hadith or passage).get("theme", ""), "format": entry.get("format", "standard"),
+        **({"hadith": hadith} if hadith else {}),
         "ai_visuals": bool(entry.get("ai_visuals")), "voice_names": entry.get("voice_names", []),
         "story_lines": next((st["lines"] for st in planner.stories() if st["id"] == entry.get("story")), []),
         "lang": "ar" if entry.get("variant") == "arabic" else "", "surah_ar": quran.chapter(ch)["name_ar"],
@@ -151,6 +153,8 @@ def render(passage: dict, rk: str, out: Path, history: list[dict], cfg: dict, rn
            extra: dict) -> dict:
     """Make one video of the format in `extra` (from the planning step, or rebuilt by rerender_extra)."""
     seed = rng.randint(0, 10 ** 6)
+    if extra.get("format") == "hadith" and extra.get("hadith"):  # the hadith's theme and the ayah it speaks of
+        passage = planner.hadith_passage(extra["hadith"])
     if extra.get("format") == "reciters":
         return make.make_reciters_video(passage, extra["voices"], out, history=history, handle=cfg.get("handle", ""),
                                         seed=seed, preset=cfg.get("x264_preset", "medium"),
@@ -165,7 +169,7 @@ def render(passage: dict, rk: str, out: Path, history: list[dict], cfg: dict, rn
                            lang="ar" if kind == "arabic" else "", fmt=extra.get("format", "standard"),
                            visual=extra.get("visual", "stock"), story=extra.get("story"),
                            hook_override=extra.get("hook_override", ""), prompts=extra.get("prompts"),
-                           clip_ids=extra.get("clip_ids"))
+                           clip_ids=extra.get("clip_ids"), hadith=extra.get("hadith"))
 
 
 def rerender_extra(entry: dict, cfg: dict) -> dict:
@@ -179,6 +183,10 @@ def rerender_extra(entry: dict, cfg: dict) -> dict:
     if fmt == "story":
         extra["story"] = next((st["lines"] for st in planner.stories() if st["id"] == entry.get("story")), None)
         extra["story_id"] = entry.get("story", "")
+    if fmt == "hadith":
+        extra["hadith"] = planner.hadith_by_id(entry.get("hadith"))
+        if not extra["hadith"]:
+            raise ValueError(f"hadith {entry.get('hadith')!r} is no longer in catalog/hadiths.json")
     if fmt == "parable":
         extra["prompts"] = passage.get("scenes")
     if fmt == "reciters":
@@ -295,7 +303,8 @@ def main() -> int:
         remakes.append(remake[2] if i == remake_at and extra["format"] == "standard" else None)
         kinds.append(variants[i] if extra["format"] == "standard" else "")
         # counts as already taken: its passage, reciter and surah are not picked again in this run
-        taken.append({"passage": planner.passage_key(pick[0]), "reciter": pick[1], "date": day.isoformat()})
+        taken.append({"passage": planner.passage_key(pick[0]), "reciter": pick[1], "date": day.isoformat(),
+                      **({"hadith": extra["hadith"]["id"]} if extra.get("hadith") else {})})
     if longs:
         long_picks = planner.choose(len(longs), history, rng, long=True, cfg=cfg)
         if len(picks) < n_short:  # keep each pick next to its own kind of slot
@@ -375,6 +384,7 @@ def main() -> int:
                  "hook": meta.get("hook", ""),
                  **({"ai_visuals": True} if meta.get("ai_visuals") else {}),
                  **({"story": meta["story_id"]} if meta.get("story_id") else {}),
+                 **({"hadith": meta["hadith"]["id"]} if meta.get("hadith") else {}),
                  **({"voices": meta["voices"], "voice_names": meta["voice_names"]} if meta.get("voices") else {}),
                  **({"review": meta["review"]} if meta.get("review") else {}),
                  "footage_theme": meta.get("footage_theme", ""), "url": url, "posts": {}}

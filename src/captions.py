@@ -133,7 +133,96 @@ AI_LINE = "Background pictures made with AI."
 QUIZ_ASK = "Comment the surah before the answer at the end."
 VOICES_ASK = "Comment the number of the voice you love most."
 FORMAT_TAGS = {"ramadan": ["ramadan", "ramadan2027"], "kahf": ["surahkahf", "jummah"], "quiz": ["quranquiz"],
-               "reciters": ["quranreciters"]}
+               "reciters": ["quranreciters"], "hadith": ["hadith", "sunnah"]}
+
+# ------------------------------------------------------------------------------------- hadith --
+# The whole hadith, its grade, its main sunnah.com links, the recitation and the AI label (when there
+# are AI pictures) are always in the caption. When a platform's limit is near, the optional parts go
+# first, in this order: the Arabic text (YouTube only), the follow line, the footage credit, the note on
+# the verse, the background's links, the background, the links to the further narrations.
+CAPTION_MAX = {"instagram": 2200, "tiktok": 2200}  # characters
+YOUTUBE_MAX_BYTES = 4900  # YouTube allows 5,000 bytes in a description
+SALAWAT_SIGN = "ﷺ"
+HADITH_GRADE = {
+    "agreed": "Grade: sahih (authentic). Agreed upon: narrated by both al-Bukhari and Muslim.",
+    "bukhari": "Grade: sahih (authentic). Narrated by al-Bukhari in his Sahih.",
+    "muslim": "Grade: sahih (authentic). Narrated by Muslim in his Sahih.",
+}
+HADITH_TAGS = ["hadith", "sunnah", "prophetmuhammad", "quran", "islam"]
+
+
+def plain_keep(text: str) -> str:
+    """plain(), but the salawat sign after the Prophet's name stays as it is."""
+    return plain(text.replace(SALAWAT_SIGN, "QQSAWQQ")).replace("QQSAWQQ", SALAWAT_SIGN)
+
+
+def _fits(text: str, platform: str) -> bool:
+    if platform == "youtube":
+        return len(text.encode("utf-8")) <= YOUTUBE_MAX_BYTES
+    return len(text) <= CAPTION_MAX.get(platform, 2200)
+
+
+def build_hadith(meta: dict, platform: str, reciter_tag: str, handle: str = "", ask: bool = True,
+                 ig_ask: str = "share", credit: bool = True) -> str:
+    """The caption of a hadith video: the opening line, the whole hadith with its reference and grade,
+    the background, every source with its sunnah.com link, then the recitation and the verse's link to
+    the hadith."""
+    h = meta["hadith"]
+    t = h["text"]
+    main = [r for r in h["refs"] if r["ref"] == t["ref"]]
+    main += [r for r in h["refs"] if r["ref"].split(":")[0] != t["ref"].split(":")[0]][:1]
+    extra = [r for r in h["refs"] if r not in main]
+    seen = {r["ref"] for r in h["refs"]}
+    bg_refs = [r for r in h.get("background_refs", []) if r["ref"] not in seen]
+    link = lambda r: f"{r['label']}: {r['url']}"
+    reciter = plain(meta["reciter_en"])
+    names = [{"pexels": "Pexels", "mixkit": "Mixkit"}[s] for s in meta.get("sources", [])]
+    footage = ("Footage: " + " / ".join(names)) if credit and names else ""
+    if platform == "instagram":
+        ask_line = SHARE_ASK if ig_ask == "share" else PROMPT_SALAWAT[2]
+    else:
+        ask_line = PROMPT_SALAWAT[2] if ask else ""
+    theme = THEME_TAGS.get(meta.get("theme", ""))
+    tags = list(dict.fromkeys(HADITH_TAGS + ([theme] if theme else []) + [reciter_hashtag(meta, reciter_tag)]))
+    if platform == "instagram":  # Instagram counts 5 hashtags at most
+        tag_line = " ".join("#" + x for x in tags[:4] + tags[5:6])
+    elif platform == "youtube":
+        tag_line = " ".join(["#shorts"] + ["#" + x for x in tags[:6]])
+    else:
+        tag_line = " ".join("#" + x for x in tags[:7])
+
+    def caption(drop: set[str]) -> str:
+        lines = [plain_keep(h["hook"]), "", plain_keep(t["en"]),
+                 f"{t['label']}, translated by {t['translator']}", "", HADITH_GRADE.get(h.get("grade"), "")]
+        if "background" not in drop and h.get("background"):
+            lines += ["", "Background: " + plain_keep(h["background"])]
+        lines += ["", "Sources (sunnah.com):"] + [link(r) for r in main]
+        if "extra" not in drop:
+            lines += [link(r) for r in extra]
+        if "bg_refs" not in drop:
+            lines += [link(r) for r in bg_refs]
+        if platform == "youtube" and "arabic" not in drop and t.get("ar"):
+            lines += ["", "The hadith in Arabic (" + t["label"] + "):", t["ar"]]
+        rec = f"Recitation: Surah {plain(meta['surah_en'])} {meta['ref']}, by {reciter}."
+        if "verse_note" not in drop and h.get("verse_note"):
+            rec += " " + plain_keep(h["verse_note"])
+        lines += ["", rec, ""]
+        lines += [x for x in (ask_line, "" if "follow" in drop else follow_line(platform, handle)) if x]
+        credit_line = "" if "footage" in drop else footage
+        if credit_line or meta.get("ai_visuals"):
+            lines += [""] + ([credit_line] if credit_line else []) + ([AI_LINE] if meta.get("ai_visuals") else [])
+        lines += ["", tag_line]
+        text = "\n".join(lines).strip()
+        return re.sub(r"\n{3,}", "\n\n", text).replace("<", "(").replace(">", ")")
+
+    drop: set[str] = set()
+    text = caption(drop)
+    for part in ("arabic", "follow", "footage", "verse_note", "bg_refs", "background", "extra"):
+        if _fits(text, platform):
+            break
+        drop.add(part)
+        text = caption(drop)
+    return text
 
 
 def build_quiz(meta: dict, platform: str, reciter_tag: str, handle: str = "") -> str:
@@ -157,6 +246,8 @@ def build(meta: dict, platform: str, reciter_tag: str, credit: bool = True, hand
     fmt = meta.get("format", "standard")
     if fmt == "quiz":
         return build_quiz(meta, platform, reciter_tag, handle)
+    if fmt == "hadith" and meta.get("hadith"):
+        return build_hadith(meta, platform, reciter_tag, handle, ask=ask, ig_ask=ig_ask, credit=credit)
     if fmt == "reciters":  # this format lives on comments, so ask for one everywhere
         ask, ig_ask = True, "comment"
     ref = meta["ref"]
@@ -227,6 +318,15 @@ def youtube_title(meta: dict) -> str:
             if len(title) <= 100:
                 return title
         return surah_ar
+    if meta.get("format") == "hadith" and meta.get("hadith"):
+        h = meta["hadith"]
+        hook = plain_keep(h["hook"]).rstrip(".")
+        src = h["text"]["label"].split(",")[0]
+        for title in (f"{hook} | {src} | Surah {plain(meta['surah_en'])} {meta['ref']}", f"{hook} | {src}",
+                      f"{hook} | Hadith"):
+            if len(title) <= 100:
+                return title
+        return hook[:100].rsplit(" ", 1)[0]
     if meta.get("format") == "quiz":  # never give the answer away in the title
         title = f"{plain(meta['hook']).rstrip('?')}? | Quran quiz | {plain(meta['reciter_en'])}"
         return title if len(title) <= 100 else f"{plain(meta['hook']).rstrip('?')}? | Quran quiz"

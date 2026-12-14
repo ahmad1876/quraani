@@ -68,6 +68,13 @@ body{{width:{W}px;height:{H}px;position:relative;overflow:hidden}}
 #story p span{{display:inline-block;max-width:880px;box-sizing:border-box;background:rgba(8,10,16,.52);
   border-radius:30px;padding:10px 34px 16px;text-shadow:0 2px 10px rgba(0,0,0,.55)}}
 #story p.dim{{visibility:hidden}}
+#src{{position:absolute;left:60px;width:960px;top:{ST}px;text-align:center;direction:ltr;padding:4px 0 6px;display:none;
+  font-family:'AMB';font-size:36px;line-height:1.3;color:#F2E2BC;letter-spacing:.4px;
+  text-shadow:0 0 16px rgba(0,0,0,.85),0 0 6px rgba(0,0,0,.7),0 2px 5px rgba(0,0,0,.9)}}
+#beat{{position:absolute;left:60px;width:960px;top:{BT}px;text-align:center;direction:ltr;display:none}}
+#beat .t{{display:inline-block;max-width:880px;box-sizing:border-box;font-family:'AMB';color:#fff;line-height:1.2;
+  text-wrap:balance;background:rgba(8,10,16,.52);border-radius:30px;padding:10px 34px 16px;
+  text-shadow:0 2px 10px rgba(0,0,0,.55)}}
 #title{{position:absolute;left:60px;width:960px;top:0;text-align:center;padding:10px 0 14px;display:none}}
 #title .t{{display:inline-block;max-width:880px;box-sizing:border-box;font-family:'AMB';color:#fff;line-height:1.2;
   text-wrap:balance;background:rgba(8,10,16,.52);border-radius:30px;padding:10px 34px 16px;
@@ -81,12 +88,13 @@ body{{width:{W}px;height:{H}px;position:relative;overflow:hidden}}
 <div id="ayah"><div id="ar"></div><div id="en"></div></div><div id="handle">{handle}</div>
 <div id="prompt"><div class="pe"></div><div class="pa"></div></div>
 <div id="story"></div><div id="title"><div class="t"></div><div class="a"></div></div>
+<div id="src"></div><div id="beat"><div class="t"></div></div>
 </body></html>"""
 
 # Hook title: largest size (px) at which the line fits in two lines (three or four for longer lines),
 # on a dark rounded backing so it reads on any sky, centred on the header so the crossfade from hook
 # to header stays in one place.
-HOOK_JS = """([text, maxPx, minPx]) => {
+HOOK_JS = """([text, maxPx, minPx, minTop]) => {
   const box = document.getElementById('hook'), t = box.querySelector('.t'), hdr = document.getElementById('hdr');
   box.style.display = 'block'; t.textContent = text;
   const lines = () => {
@@ -102,7 +110,7 @@ HOOK_JS = """([text, maxPx, minPx]) => {
     s -= 2;
   }
   const hc = hdr.offsetTop + hdr.offsetHeight / 2;
-  box.style.top = Math.max(140, Math.round(hc - box.offsetHeight / 2)) + 'px';
+  box.style.top = Math.max(minTop || 140, Math.round(hc - box.offsetHeight / 2)) + 'px';
   return [s, lines(), box.offsetTop, box.offsetHeight];
 }"""
 
@@ -189,6 +197,28 @@ STORY_JS = """([lines, maxPx, minPx, maxH]) => {
 STORY_SHOW_JS = """([k]) => {
   document.querySelectorAll('#story p').forEach((p, i) => p.classList.toggle('dim', i >= k));
 }"""
+# The hadith format: a small gold source line at the top ("Sahih al-Bukhari 3149 · Sahih Muslim 1057a"),
+# and under it one line of the hadith at a time, all at the largest size at which every line fits
+# BEAT_MAX_H (about 3 lines), so the box ends above the verse text like the surah header does.
+SRC_TOP = 140
+BEAT_TOP = 202
+BEAT_MAX_H = 300
+BEAT_MAX, BEAT_MIN = 64, 46
+BEATS_JS = """([lines, maxPx, minPx, maxH]) => {
+  const box = document.getElementById('beat'), t = box.querySelector('.t');
+  box.style.display = 'block';
+  let s = maxPx;
+  for (;;) {
+    t.style.fontSize = s + 'px';
+    let fits = true;
+    for (const l of lines) { t.textContent = l; if (box.offsetHeight > maxH) { fits = false; break; } }
+    if (fits || s <= minPx) break;
+    s -= 2;
+  }
+  return s;
+}"""
+BEAT_SHOW_JS = """([text]) => { document.querySelector('#beat .t').textContent = text; }"""
+SRC_JS = """([text]) => { const b = document.getElementById('src'); b.textContent = text; b.style.display = 'block'; }"""
 # A short title (quiz question, reciter label...) at a given place: [english, arabic, px, top]
 TITLE_JS = """([en, ar, px, top]) => {
   const box = document.getElementById('title');
@@ -215,7 +245,8 @@ def phrase_html(u: dict) -> str:
 def render(units: list[dict], surah_ar: str, reciter_ar: str, out_dir: Path, handle: str = "",
            english: bool = True, backdrop: float = 0.34, hook: str = "", reciter_en: str = "",
            prompt: tuple[str, str] | None = None, follow_along: bool = False,
-           story: list[str] | None = None, titles: dict | None = None) -> dict:
+           story: list[str] | None = None, titles: dict | None = None, beats: list[str] | None = None,
+           source: str = "") -> dict:
     """Writes header.png (+handle.png, +hook.png) and unit_XX.png. Returns positions for compositing.
 
     backdrop: darkness of the soft shade behind the text (higher on bright, busy footage).
@@ -226,7 +257,9 @@ def render(units: list[dict], surah_ar: str, reciter_ar: str, out_dir: Path, han
     story: short lines shown one after another at the top (the story format): one PNG per step,
            step k showing the first k+1 lines.
     titles: {name: (english, arabic, size_px, top_px)}: extra one-off lines (quiz question, reciter labels,
-           end prompts), each its own PNG, timed by the caller."""
+           end prompts), each its own PNG, timed by the caller.
+    beats: the lines of a hadith (the hadith format): one PNG per line, shown one at a time, timed by
+           the caller; source: the hadith's source line above them (its own PNG)."""
     from playwright.sync_api import sync_playwright
 
     out_dir = Path(out_dir).resolve()
@@ -234,10 +267,11 @@ def render(units: list[dict], surah_ar: str, reciter_ar: str, out_dir: Path, han
     page_html = PAGE.format(fonts=FONTS.as_uri(), W=W, H=H, L=TEXT_LEFT, TW=TEXT_WIDTH,
                             surah=html.escape(surah_ar), reciter=html.escape(reciter_ar), reciter_en=html.escape(reciter_en),
                             handle=html.escape(handle), B1=f"{backdrop:.2f}", B2=f"{backdrop * 0.65:.2f}",
-                            PT=PROMPT_TOP)
+                            PT=PROMPT_TOP, ST=SRC_TOP, BT=BEAT_TOP)
     page_file = out_dir / "overlay.html"
     page_file.write_text(page_html, encoding="utf-8")
-    result = {"units": [], "header": None, "handle": None, "hook": None, "prompt": None, "story": [], "titles": {}}
+    result = {"units": [], "header": None, "handle": None, "hook": None, "prompt": None, "story": [], "titles": {},
+              "beats": [], "source": None}
     with sync_playwright() as p:
         browser = p.chromium.launch(args=["--font-render-hinting=none"])
         page = browser.new_page(viewport={"width": W, "height": H}, device_scale_factor=1)
@@ -264,7 +298,8 @@ def render(units: list[dict], surah_ar: str, reciter_ar: str, out_dir: Path, han
             page.evaluate("document.getElementById('prompt').style.display='none'")
         title = hook_title(hook)
         if title:
-            page.evaluate(HOOK_JS, [title, HOOK_MAX, HOOK_MIN])  # measures against the header, so before hiding it
+            # measures against the header, so before hiding it; under the source line when there is one
+            page.evaluate(HOOK_JS, [title, HOOK_MAX, HOOK_MIN, BEAT_TOP if beats and source else 140])
             page.evaluate("document.getElementById('hdr').style.visibility='hidden';"
                           "document.getElementById('handle').style.visibility='hidden'")
             hk = page.locator("#hook")
@@ -286,6 +321,25 @@ def render(units: list[dict], surah_ar: str, reciter_ar: str, out_dir: Path, han
                 result["story"].append({"png": str(png), "x": int(bb["x"]), "y": int(bb["y"])})
                 above.append(bb["y"] + bb["height"])
             page.evaluate("document.getElementById('story').style.display='none'")
+        if beats:
+            if source:
+                page.evaluate(SRC_JS, [source])
+                sr = page.locator("#src")
+                bb = sr.bounding_box()
+                sr.screenshot(path=str(out_dir / "source.png"), omit_background=True)
+                result["source"] = {"png": str(out_dir / "source.png"), "x": int(bb["x"]), "y": int(bb["y"])}
+                above.append(bb["y"] + bb["height"])
+                page.evaluate("document.getElementById('src').style.display='none'")
+            page.evaluate(BEATS_JS, [list(beats), BEAT_MAX, BEAT_MIN, BEAT_MAX_H])
+            bt = page.locator("#beat")
+            for k, line in enumerate(beats):
+                page.evaluate(BEAT_SHOW_JS, [line])
+                bb = bt.bounding_box()
+                png = out_dir / f"beat_{k}.png"
+                bt.screenshot(path=str(png), omit_background=True)
+                result["beats"].append({"png": str(png), "x": int(bb["x"]), "y": int(bb["y"])})
+                above.append(bb["y"] + bb["height"])
+            page.evaluate("document.getElementById('beat').style.display='none'")
         for name, (en, ar, px, top) in (titles or {}).items():
             page.evaluate(TITLE_JS, [en, ar, px, top])
             tl = page.locator("#title")

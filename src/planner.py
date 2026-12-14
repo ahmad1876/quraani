@@ -49,6 +49,31 @@ def stories() -> list[dict]:
     return _catalog("stories.json")
 
 
+def hadiths() -> list[dict]:
+    """Authentic hadiths told as a story before a passage (catalog/hadiths.json). Each one is in Sahih
+    al-Bukhari and Sahih Muslim, or in one of them (its "grade"), with the full text and the sunnah.com links."""
+    return _catalog("hadiths.json")
+
+
+def hadith_by_id(hid: str | None) -> dict | None:
+    return next((h for h in hadiths() if h["id"] == hid), None) if hid else None
+
+
+def _hadith_base(h: dict) -> dict:
+    """The passage of a hadith video as a catalog record (for a passage that is not in passages.json)."""
+    return {"id": h["passage"], "surah": h["surah"], "start": h["start"], "end": h["end"],
+            "hook": h["hook"], "theme": h.get("theme", ""), "priority": h.get("priority", 2)}
+
+
+def hadith_passage(h: dict) -> dict:
+    """The passage a hadith video recites: the catalog record with the hadith's theme, the ayah the
+    hadith speaks of ("need") and a recitation long enough for the hadith's lines ("min_sec")."""
+    base = by_id().get(h["passage"]) or _hadith_base(h)
+    return {**base, "theme": h.get("theme") or base.get("theme", ""), "hook": h["hook"],
+            "need": max(int(base.get("need", 0)), int(h.get("need", 0))),
+            "min_sec": make.hadith_min_seconds(h)}
+
+
 def ramadan_plan() -> list[dict]:
     """One passage a day for Ramadan, from juz 1 to juz 30 (catalog/ramadan.json)."""
     return _catalog("ramadan.json")
@@ -62,6 +87,7 @@ def reciters_ayat() -> list[dict]:
 def by_id() -> dict[str, dict]:
     """Every passage, short and long, by id (long ids are kept distinct by a "long" record)."""
     out = {p["id"]: p for p in reciters_ayat() + ramadan_plan() + parables()}
+    out.update({h["passage"]: _hadith_base(h) for h in hadiths() if h["passage"] not in out})
     out.update({p["id"]: p for p in passages()})
     out.update({"long:" + p["id"]: p for p in long_passages()})
     return out
@@ -246,7 +272,7 @@ def choose(n: int, history: list[dict], rng: random.Random | None = None,
 
 
 # ------------------------------------------------------------------ formats --
-FORMAT_PRIOR = {"standard": 2.0, "parable": 1.0, "reciters": 0.7, "story": 1.0, "quiz": 0.5}
+FORMAT_PRIOR = {"standard": 2.0, "parable": 1.0, "reciters": 0.7, "story": 1.0, "quiz": 0.5, "hadith": 1.0}
 FRIDAY = 4  # Monday is 0
 
 
@@ -333,6 +359,20 @@ def pick_format(fmt: str, history: list[dict], rng: random.Random, cfg: dict, da
             got = choose(1, history, rng, cfg=cfg, pool=[by[st["passage"]]], passage_gap=0)
             if got:
                 return {"passage": got[0][0], "reciter": got[0][1], "story": st["lines"], "story_id": st["id"]}
+        return None
+    if fmt == "hadith":
+        # every hadith once before any comes back: the ones never posted first, then the longest ago
+        last = {h["hadith"]: i for i, h in enumerate(history) if h.get("hadith")}
+        items = hadiths()
+        weight = lambda h: PRIORITY_WEIGHT.get(h.get("priority", 2), 1.0)
+        order = _weighted_order([h for h in items if h["id"] not in last], weight, rng) + \
+            sorted([h for h in items if h["id"] in last], key=lambda h: last[h["id"]])
+        # a passage recited in the last videos waits, if another hadith can go first
+        order = [h for h in order if h["passage"] not in recent] + [h for h in order if h["passage"] in recent]
+        for h in order:
+            got = choose(1, history, rng, cfg=cfg, pool=[hadith_passage(h)], passage_gap=0)
+            if got:
+                return {"passage": got[0][0], "reciter": got[0][1], "hadith": h}
         return None
     if fmt == "quiz":
         ids = set(cfg.get("quiz_passages") or QUIZ_PASSAGES)
