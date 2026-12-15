@@ -8515,5 +8515,159 @@
     "due": "2026-12-15T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "A",
+  "made": "2026-12-15T12:48:25+02:00",
+  "passage": "1:1-7",
+  "ref": "1:1-7",
+  "reciter": "salah-albudair",
+  "duration": 44.07,
+  "clips": [
+   "pexels:35092789",
+   "pexels:39425593",
+   "pexels:39831279",
+   "pexels:18352901",
+   "pexels:19797643",
+   "pexels:36738428",
+   "pexels:39201728",
+   "pexels:24801119",
+   "pexels:17416256"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "live",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "Do you feel what you say in every prayer?",
+  "review": {
+   "score": 7,
+   "why": "A thoughtful hook combined with serene nature visuals and beautiful Quranic recitation makes it calming and engaging for viewers."
+  },
+  "footage_theme": "sunset",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-16_A_1-1-7_salah-albudair.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b2120979bb8b8b7a6aa12da",
+    "due": "2026-12-16T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b212097e5b7d3c7aa6364b8",
+    "due": "2026-12-16T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "B",
+  "made": "2026-12-15T12:48:25+02:00",
+  "passage": "55:1-13",
+  "ref": "55:1-9",
+  "reciter": "abdulbasit-murattal",
+  "duration": 44.3,
+  "clips": [
+   "pexels:16829181",
+   "pexels:27893808",
+   "pexels:4250244",
+   "pexels:9245420",
+   "mixkit:4038",
+   "pexels:30575359",
+   "pexels:19784309",
+   "pexels:30022034",
+   "pexels:39139504"
+  ],
+  "hook_style": "you",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "quiz",
+  "visual": "stock",
+  "hook": "Can you name this surah?",
+  "review": {
+   "score": 7,
+   "why": "Peaceful recitation with engaging Quran guessing game style, visually pleasing nature background."
+  },
+  "footage_theme": "night",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-16_B_55-1-13_abdulbasit-murattal.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b212098314c0cecc5deb171",
+    "due": "2026-12-16T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b212099cd457ad548a379b9",
+    "due": "2026-12-16T11:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "C",
+  "made": "2026-12-15T12:48:25+02:00",
+  "passage": "2:216",
+  "ref": "2:216",
+  "reciter": "mishary-alafasy",
+  "duration": 26.44,
+  "clips": [
+   "ai:9dae2cd2c121ebfb",
+   "ai:bce1ae8eddc80b13",
+   "ai:afb5905c71ee8f1b",
+   "ai:5b6e3c1925c69f22"
+  ],
+  "hook_style": "you",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "ai",
+  "hook": "Upset that something didn't go your way?",
+  "ai_visuals": true,
+  "review": {
+   "score": 8,
+   "why": "A strong relatable hook paired with stunning nature backgrounds and clear recitation captures immediate viewer attention."
+  },
+  "footage_theme": "trust",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-16_C_2-216_mishary-alafasy.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b21209a9bb8b8b7a6aa12e7",
+    "due": "2026-12-16T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b21209a6e47835656ccb0ec",
+    "due": "2026-12-16T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "E",
+  "made": "2026-12-15T12:48:25+02:00",
+  "passage": "81:1-14",
+  "ref": "81:1-13",
+  "reciter": "abdullah-almousa",
+  "duration": 42.24,
+  "clips": [
+   "pattern:hankin:midnight:728303",
+   "pattern:hankin:midnight:128958",
+   "pattern:hankin:midnight:659268"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "pattern",
+  "hook": "Imagine the day the sun goes dark.",
+  "review": {
+   "score": 7,
+   "why": "Features a strong opening hook, beautiful recitation of Surah At-Takwir, and clean, readable typography with translations on a serene background."
+  },
+  "footage_theme": "hankin-midnight",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-16_E_81-1-14_abdullah-almousa.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b21209b6e47835656ccb174",
+    "due": "2026-12-16T04:00:00.000Z"
+   }
+  }
  }
 ]
