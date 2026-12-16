@@ -8669,5 +8669,153 @@
     "due": "2026-12-16T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "A",
+  "made": "2026-12-16T08:32:43+02:00",
+  "passage": "9:128-129",
+  "ref": "9:128-129",
+  "reciter": "abdulrahman-alsudais",
+  "duration": 30.38,
+  "clips": [
+   "pattern:hankin:teal:314526",
+   "pattern:hankin:teal:666711"
+  ],
+  "hook_style": "you",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "pattern",
+  "hook": "Do you know how much he cared about you?",
+  "review": {
+   "score": 6,
+   "why": "A thoughtful opening hook paired with clean typography and soothing recitation engages viewers, though static visuals limit dynamic retention."
+  },
+  "footage_theme": "hankin-teal",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-17_A_9-128-129_abdulrahman-alsudais.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b22349e3926306790497c83",
+    "due": "2026-12-17T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b22349e15fab30c3c603949",
+    "due": "2026-12-17T17:45:00.000Z"
+   }
+  },
+  "remake_of": "2026-11-18_B"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "B",
+  "made": "2026-12-16T08:32:43+02:00",
+  "passage": "36:55-58",
+  "ref": "36:55-56",
+  "reciter": "abdulbasit-mujawwad",
+  "duration": 38.7,
+  "clips": [
+   "pattern:hankin:emerald:746561",
+   "pattern:hankin:emerald:729611",
+   "pattern:hankin:emerald:326991"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "pattern",
+  "hook": "The people of Paradise, busy in joy.",
+  "review": {
+   "score": 4,
+   "why": "Static geometric background with text recitation appeals to niche devotional viewers, but lacks dynamic visual hooks to stop general scrollers."
+  },
+  "footage_theme": "hankin-emerald",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-17_B_36-55-58_abdulbasit-mujawwad.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b22349f1052e0dcc4223b8b",
+    "due": "2026-12-17T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b2234a0ff6a692064759d4a",
+    "due": "2026-12-17T11:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "C",
+  "made": "2026-12-16T08:32:43+02:00",
+  "passage": "19:16-21",
+  "ref": "19:16-17",
+  "reciter": "mishary-alafasy",
+  "duration": 31.31,
+  "clips": [
+   "pexels:35466391",
+   "pexels:31117953",
+   "pexels:34802046",
+   "pexels:28213255",
+   "pexels:36674796",
+   "pexels:35230515"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "The story of Maryam.",
+  "review": {
+   "score": 6,
+   "why": "High-quality nature footage and peaceful Quran recitation paired with clear typography create a calming, engaging viewing experience."
+  },
+  "footage_theme": "coast",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-17_C_19-16-21_mishary-alafasy.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b2234a1ff6a692064759f7a",
+    "due": "2026-12-17T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b2234a23bd148c2c9b48ef3",
+    "due": "2026-12-17T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "E",
+  "made": "2026-12-16T08:32:43+02:00",
+  "passage": "17:23-24",
+  "ref": "17:23-24",
+  "reciter": "fares-abbad",
+  "duration": 39.5,
+  "clips": [
+   "pexels:39425593",
+   "pexels:35092789",
+   "pexels:39201728",
+   "pexels:29045880",
+   "pexels:17416256",
+   "pexels:39350738",
+   "pexels:35678651",
+   "pexels:36738428"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "Your Lord has decreed that you worship none but Him, and be good to your parents.",
+  "review": {
+   "score": 7,
+   "why": "A strong relatable hook regarding parents paired with soothing nature clips and clear Quranic typography captures attention effectively."
+  },
+  "footage_theme": "sunset",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-17_E_17-23-24_fares-abbad.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b2234a37015302f3323c98a",
+    "due": "2026-12-17T04:00:00.000Z"
+   }
+  }
  }
 ]
