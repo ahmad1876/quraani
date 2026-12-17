@@ -58,24 +58,6 @@
   "fetched": "2026-11-01T18:26:34+00:00",
   "m": {}
  },
- "6ad30a47c34368e4b0ab609f": {
-  "platform": "instagram",
-  "due": "2026-10-18T06:15:00+00:00",
-  "date": "2026-10-18",
-  "slot": "C",
-  "passage": "109:1-6",
-  "theme": "tawheed",
-  "reciter": "abdullah-almousa",
-  "mood": "lake",
-  "duration": 34.53,
-  "link": "https://www.instagram.com/reel/DeoBB7tD2Dt/",
-  "video": null,
-  "hook_style": null,
-  "follow_along": null,
-  "remake_of": null,
-  "fetched": "2026-11-01T18:26:34+00:00",
-  "m": {}
- },
  "6ad30a4452adf2bfae78c8e5": {
   "platform": "instagram",
   "due": "2026-10-18T17:45:00+00:00",
@@ -10428,7 +10410,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 8,
-  "fetched": "2026-12-16T06:32:45+00:00",
+  "fetched": "2026-12-17T07:16:09+00:00",
   "m": {}
  },
  "6b21209b6e47835656ccb174": {
@@ -10450,7 +10432,7 @@
   "format": "standard",
   "visual": "pattern",
   "review_score": 7,
-  "fetched": "2026-12-16T06:32:45+00:00",
+  "fetched": "2026-12-17T07:16:09+00:00",
   "m": {}
  },
  "6b212099cd457ad548a379b9": {
@@ -10570,6 +10552,50 @@
   "visual": "stock",
   "review_score": 7,
   "fetched": "2026-12-16T21:43:15+00:00",
+  "m": {}
+ },
+ "6b2234a23bd148c2c9b48ef3": {
+  "platform": "instagram",
+  "due": "2026-12-17T06:15:00+00:00",
+  "date": "2026-12-17",
+  "slot": "C",
+  "passage": "19:16-21",
+  "theme": "maryam",
+  "reciter": "mishary-alafasy",
+  "mood": "coast",
+  "duration": 31.31,
+  "link": "https://www.instagram.com/reel/DhCgukuhfpz/",
+  "video": null,
+  "hook_style": "verse",
+  "follow_along": true,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "review_score": 6,
+  "fetched": "2026-12-17T07:16:09+00:00",
+  "m": {}
+ },
+ "6b2234a37015302f3323c98a": {
+  "platform": "tiktok",
+  "due": "2026-12-17T04:00:00+00:00",
+  "date": "2026-12-17",
+  "slot": "E",
+  "passage": "17:23-24",
+  "theme": "parents",
+  "reciter": "fares-abbad",
+  "mood": "sunset",
+  "duration": 39.5,
+  "link": "https://tiktok.com/@calmquraan.daily/video/7720118844429192449",
+  "video": null,
+  "hook_style": "verse",
+  "follow_along": false,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "review_score": 7,
+  "fetched": "2026-12-17T07:16:09+00:00",
   "m": {}
  }
 }

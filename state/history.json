@@ -8817,5 +8817,196 @@
     "due": "2026-12-17T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "A",
+  "made": "2026-12-17T09:16:07+02:00",
+  "passage": "26:78-89",
+  "ref": "26:78-83",
+  "reciter": "idris-abkar",
+  "duration": 40.34,
+  "clips": [
+   "pexels:34650830",
+   "pexels:29517838",
+   "pexels:3059046",
+   "pexels:29048138",
+   "pexels:29336490",
+   "pexels:20468575",
+   "pexels:29336494",
+   "pexels:34305661"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "live",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "When you're ill, remember who heals.",
+  "review": {
+   "score": 8,
+   "why": "Peaceful nature footage paired with soothing Quran recitation creates a calming, meditative viewing experience that easily stops viewers from scrolling."
+  },
+  "footage_theme": "canyon",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-18_A_26-78-89_idris-abkar.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b2393697f34d5a51fe42b82",
+    "due": "2026-12-18T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b23936a9e2b71323a23b308",
+    "due": "2026-12-18T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "B",
+  "made": "2026-12-17T09:16:07+02:00",
+  "passage": "7:23",
+  "ref": "7:23",
+  "reciter": "abdulbasit-mujawwad",
+  "duration": 27.47,
+  "clips": [
+   "pexels:32909168",
+   "pexels:35237402",
+   "mixkit:4149",
+   "pexels:36259626",
+   "pexels:11968144"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "story",
+  "visual": "stock",
+  "hook": "The prayer of Adam: Our Lord, we have wronged ourselves.",
+  "story": "s-adam",
+  "review": {
+   "score": 7,
+   "why": "A compelling hook about humankind's first mistake paired with iconic Quran recitation and serene desert imagery creates an engaging, reflective video."
+  },
+  "footage_theme": "desert",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-18_B_7-23_abdulbasit-mujawwad.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b23936b4de1011d2906f96b",
+    "due": "2026-12-18T11:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "C",
+  "made": "2026-12-17T09:16:07+02:00",
+  "passage": "18:46",
+  "ref": "18:46",
+  "reciter": "mahmoud-alhusary",
+  "duration": 27.14,
+  "clips": [
+   "pexels:18078012",
+   "pexels:11111245",
+   "pexels:16487657",
+   "pexels:35289378",
+   "pexels:29142356"
+  ],
+  "hook_style": "you",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "kahf",
+  "visual": "stock",
+  "hook": "It's Friday. Have you read Surah Al-Kahf today?",
+  "review": {
+   "score": 7,
+   "why": "High-quality autumn nature visuals paired with clear typography and a Friday reminder hook create a peaceful, engaging short."
+  },
+  "footage_theme": "autumn",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-18_C_18-46_mahmoud-alhusary.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b23936cdf101201b0e0cc04",
+    "due": "2026-12-18T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b23936c9e2b71323a23b356",
+    "due": "2026-12-18T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "E",
+  "made": "2026-12-17T09:16:07+02:00",
+  "passage": "14:24-26",
+  "ref": "14:24-25",
+  "reciter": "abdulbasit-murattal",
+  "duration": 35.83,
+  "clips": [
+   "ai:681aa7f9f5687337",
+   "ai:ce7ecf2615b266d3",
+   "ai:7c76341132937a5b",
+   "ai:a136f588908258c4"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "parable",
+  "visual": "ai",
+  "hook": "A good word is like a good tree.",
+  "ai_visuals": true,
+  "review": {
+   "score": 7,
+   "why": "It features beautiful Quran recitation with clear Arabic text and English translations accompanied by aesthetic nature imagery."
+  },
+  "footage_theme": "reflection",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-18_E_14-24-26_abdulbasit-murattal.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b23936df2e4ce8c6e6bbf0b",
+    "due": "2026-12-18T04:00:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "L",
+  "made": "2026-12-17T09:16:07+02:00",
+  "passage": "long:73:1-19",
+  "ref": "73:1-19",
+  "reciter": "wadee-alyamani",
+  "duration": 174.7,
+  "clips": [
+   "nasa:exp65:2076",
+   "nasa:exp65:2051",
+   "nasa:exp65:1203",
+   "nasa:exp65:483",
+   "nasa:exp65:971",
+   "nasa:exp65:457",
+   "nasa:exp65:2411",
+   "nasa:exp65:1563",
+   "nasa:exp65:1173",
+   "nasa:exp65:1151",
+   "nasa:exp65:2373",
+   "nasa:exp65:2463",
+   "nasa:exp65:1623",
+   "nasa:exp65:1244"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "nasa",
+  "hook": "Who's awake tonight? This is for you.",
+  "review": {
+   "score": 7,
+   "why": "An engaging late-night hook paired with stunning Earth imagery and a soothing Quran recitation creates a calming, memorable viewing experience."
+  },
+  "footage_theme": "earth-from-space",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-18_L_73-1-19_wadee-alyamani.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b23936e7f34d5a51fe42bee",
+    "due": "2026-12-18T18:45:00.000Z"
+   }
+  }
  }
 ]
