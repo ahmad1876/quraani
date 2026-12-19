@@ -40,83 +40,6 @@
   },
   "source": "youtube"
  },
- "6ad5b5c438c1835cd43ec627": {
-  "platform": "instagram",
-  "due": "2026-10-20T11:15:00+00:00",
-  "date": "2026-10-20",
-  "slot": "B",
-  "passage": "82:6-12",
-  "theme": "reminder",
-  "reciter": "saud-alshuraim",
-  "mood": "cloudsea",
-  "duration": 26.04,
-  "link": "https://www.instagram.com/reel/Dets99xjpUV/",
-  "video": null,
-  "hook_style": null,
-  "follow_along": null,
-  "remake_of": null,
-  "fetched": "2026-11-03T20:06:22+00:00",
-  "m": {}
- },
- "6ad5b5c5ee362c35694372bd": {
-  "platform": "youtube",
-  "due": "2026-10-20T14:15:00+00:00",
-  "date": "2026-10-20",
-  "slot": "B",
-  "passage": "82:6-12",
-  "theme": "reminder",
-  "reciter": "saud-alshuraim",
-  "mood": "cloudsea",
-  "duration": 26.04,
-  "link": "https://youtube.com/shorts/KRc2E_J3fv0",
-  "video": "KRc2E_J3fv0",
-  "hook_style": null,
-  "follow_along": null,
-  "remake_of": null,
-  "fetched": "2026-11-03T20:06:22+00:00",
-  "m": {
-   "views": 1028,
-   "likes": 187,
-   "comments": 0
-  },
-  "source": "youtube"
- },
- "6ad5b5c673ec34d7ae607395": {
-  "platform": "tiktok",
-  "due": "2026-10-20T10:15:00+00:00",
-  "date": "2026-10-20",
-  "slot": "C",
-  "passage": "81:1-14",
-  "theme": "akhirah",
-  "reciter": "khalid-aljalil",
-  "mood": "snow",
-  "duration": 43.27,
-  "link": "https://www.tiktok.com/@calmquraan.daily/video/7698691593699708161?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-  "video": null,
-  "hook_style": null,
-  "follow_along": null,
-  "remake_of": null,
-  "fetched": "2026-11-03T20:06:22+00:00",
-  "m": {}
- },
- "6ad5b5c673ec34d7ae6073eb": {
-  "platform": "instagram",
-  "due": "2026-10-20T06:15:00+00:00",
-  "date": "2026-10-20",
-  "slot": "C",
-  "passage": "81:1-14",
-  "theme": "akhirah",
-  "reciter": "khalid-aljalil",
-  "mood": "snow",
-  "duration": 43.27,
-  "link": "https://www.instagram.com/reel/DetKn81jtGg/",
-  "video": null,
-  "hook_style": null,
-  "follow_along": null,
-  "remake_of": null,
-  "fetched": "2026-11-03T20:06:22+00:00",
-  "m": {}
- },
  "6ad5b5c4aa3b6d94b203959a": {
   "platform": "tiktok",
   "due": "2026-10-20T18:45:00+00:00",
@@ -8074,7 +7997,7 @@
   "format": "standard",
   "visual": "pattern",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1225a15d26d3b54cf78e3f": {
@@ -8096,7 +8019,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1225a22171fcbd6b00ff89": {
@@ -8118,7 +8041,7 @@
   "format": "story",
   "visual": "stock",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b12259f87adb08dd0b7bf32": {
@@ -8140,7 +8063,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b12259fa1170022f5b1d1ab": {
@@ -8163,7 +8086,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
    "views": 13,
    "likes": 0,
@@ -8171,7 +8094,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00"
+   "checked": "2026-12-19T17:36:54+00:00"
   }
  },
  "6b1225a02171fcbd6b00ff02": {
@@ -8193,7 +8116,7 @@
   "format": "quiz",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1225a0bc85def9b19d7695": {
@@ -8215,7 +8138,7 @@
   "format": "quiz",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1225a0a1170022f5b1d214": {
@@ -8238,7 +8161,7 @@
   "format": "quiz",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
    "views": 11,
    "likes": 0,
@@ -8246,7 +8169,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00"
+   "checked": "2026-12-19T17:36:54+00:00"
   }
  },
  "6b1225a1a1170022f5b1d23f": {
@@ -8268,7 +8191,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b13d57beaa13026b658577a": {
@@ -8290,7 +8213,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b13d57c553e4aa09c06f02c": {
@@ -8312,7 +8235,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 8,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b13d579440ea314297ae969": {
@@ -8334,7 +8257,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b13d579791eaf0af26c44c5": {
@@ -8357,7 +8280,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
    "views": 19,
    "likes": 0,
@@ -8365,7 +8288,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00"
+   "checked": "2026-12-19T17:36:54+00:00"
   }
  },
  "6b13d57a553e4aa09c06eeaa": {
@@ -8387,7 +8310,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b13d57a7dfe7571aa46c5ad": {
@@ -8409,7 +8332,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b13d57beaa13026b6585749": {
@@ -8432,7 +8355,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
    "views": 63,
    "likes": 1,
@@ -8440,7 +8363,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00"
+   "checked": "2026-12-19T17:36:54+00:00"
   }
  },
  "6b13d57b553e4aa09c06eef7": {
@@ -8462,7 +8385,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1525a5b4760ec00e629463": {
@@ -8484,7 +8407,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1525a61c202fc1dc6ec745": {
@@ -8506,7 +8429,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1525a2b4760ec00e6292b6": {
@@ -8528,7 +8451,7 @@
   "format": "reciters",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1525a31c202fc1dc6ec5d5": {
@@ -8551,7 +8474,7 @@
   "format": "reciters",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
    "views": 37,
    "likes": 0,
@@ -8559,7 +8482,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00",
+   "checked": "2026-12-19T17:36:54+00:00",
    "blocked": 2
   }
  },
@@ -8582,7 +8505,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1525a4917a597feba5e302": {
@@ -8604,7 +8527,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1525a46f7991d6c52cf46f": {
@@ -8627,7 +8550,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
    "views": 18,
    "likes": 1,
@@ -8635,7 +8558,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00"
+   "checked": "2026-12-19T17:36:54+00:00"
   }
  },
  "6b1525a58f3fff7d72d7a634": {
@@ -8657,7 +8580,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b16863312d9c240cd3bdceb": {
@@ -8679,7 +8602,7 @@
   "format": "quiz",
   "visual": "nasa",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b16863440cf23ed6e1ae6ab": {
@@ -8701,7 +8624,7 @@
   "format": "quiz",
   "visual": "nasa",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b168635433ac411a8952183": {
@@ -8723,7 +8646,7 @@
   "format": "quiz",
   "visual": "nasa",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1686363697a9e66e16b7e7": {
@@ -8745,7 +8668,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1686313697a9e66e16b5d6": {
@@ -8767,7 +8690,7 @@
   "format": "standard",
   "visual": "nasa",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b168632433ac411a8952069": {
@@ -8790,7 +8713,7 @@
   "format": "standard",
   "visual": "nasa",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
    "views": 14,
    "likes": 0,
@@ -8798,7 +8721,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00"
+   "checked": "2026-12-19T17:36:54+00:00"
   }
  },
  "6b16863312d9c240cd3bdcb9": {
@@ -8820,7 +8743,7 @@
   "format": "quiz",
   "visual": "nasa",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b168633f1d9b08dfa10113c": {
@@ -8843,7 +8766,7 @@
   "format": "quiz",
   "visual": "nasa",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
    "views": 6,
    "likes": 0,
@@ -8851,7 +8774,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00"
+   "checked": "2026-12-19T17:36:54+00:00"
   }
  },
  "6b177877b0e92e6cb1bac7da": {
@@ -8873,7 +8796,7 @@
   "format": "story",
   "visual": "stock",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b177878fefd84487b39e5f3": {
@@ -8895,7 +8818,7 @@
   "format": "parable",
   "visual": "stock",
   "review_score": 8,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b177879fefd84487b39e63d": {
@@ -8917,7 +8840,7 @@
   "format": "parable",
   "visual": "stock",
   "review_score": 8,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1778798f7a00e624eccb9a": {
@@ -8939,7 +8862,7 @@
   "format": "story",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b177876633bd0885ba9ad37": {
@@ -8961,7 +8884,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b177876633bd0885ba9ad85": {
@@ -8984,7 +8907,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
    "views": 37,
    "likes": 0,
@@ -8992,7 +8915,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00"
+   "checked": "2026-12-19T17:36:54+00:00"
   }
  },
  "6b1778772b7208a7613fab8e": {
@@ -9014,7 +8937,7 @@
   "format": "story",
   "visual": "stock",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b177878fefd84487b39e560": {
@@ -9037,7 +8960,7 @@
   "format": "story",
   "visual": "stock",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
    "views": 59,
    "likes": 2,
@@ -9045,7 +8968,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00"
+   "checked": "2026-12-19T17:36:54+00:00"
   }
  },
  "6b189e66a02a31f15ad49aba": {
@@ -9067,7 +8990,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 8,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b189e63545de43913998c08": {
@@ -9089,7 +9012,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b189e64545de43913998c33": {
@@ -9112,7 +9035,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
    "views": 54,
    "likes": 0,
@@ -9120,7 +9043,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00"
+   "checked": "2026-12-19T17:36:54+00:00"
   }
  },
  "6b189e64db94c08c06d78029": {
@@ -9142,7 +9065,7 @@
   "format": "reciters",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b189e65545de43913999075": {
@@ -9164,7 +9087,7 @@
   "format": "reciters",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b189e62c3b2b8bca2040c17": {
@@ -9186,7 +9109,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b189e62b49ffbcc705f7111": {
@@ -9209,7 +9132,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
    "views": 4,
    "likes": 1,
@@ -9217,7 +9140,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00"
+   "checked": "2026-12-19T17:36:54+00:00"
   }
  },
  "6b189e63b49ffbcc705f7166": {
@@ -9239,7 +9162,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1a29fb563a660e279a052e": {
@@ -9261,7 +9184,7 @@
   "format": "kahf",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1a29fc563a660e279a0531": {
@@ -9283,7 +9206,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 8,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1a29faea9a707d3942e802": {
@@ -9305,7 +9228,7 @@
   "format": "story",
   "visual": "stock",
   "review_score": 8,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1a29fadaef79825d7a5d4f": {
@@ -9337,7 +9260,7 @@
   "format": "kahf",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1a29f9ea9a707d3942e801": {
@@ -9359,7 +9282,7 @@
   "format": "standard",
   "visual": "pattern",
   "review_score": 5,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1a29f9daef79825d7a5d4e": {
@@ -9382,7 +9305,7 @@
   "format": "standard",
   "visual": "pattern",
   "review_score": 5,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
    "views": 31,
    "likes": 1,
@@ -9390,7 +9313,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00"
+   "checked": "2026-12-19T17:36:54+00:00"
   }
  },
  "6b1a29fceaf8fcd7aca441e3": {
@@ -9412,7 +9335,7 @@
   "format": "standard",
   "visual": "nasa",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1b9cb1623bb28540509cc4": {
@@ -9434,7 +9357,7 @@
   "format": "reciters",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1b9cb204d05f6a73756fe2": {
@@ -9456,7 +9379,7 @@
   "format": "reciters",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1b9cb004d05f6a73756fe0": {
@@ -9478,7 +9401,7 @@
   "format": "reciters",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1b9cb004d05f6a73756fe1": {
@@ -9501,7 +9424,7 @@
   "format": "reciters",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
    "views": 44,
    "likes": 0,
@@ -9509,7 +9432,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00"
+   "checked": "2026-12-19T17:36:54+00:00"
   }
  },
  "6b1b9cb1661563a3c28b7dc4": {
@@ -9531,7 +9454,7 @@
   "format": "reciters",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1b9cae8bef3245b35fef03": {
@@ -9553,7 +9476,7 @@
   "format": "standard",
   "visual": "nasa",
   "review_score": 4,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1b9cae04d05f6a73756fcf": {
@@ -9576,7 +9499,7 @@
   "format": "standard",
   "visual": "nasa",
   "review_score": 4,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
    "views": 33,
    "likes": 0,
@@ -9584,7 +9507,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00"
+   "checked": "2026-12-19T17:36:54+00:00"
   }
  },
  "6b1b9caf04d05f6a73756fd1": {
@@ -9606,7 +9529,7 @@
   "format": "reciters",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1ced7bbc9ba00e324eff52": {
@@ -9628,7 +9551,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1ced79f30f22d706ae3aeb": {
@@ -9650,7 +9573,7 @@
   "format": "reciters",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1ced79f30f22d706ae3aec": {
@@ -9673,15 +9596,15 @@
   "format": "reciters",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
-   "views": 129,
+   "views": 130,
    "likes": 8,
    "comments": 0
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00"
+   "checked": "2026-12-19T17:36:54+00:00"
   }
  },
  "6b1ced7aeb81417f37f316a2": {
@@ -9703,7 +9626,7 @@
   "format": "reciters",
   "visual": "nasa",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1ced7a6424bceeb200298c": {
@@ -9725,7 +9648,7 @@
   "format": "reciters",
   "visual": "nasa",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1ced77bc9ba00e324efee8": {
@@ -9747,7 +9670,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 5,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1ced78bc9ba00e324eff4e": {
@@ -9779,7 +9702,7 @@
   "format": "reciters",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1e2c4d57640054285a043c": {
@@ -9801,7 +9724,7 @@
   "format": "reciters",
   "visual": "nasa",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1e2c4a4e5641fbcca1e81f": {
@@ -9823,7 +9746,7 @@
   "format": "standard",
   "visual": "pattern",
   "review_score": 5,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1e2c4bcc218f1d9786b82f": {
@@ -9846,15 +9769,15 @@
   "format": "standard",
   "visual": "pattern",
   "review_score": 5,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
-   "views": 76,
+   "views": 80,
    "likes": 3,
    "comments": 0
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00"
+   "checked": "2026-12-19T17:36:54+00:00"
   }
  },
  "6b1e2c4c57640054285a043b": {
@@ -9876,7 +9799,7 @@
   "format": "standard",
   "visual": "nasa",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1e2c4c2efac0defcfa0380": {
@@ -9908,7 +9831,7 @@
   "format": "standard",
   "visual": "pattern",
   "review_score": 4,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1e2c4974fb133409332736": {
@@ -9931,15 +9854,15 @@
   "format": "standard",
   "visual": "pattern",
   "review_score": 4,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
-   "views": 38,
+   "views": 39,
    "likes": 2,
    "comments": 0
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00"
+   "checked": "2026-12-19T17:36:54+00:00"
   }
  },
  "6b1e2c4a4e5641fbcca1e81e": {
@@ -9961,7 +9884,7 @@
   "format": "standard",
   "visual": "pattern",
   "review_score": 5,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1f71c44e5641fbcc02ffca": {
@@ -9983,7 +9906,7 @@
   "format": "reciters",
   "visual": "pattern",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1f71c44e5641fbcc02ffcb": {
@@ -10005,7 +9928,7 @@
   "format": "reciters",
   "visual": "pattern",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1f71c44e5641fbcc02ffcc": {
@@ -10027,7 +9950,7 @@
   "format": "standard",
   "visual": "nasa",
   "review_score": 5,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1f71c15764005428bc498e": {
@@ -10049,7 +9972,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1f71c1409ff95798af82fd": {
@@ -10072,7 +9995,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
    "views": 25,
    "likes": 0,
@@ -10080,7 +10003,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00"
+   "checked": "2026-12-19T17:36:54+00:00"
   }
  },
  "6b1f71c25764005428bc4995": {
@@ -10102,7 +10025,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1f71c35764005428bc4998": {
@@ -10124,7 +10047,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b1f71c35f81751efe4ae13f": {
@@ -10200,7 +10123,7 @@
   "format": "quiz",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b21209a9bb8b8b7a6aa12e7": {
@@ -10222,7 +10145,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 8,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b2120979bb8b8b7a6aa12da": {
@@ -10244,7 +10167,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b212097e5b7d3c7aa6364b8": {
@@ -10267,15 +10190,15 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
-   "views": 226,
+   "views": 283,
    "likes": 20,
    "comments": 0
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00"
+   "checked": "2026-12-19T17:36:54+00:00"
   }
  },
  "6b212098314c0cecc5deb171": {
@@ -10297,7 +10220,7 @@
   "format": "quiz",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b2234a23bd148c2c9b48ef3": {
@@ -10363,7 +10286,7 @@
   "format": "standard",
   "visual": "pattern",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b22349e15fab30c3c603949": {
@@ -10373,8 +10296,8 @@
   "slot": "A",
   "passage": "9:128-129",
   "reciter": "abdulrahman-alsudais",
-  "fetched": "2026-12-18T18:08:52+00:00",
-  "missing": 2
+  "fetched": "2026-12-19T17:36:53+00:00",
+  "missing": 3
  },
  "6b2234a0ff6a692064759d4a": {
   "platform": "instagram",
@@ -10395,7 +10318,7 @@
   "format": "standard",
   "visual": "pattern",
   "review_score": 4,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b2234a1ff6a692064759f7a": {
@@ -10417,7 +10340,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 6,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b22349f1052e0dcc4223b8b": {
@@ -10505,10 +10428,11 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 8,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b23936a9e2b71323a23b308": {
+  "source": "youtube",
   "platform": "youtube",
   "due": "2026-12-18T17:45:00+00:00",
   "date": "2026-12-18",
@@ -10527,16 +10451,15 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 8,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {
-   "views": 0,
+   "views": 18,
    "likes": 0,
    "comments": 0
   },
-  "source": "youtube",
   "yt": {
    "public": true,
-   "checked": "2026-12-18T18:08:54+00:00"
+   "checked": "2026-12-19T17:36:54+00:00"
   }
  },
  "6b23936b4de1011d2906f96b": {
@@ -10558,7 +10481,7 @@
   "format": "story",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b23936cdf101201b0e0cc04": {
@@ -10580,7 +10503,7 @@
   "format": "kahf",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-18T18:08:52+00:00",
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  },
  "6b23936e7f34d5a51fe42bee": {
@@ -10625,6 +10548,72 @@
   "visual": "ai",
   "review_score": 7,
   "fetched": "2026-12-19T06:10:58+00:00",
+  "m": {}
+ },
+ "6b24d87487fe2d6a44727456": {
+  "platform": "instagram",
+  "due": "2026-12-19T11:15:00+00:00",
+  "date": "2026-12-19",
+  "slot": "B",
+  "passage": "108:1-3",
+  "theme": "shukr",
+  "reciter": "ahmed-alajmi",
+  "mood": "canyon",
+  "duration": 33.58,
+  "link": "https://www.instagram.com/reel/DhIMqwxgvKt/",
+  "video": null,
+  "hook_style": "verse",
+  "follow_along": true,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "reciters",
+  "visual": "stock",
+  "review_score": 7,
+  "fetched": "2026-12-19T17:36:53+00:00",
+  "m": {}
+ },
+ "6b24d87587fe2d6a44727458": {
+  "platform": "tiktok",
+  "due": "2026-12-19T10:15:00+00:00",
+  "date": "2026-12-19",
+  "slot": "C",
+  "passage": "2:285-286",
+  "theme": "dua",
+  "reciter": "mishary-alafasy",
+  "mood": "fog",
+  "duration": 33.23,
+  "link": "https://tiktok.com/@calmquraan.daily/video/7720956673950534964",
+  "video": null,
+  "hook_style": "you",
+  "follow_along": true,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "review_score": 6,
+  "fetched": "2026-12-19T17:36:53+00:00",
+  "m": {}
+ },
+ "6b24d8764242b7afb63288c0": {
+  "platform": "instagram",
+  "due": "2026-12-19T06:15:00+00:00",
+  "date": "2026-12-19",
+  "slot": "C",
+  "passage": "2:285-286",
+  "theme": "dua",
+  "reciter": "mishary-alafasy",
+  "mood": "fog",
+  "duration": 33.23,
+  "link": "https://www.instagram.com/reel/DhHqUUMTZmr/",
+  "video": null,
+  "hook_style": "you",
+  "follow_along": true,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "review_score": 6,
+  "fetched": "2026-12-19T17:36:53+00:00",
   "m": {}
  }
 }
