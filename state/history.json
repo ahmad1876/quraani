@@ -9174,5 +9174,151 @@
     "due": "2026-12-19T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "A",
+  "made": "2026-12-19T08:10:56+02:00",
+  "passage": "13:28-29",
+  "ref": "13:28-29",
+  "reciter": "idris-abkar",
+  "duration": 31.67,
+  "clips": [
+   "pattern:hankin:midnight:168054",
+   "pattern:hankin:midnight:310340",
+   "pattern:hankin:midnight:837318"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "live",
+  "format": "standard",
+  "visual": "pattern",
+  "hook": "In the remembrance of Allah do hearts find rest.",
+  "review": {
+   "score": 5,
+   "why": "The peaceful recitation and clean geometric design appeal to the target audience, but the static visual style offers low viral hook potential."
+  },
+  "footage_theme": "hankin-midnight",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-20_A_13-28-29_idris-abkar.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b2623bdb69b913abba7fd45",
+    "due": "2026-12-20T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b2623be26775268ff2fce0a",
+    "due": "2026-12-20T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "B",
+  "made": "2026-12-19T08:10:56+02:00",
+  "passage": "109:1-6",
+  "ref": "109:1-6",
+  "reciter": "yasser-aldosari",
+  "duration": 35.91,
+  "clips": [
+   "ai:60bf885ba88aa4cb",
+   "ai:55fb6c28a9a9fd17",
+   "ai:c7e542a414011bdd",
+   "ai:a9da9a180b5ecef2",
+   "ai:93d2803b619309c4",
+   "ai:d07eb132530628c1"
+  ],
+  "hook_style": "you",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "ai",
+  "hook": "Stand firm in your faith with these words.",
+  "ai_visuals": true,
+  "review": {
+   "score": 6,
+   "why": "Peaceful nature scenery and clear recitation provide good aesthetic appeal, though the format is common and has a minor background watermark."
+  },
+  "footage_theme": "tawheed",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-20_B_109-1-6_yasser-aldosari.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b2623be26775268ff2fce0c",
+    "due": "2026-12-20T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b2623bf26775268ff2fce0e",
+    "due": "2026-12-20T11:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "C",
+  "made": "2026-12-19T08:10:56+02:00",
+  "passage": "59:21-24",
+  "ref": "59:21-22",
+  "reciter": "khalid-aljalil",
+  "duration": 32.08,
+  "clips": [
+   "pattern:hankin:emerald:549505",
+   "pattern:hankin:emerald:816651",
+   "pattern:hankin:emerald:923399"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "pattern",
+  "hook": "If We had sent down this Quran upon a mountain.",
+  "review": {
+   "score": 4,
+   "why": "A simple static geometric background with text makes it visually repetitive and less likely to stand out in fast-scrolling feeds."
+  },
+  "footage_theme": "hankin-emerald",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-20_C_59-21-24_khalid-aljalil.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b2623c0a35e6e409da553a6",
+    "due": "2026-12-20T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b2623c0d0c4ec9f2a3fc6e8",
+    "due": "2026-12-20T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "E",
+  "made": "2026-12-19T08:10:56+02:00",
+  "passage": "2:265",
+  "ref": "2:265",
+  "reciter": "fares-abbad",
+  "duration": 33.27,
+  "clips": [
+   "ai:7d9b72f552c8cc1c",
+   "ai:eaa99d330e3c89bc",
+   "ai:b56c44bf0c172c25",
+   "ai:29d134c4d8c6d8a0"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "parable",
+  "visual": "ai",
+  "hook": "A garden on a hill that heavy rain makes give double.",
+  "ai_visuals": true,
+  "review": {
+   "score": 6,
+   "why": "Matching nature visuals align beautifully with the verse meaning, paired with clear typography and serene Quran recitation to create an engaging experience."
+  },
+  "footage_theme": "reflection",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-20_E_2-265_fares-abbad.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b2623c1b69b913abba7fd48",
+    "due": "2026-12-20T04:00:00.000Z"
+   }
+  }
  }
 ]
