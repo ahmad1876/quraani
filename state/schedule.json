@@ -1,8 +1,4 @@
 {
- "2026-11-19": {
-  "A": "67:12-15|saad-alghamdi",
-  "B": "79:37-41|minshawi"
- },
  "2026-11-20": {
   "A": "20:1-6|idris-abkar",
   "B": "18:1-2|maher-almuaiqly",
@@ -193,5 +189,11 @@
   "B": "109:1-6|yasser-aldosari",
   "C": "59:21-22|khalid-aljalil",
   "E": "2:265|fares-abbad"
+ },
+ "2026-12-21": {
+  "A": "3:133|abdulbasit-mujawwad",
+  "B": "55:13|abdulrahman-alsudais",
+  "C": "4:69-70|mishary-alafasy",
+  "E": "50:16|abdulrahman-alsudais"
  }
 }

@@ -9320,5 +9320,173 @@
     "due": "2026-12-20T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "A",
+  "made": "2026-12-20T08:16:25+02:00",
+  "passage": "3:133-136",
+  "ref": "3:133",
+  "reciter": "abdulbasit-mujawwad",
+  "duration": 28.4,
+  "clips": [
+   "ai:8a01ddd7efc70aa5",
+   "ai:4bb307e4380e6e40",
+   "ai:b2031cfe8b03096a",
+   "ai:b803365e890423ae",
+   "ai:e67f5832f3aea93e"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "ai",
+  "hook": "Hasten to forgiveness and a Garden as wide as the heavens and the earth.",
+  "ai_visuals": true,
+  "review": {
+   "score": 7,
+   "why": "Peaceful nature scenery paired with iconic Quran recitation by Abdul Basit creates an engaging and spiritually uplifting atmosphere."
+  },
+  "footage_theme": "jannah",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-21_A_3-133-136_abdulbasit-mujawwad.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b2775b1425e7504c486811a",
+    "due": "2026-12-21T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b2775b2544619e160ea0ac1",
+    "due": "2026-12-21T17:45:00.000Z"
+   }
+  },
+  "remake_of": "2026-11-14_B"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "B",
+  "made": "2026-12-20T08:16:25+02:00",
+  "passage": "55:13",
+  "ref": "55:13",
+  "reciter": "abdulrahman-alsudais",
+  "duration": 28.44,
+  "clips": [
+   "nasa:exp65:813",
+   "nasa:exp65:971",
+   "nasa:exp65:1743",
+   "nasa:exp65:2411"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "reciters",
+  "visual": "nasa",
+  "hook": "Same ayah. 4 voices. Which one is yours?",
+  "voices": [
+   "abdulrahman-alsudais",
+   "fares-abbad",
+   "mishary-alafasy",
+   "saud-alshuraim"
+  ],
+  "voice_names": [
+   "Abdul Rahman Al-Sudais",
+   "Fares Abbad",
+   "Mishary Rashid Alafasy",
+   "Saud Al-Shuraim"
+  ],
+  "review": {
+   "score": 8,
+   "why": "The engaging hook comparing four famous recitations encourages viewers to stay until the end to choose and comment on their favorite."
+  },
+  "footage_theme": "earth-from-space",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-21_B_55-13_abdulrahman-alsudais.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b2775b3544619e160ea0b91",
+    "due": "2026-12-21T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b2775b3c7a6e541bd15f68d",
+    "due": "2026-12-21T11:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "C",
+  "made": "2026-12-20T08:16:25+02:00",
+  "passage": "4:69-70",
+  "ref": "4:69-70",
+  "reciter": "mishary-alafasy",
+  "duration": 43.44,
+  "clips": [
+   "pattern:hankin:dusk:133461",
+   "pattern:hankin:dusk:321752",
+   "pattern:hankin:dusk:247607"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "hadith",
+  "visual": "pattern",
+  "hook": "\"When is the Hour?\" a man asked the Prophet ﷺ",
+  "hadith": "with-those-you-love",
+  "review": {
+   "score": 4,
+   "why": "A purely static text graphic with Quran recitation appeals to a niche audience but lacks visual motion to hook casual scrollers."
+  },
+  "footage_theme": "hankin-dusk",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-21_C_4-69-70_mishary-alafasy.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b2775b5544619e160ea0bbb",
+    "due": "2026-12-21T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b2775b5cdca2b4c2a65400e",
+    "due": "2026-12-21T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "E",
+  "made": "2026-12-20T08:16:25+02:00",
+  "passage": "50:16",
+  "ref": "50:16",
+  "reciter": "abdulrahman-alsudais",
+  "duration": 34.8,
+  "clips": [
+   "pattern:hankin:dusk:353309",
+   "pattern:hankin:dusk:234262",
+   "pattern:hankin:dusk:13967"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "reciters",
+  "visual": "pattern",
+  "hook": "Same ayah. 3 voices. Which one is yours?",
+  "voices": [
+   "abdulrahman-alsudais",
+   "fares-abbad",
+   "saud-alshuraim"
+  ],
+  "voice_names": [
+   "Abdul Rahman Al-Sudais",
+   "Fares Abbad",
+   "Saud Al-Shuraim"
+  ],
+  "review": {
+   "score": 5,
+   "why": "The comparative interactive prompt engages interested viewers, but the purely static geometric background lacks dynamic visual stimulation to stop general scrollers."
+  },
+  "footage_theme": "hankin-dusk",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-21_E_50-16_abdulrahman-alsudais.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b2775b6425e7504c48683f1",
+    "due": "2026-12-21T04:00:00.000Z"
+   }
+  }
  }
 ]
