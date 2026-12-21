@@ -1,122 +1,4 @@
 {
- "6ad70467cba41b014062fc6b": {
-  "platform": "instagram",
-  "due": "2026-10-21T17:45:00+00:00",
-  "date": "2026-10-21",
-  "slot": "A",
-  "passage": "64:11",
-  "theme": "sabr",
-  "reciter": "abdulrahman-alsudais",
-  "mood": "water",
-  "duration": 15.04,
-  "link": "https://www.instagram.com/reel/Dew-as_gD2Y/",
-  "video": null,
-  "hook_style": null,
-  "follow_along": null,
-  "remake_of": null,
-  "fetched": "2026-11-04T20:25:52+00:00",
-  "m": {}
- },
- "6ad70467e9c669def5f15e7f": {
-  "platform": "youtube",
-  "due": "2026-10-21T17:45:00+00:00",
-  "date": "2026-10-21",
-  "slot": "A",
-  "passage": "64:11",
-  "theme": "sabr",
-  "reciter": "abdulrahman-alsudais",
-  "mood": "water",
-  "duration": 15.04,
-  "link": "https://youtube.com/shorts/0fTqgLnJxJM",
-  "video": "0fTqgLnJxJM",
-  "hook_style": null,
-  "follow_along": null,
-  "remake_of": null,
-  "fetched": "2026-11-04T20:25:52+00:00",
-  "m": {
-   "views": 706,
-   "likes": 105,
-   "comments": 0
-  },
-  "source": "youtube"
- },
- "6ad70468b81183413db52747": {
-  "platform": "tiktok",
-  "due": "2026-10-21T18:45:00+00:00",
-  "date": "2026-10-21",
-  "slot": "B",
-  "passage": "101:1-11",
-  "theme": "akhirah",
-  "reciter": "fares-abbad",
-  "mood": "fog",
-  "duration": 43.5,
-  "link": "https://www.tiktok.com/@calmquraan.daily/video/7699192498496802100?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-  "video": null,
-  "hook_style": null,
-  "follow_along": null,
-  "remake_of": null,
-  "fetched": "2026-11-05T07:54:42+00:00",
-  "m": {}
- },
- "6ad7accadbe8f4b851e5234b": {
-  "platform": "instagram",
-  "due": "2026-10-21T19:00:00+00:00",
-  "date": "2026-10-21",
-  "slot": "E",
-  "passage": "25:63-70",
-  "theme": "character",
-  "reciter": "maher-almuaiqly",
-  "mood": "mountains",
-  "duration": 40.78,
-  "link": "https://www.instagram.com/reel/DexHNMICQ95/",
-  "video": null,
-  "hook_style": "verse",
-  "follow_along": false,
-  "remake_of": null,
-  "fetched": "2026-11-05T07:54:42+00:00",
-  "m": {}
- },
- "6ad856e9a9967de049798bfb": {
-  "platform": "tiktok",
-  "due": "2026-10-22T04:00:00+00:00",
-  "date": "2026-10-22",
-  "slot": "E",
-  "passage": "2:155-157",
-  "theme": "sabr",
-  "reciter": "yasser-aldosari",
-  "mood": "blossom",
-  "duration": 23.84,
-  "link": "https://www.tiktok.com/@calmquraan.daily/video/7699337221932993798?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-  "video": null,
-  "hook_style": "you",
-  "follow_along": true,
-  "remake_of": null,
-  "fetched": "2026-11-05T07:54:42+00:00",
-  "m": {}
- },
- "6ad856eaaff466fe0904d63b": {
-  "platform": "youtube",
-  "due": "2026-10-22T04:00:00+00:00",
-  "date": "2026-10-22",
-  "slot": "E",
-  "passage": "2:155-157",
-  "theme": "sabr",
-  "reciter": "yasser-aldosari",
-  "mood": "blossom",
-  "duration": 23.84,
-  "link": "https://youtube.com/shorts/JDcRdXEMavU",
-  "video": "JDcRdXEMavU",
-  "hook_style": "you",
-  "follow_along": true,
-  "remake_of": null,
-  "fetched": "2026-11-05T07:54:42+00:00",
-  "m": {
-   "views": 646,
-   "likes": 126,
-   "comments": 1
-  },
-  "source": "youtube"
- },
  "6ad856e4d894396f66cba0ad": {
   "platform": "instagram",
   "due": "2026-10-22T17:45:00+00:00",
@@ -210,24 +92,6 @@
   "mood": "coast",
   "duration": 32.33,
   "link": "https://www.tiktok.com/@calmquraan.daily/video/7699433810617978132?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-  "video": null,
-  "hook_style": "verse",
-  "follow_along": true,
-  "remake_of": null,
-  "fetched": "2026-11-05T20:39:45+00:00",
-  "m": {}
- },
- "6ad856e8aff466fe0904d568": {
-  "platform": "instagram",
-  "due": "2026-10-22T06:15:00+00:00",
-  "date": "2026-10-22",
-  "slot": "C",
-  "passage": "9:128-129",
-  "theme": "tawakkul",
-  "reciter": "abdulbasit-mujawwad",
-  "mood": "coast",
-  "duration": 32.33,
-  "link": "https://www.instagram.com/reel/DeyUNweEQta/",
   "video": null,
   "hook_style": "verse",
   "follow_along": true,
@@ -9884,7 +9748,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 8,
-  "fetched": "2026-12-20T06:16:27+00:00",
+  "fetched": "2026-12-21T07:15:18+00:00",
   "m": {}
  },
  "6b21209b6e47835656ccb174": {
@@ -9906,7 +9770,7 @@
   "format": "standard",
   "visual": "pattern",
   "review_score": 7,
-  "fetched": "2026-12-20T06:16:27+00:00",
+  "fetched": "2026-12-21T07:15:18+00:00",
   "m": {}
  },
  "6b212099cd457ad548a379b9": {
@@ -10047,7 +9911,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 6,
-  "fetched": "2026-12-20T06:16:27+00:00",
+  "fetched": "2026-12-21T07:15:18+00:00",
   "m": {}
  },
  "6b2234a37015302f3323c98a": {
@@ -10069,7 +9933,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-20T06:16:27+00:00",
+  "fetched": "2026-12-21T07:15:18+00:00",
   "m": {}
  },
  "6b22349e3926306790497c83": {
@@ -10167,7 +10031,7 @@
   "format": "standard",
   "visual": "pattern",
   "review_score": 4,
-  "fetched": "2026-12-20T06:16:27+00:00",
+  "fetched": "2026-12-21T07:15:18+00:00",
   "m": {}
  },
  "6b23936c9e2b71323a23b356": {
@@ -10189,7 +10053,7 @@
   "format": "kahf",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-20T06:16:27+00:00",
+  "fetched": "2026-12-21T07:15:18+00:00",
   "m": {}
  },
  "6b23936df2e4ce8c6e6bbf0b": {
@@ -10211,7 +10075,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-20T06:16:27+00:00",
+  "fetched": "2026-12-21T07:15:18+00:00",
   "m": {}
  },
  "6b2393697f34d5a51fe42b82": {
@@ -10330,7 +10194,7 @@
   "format": "standard",
   "visual": "nasa",
   "review_score": 7,
-  "fetched": "2026-12-20T06:16:27+00:00",
+  "fetched": "2026-12-21T07:15:18+00:00",
   "m": {}
  },
  "6b24d876b91efb23171c30c0": {
@@ -10352,7 +10216,7 @@
   "format": "hadith",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-20T06:16:27+00:00",
+  "fetched": "2026-12-21T07:15:18+00:00",
   "m": {}
  },
  "6b24d87487fe2d6a44727456": {
@@ -10440,7 +10304,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-20T06:16:27+00:00",
+  "fetched": "2026-12-21T07:15:18+00:00",
   "m": {}
  },
  "6b24d8734242b7afb63288bb": {
@@ -10450,8 +10314,8 @@
   "slot": "A",
   "passage": "1:1-7",
   "reciter": "khalifa-altunaiji",
-  "fetched": "2026-12-20T06:16:27+00:00",
-  "missing": 1
+  "fetched": "2026-12-21T07:15:18+00:00",
+  "missing": 2
  },
  "6b24d874081fd37b14aac530": {
   "platform": "tiktok",
@@ -10472,7 +10336,7 @@
   "format": "reciters",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-20T06:16:27+00:00",
+  "fetched": "2026-12-21T07:15:18+00:00",
   "m": {}
  },
  "6b2623c0d0c4ec9f2a3fc6e8": {
@@ -10481,9 +10345,21 @@
   "date": "2026-12-20",
   "slot": "C",
   "passage": "59:21-24",
+  "theme": "names",
   "reciter": "khalid-aljalil",
-  "fetched": "2026-12-20T06:16:27+00:00",
-  "missing": 1
+  "mood": "hankin-emerald",
+  "duration": 32.08,
+  "link": "https://www.instagram.com/reel/DhKPMDDhRyC/",
+  "video": null,
+  "hook_style": "verse",
+  "follow_along": false,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "pattern",
+  "review_score": 4,
+  "fetched": "2026-12-21T07:15:18+00:00",
+  "m": {}
  },
  "6b2623c1b69b913abba7fd48": {
   "platform": "tiktok",
@@ -10504,7 +10380,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-20T06:16:27+00:00",
+  "fetched": "2026-12-21T07:15:18+00:00",
   "m": {}
  },
  "6b2623bf26775268ff2fce0e": {
@@ -10549,6 +10425,125 @@
   "visual": "pattern",
   "review_score": 4,
   "fetched": "2026-12-20T17:43:59+00:00",
+  "m": {}
+ },
+ "6b2623bdb69b913abba7fd45": {
+  "platform": "instagram",
+  "due": "2026-12-20T17:45:00+00:00",
+  "date": "2026-12-20",
+  "slot": "A",
+  "passage": "13:28-29",
+  "theme": "peace",
+  "reciter": "idris-abkar",
+  "mood": "hankin-midnight",
+  "duration": 31.67,
+  "link": "https://www.instagram.com/reel/DhLeN7VTM7p/",
+  "video": null,
+  "hook_style": "verse",
+  "follow_along": false,
+  "remake_of": null,
+  "variant": "live",
+  "format": "standard",
+  "visual": "pattern",
+  "review_score": 5,
+  "fetched": "2026-12-21T07:15:18+00:00",
+  "m": {}
+ },
+ "6b2623be26775268ff2fce0a": {
+  "platform": "youtube",
+  "due": "2026-12-20T17:45:00+00:00",
+  "date": "2026-12-20",
+  "slot": "A",
+  "passage": "13:28-29",
+  "theme": "peace",
+  "reciter": "idris-abkar",
+  "mood": "hankin-midnight",
+  "duration": 31.67,
+  "link": "https://youtube.com/shorts/mN2IhF0Thx8",
+  "video": "mN2IhF0Thx8",
+  "hook_style": "verse",
+  "follow_along": false,
+  "remake_of": null,
+  "variant": "live",
+  "format": "standard",
+  "visual": "pattern",
+  "review_score": 5,
+  "fetched": "2026-12-21T07:15:18+00:00",
+  "m": {
+   "views": 5,
+   "likes": 0,
+   "comments": 0
+  },
+  "source": "youtube",
+  "yt": {
+   "public": true,
+   "checked": "2026-12-21T07:15:19+00:00"
+  }
+ },
+ "6b2623be26775268ff2fce0c": {
+  "platform": "tiktok",
+  "due": "2026-12-20T18:45:00+00:00",
+  "date": "2026-12-20",
+  "slot": "B",
+  "passage": "109:1-6",
+  "theme": "tawheed",
+  "reciter": "yasser-aldosari",
+  "mood": "tawheed",
+  "duration": 35.91,
+  "link": "https://tiktok.com/@calmquraan.daily/video/7721459199057612053",
+  "video": null,
+  "hook_style": "you",
+  "follow_along": true,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "ai",
+  "review_score": 6,
+  "fetched": "2026-12-21T07:15:18+00:00",
+  "m": {}
+ },
+ "6b2775b5cdca2b4c2a65400e": {
+  "platform": "instagram",
+  "due": "2026-12-21T06:15:00+00:00",
+  "date": "2026-12-21",
+  "slot": "C",
+  "passage": "4:69-70",
+  "theme": "",
+  "reciter": "mishary-alafasy",
+  "mood": "hankin-dusk",
+  "duration": 43.44,
+  "link": "https://www.instagram.com/reel/DhMz55MurV-/",
+  "video": null,
+  "hook_style": "verse",
+  "follow_along": true,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "hadith",
+  "visual": "pattern",
+  "review_score": 4,
+  "fetched": "2026-12-21T07:15:18+00:00",
+  "m": {}
+ },
+ "6b2775b6425e7504c48683f1": {
+  "platform": "tiktok",
+  "due": "2026-12-21T04:00:00+00:00",
+  "date": "2026-12-21",
+  "slot": "E",
+  "passage": "50:16",
+  "theme": "",
+  "reciter": "abdulrahman-alsudais",
+  "mood": "hankin-dusk",
+  "duration": 34.8,
+  "link": "https://tiktok.com/@calmquraan.daily/video/7721602458211994901",
+  "video": null,
+  "hook_style": "verse",
+  "follow_along": true,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "reciters",
+  "visual": "pattern",
+  "review_score": 5,
+  "fetched": "2026-12-21T07:15:18+00:00",
   "m": {}
  }
 }
