@@ -9637,5 +9637,155 @@
     "due": "2026-12-22T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "A",
+  "made": "2026-12-22T09:31:16+02:00",
+  "passage": "16:97",
+  "ref": "16:97",
+  "reciter": "abdulbasit-murattal",
+  "duration": 34.58,
+  "clips": [
+   "pexels:4250244",
+   "pexels:9245420",
+   "pexels:16829181",
+   "pexels:39126332",
+   "pexels:36124126",
+   "pexels:36362323",
+   "pexels:39054455"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "Whoever does good as a believer, We will give them a good life.",
+  "review": {
+   "score": 8,
+   "why": "This calming Quran recitation with beautiful nature backgrounds and clear Arabic text is engaging."
+  },
+  "footage_theme": "night",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-23_A_16-97_abdulbasit-murattal.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b2a2a4a63db521ce1316ad7",
+    "due": "2026-12-23T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b2a2a4a8ce2727aa12f5862",
+    "due": "2026-12-23T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "B",
+  "made": "2026-12-22T09:31:16+02:00",
+  "passage": "67:19",
+  "ref": "67:19",
+  "reciter": "abdulbasit-mujawwad",
+  "duration": 40.87,
+  "clips": [
+   "nasa:exp65:846",
+   "nasa:exp65:1473",
+   "nasa:exp65:1451",
+   "nasa:exp65:2175",
+   "nasa:exp65:457",
+   "nasa:exp65:1151"
+  ],
+  "hook_style": "you",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "nasa",
+  "hook": "Who keeps the birds up in the sky?",
+  "review": {
+   "score": 7,
+   "why": "Peaceful Islamic reminder with Quran recitation over nice space imagery."
+  },
+  "footage_theme": "earth-from-space",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-23_B_67-19_abdulbasit-mujawwad.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b2a2a4bb3fbd43a63c39a39",
+    "due": "2026-12-23T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b2a2a4bb73269c566305a8a",
+    "due": "2026-12-23T11:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "C",
+  "made": "2026-12-22T09:31:16+02:00",
+  "passage": "56:63-67",
+  "ref": "56:63-67",
+  "reciter": "saad-alghamdi",
+  "duration": 26.58,
+  "clips": [
+   "ai:c79d8703798e4b51",
+   "ai:1e3493dfda6a346c",
+   "ai:20277f6ddaa9e7fd"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "parable",
+  "visual": "ai",
+  "hook": "Have you seen what you sow? Is it you who makes it grow?",
+  "ai_visuals": true,
+  "review": {
+   "score": 7,
+   "why": "A thoughtful hook pairs beautifully with cinematic, relevant visuals of growing and withered crops matching the recited verses."
+  },
+  "footage_theme": "shukr",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-23_C_56-63-67_saad-alghamdi.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b2a2a4cb73269c566305a8b",
+    "due": "2026-12-23T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b2a2a4cb3b57be55d2b44ba",
+    "due": "2026-12-23T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "E",
+  "made": "2026-12-22T09:31:16+02:00",
+  "passage": "24:39-40",
+  "ref": "24:39-40",
+  "reciter": "saud-alshuraim",
+  "duration": 44.48,
+  "clips": [
+   "ai:4d944d7ce03c2275",
+   "ai:da668c926f05588e",
+   "ai:c5a50476481674dc",
+   "ai:024b57f64a559e09"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "parable",
+  "visual": "ai",
+  "hook": "Like a mirage in a desert that a thirsty man thinks is water.",
+  "ai_visuals": true,
+  "review": {
+   "score": 8,
+   "why": "Powerful recitation paired with evocative visuals directly illustrating the profound Quranic parables of the desert mirage and dark oceanic depths."
+  },
+  "footage_theme": "reminder",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-23_E_24-39-40_saud-alshuraim.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b2a2a4d63db521ce1316adb",
+    "due": "2026-12-23T04:00:00.000Z"
+   }
+  }
  }
 ]
