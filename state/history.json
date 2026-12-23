@@ -9787,5 +9787,158 @@
     "due": "2026-12-23T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "A",
+  "made": "2026-12-23T09:14:03+02:00",
+  "passage": "36:55-58",
+  "ref": "36:55-58",
+  "reciter": "abdullah-aljuhany",
+  "duration": 27.74,
+  "clips": [
+   "nasa:exp65:940",
+   "nasa:exp65:1293",
+   "nasa:exp65:521",
+   "nasa:exp65:2437"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "live",
+  "format": "standard",
+  "visual": "nasa",
+  "hook": "The people of Paradise, busy in joy.",
+  "review": {
+   "score": 6,
+   "why": "It features beautiful Quran recitation with clear Arabic text and English translation over an aerial view of Earth, but lacks people or animals."
+  },
+  "footage_theme": "aurora",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-24_A_36-55-58_abdullah-aljuhany.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b2b7bab57461fe6141f7e8d",
+    "due": "2026-12-24T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b2b7bac837d64d0dbf47d2b",
+    "due": "2026-12-24T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "B",
+  "made": "2026-12-23T09:14:03+02:00",
+  "passage": "21:87-88",
+  "ref": "21:87-88",
+  "reciter": "ahmed-alajmi",
+  "duration": 43.04,
+  "clips": [
+   "ai:991ea8269546eeac",
+   "ai:747780b6c0a9cb8f",
+   "ai:ffe1dc968a7271f1",
+   "ai:aedb9737224a00fb",
+   "ai:831ff03511a95994",
+   "ai:17866a87f417b279",
+   "ai:46e2ffa3b4cbacbc"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "story",
+  "visual": "ai",
+  "hook": "The prayer of Yunus from the darkness.",
+  "ai_visuals": true,
+  "story": "s-yunus",
+  "review": {
+   "score": 8,
+   "why": "A compelling narrative hook about Prophet Yunus pairs beautifully with atmospheric nature visuals and emotive recitation to hook viewers immediately."
+  },
+  "footage_theme": "dua",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-24_B_21-87-88_ahmed-alajmi.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b2b7bad57461fe6141f7ec4",
+    "due": "2026-12-24T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b2b7bae0b13a9773e2693b7",
+    "due": "2026-12-24T11:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "C",
+  "made": "2026-12-23T09:14:03+02:00",
+  "passage": "78:31-40",
+  "ref": "78:31-35",
+  "reciter": "mahmoud-alhusary",
+  "duration": 36.7,
+  "clips": [
+   "nasa:exp65:1451",
+   "nasa:exp65:457",
+   "nasa:exp65:1268",
+   "nasa:exp65:1203",
+   "nasa:exp65:1871"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "nasa",
+  "hook": "For the righteous is success.",
+  "review": {
+   "score": 7,
+   "why": "Peaceful Quran recitation with English translation over Earth background appeals to religious viewers."
+  },
+  "footage_theme": "earth-from-space",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-24_C_78-31-40_mahmoud-alhusary.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b2b7bb0b381c8984ad38b15",
+    "due": "2026-12-24T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b2b7bb0f7116d976071587b",
+    "due": "2026-12-24T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "E",
+  "made": "2026-12-23T09:14:03+02:00",
+  "passage": "102:1-8",
+  "ref": "102:1-7",
+  "reciter": "minshawi",
+  "duration": 35.97,
+  "clips": [
+   "pexels:30025721",
+   "pexels:31117953",
+   "pexels:28483365",
+   "pexels:28615722",
+   "pexels:28195838",
+   "pexels:31071158",
+   "pexels:35230515"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "quiz",
+  "visual": "stock",
+  "hook": "Can you name this surah?",
+  "review": {
+   "score": 7,
+   "why": "The quiz hook 'name this surah' combined with beautiful coastal drone shots and clear typography effectively encourages viewers to watch until the end."
+  },
+  "footage_theme": "coast",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-24_E_102-1-8_minshawi.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b2b7bb2b381c8984ad38b1f",
+    "due": "2026-12-24T04:00:00.000Z"
+   }
+  }
  }
 ]
