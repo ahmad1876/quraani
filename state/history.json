@@ -10135,5 +10135,159 @@
     "due": "2026-12-25T18:45:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "A",
+  "made": "2026-12-25T09:39:27+02:00",
+  "passage": "88:8-16",
+  "ref": "88:8-16",
+  "reciter": "abdullah-aljuhany",
+  "duration": 33.13,
+  "clips": [
+   "pexels:15086974",
+   "pexels:28903401",
+   "pexels:36024624",
+   "pexels:39367069",
+   "pexels:29064708",
+   "pexels:31226084",
+   "pexels:35864804"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "live",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "Imagine your effort finally being rewarded.",
+  "review": {
+   "score": 7,
+   "why": "A relatable opening hook combined with beautiful drone nature shots and soothing recitation creates a calming, scroll-stopping experience."
+  },
+  "footage_theme": "forest",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-26_A_88-8-16_abdullah-aljuhany.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b2e21e76a8dfd2bf7aed5a4",
+    "due": "2026-12-26T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b2e21e71444d0e1aa3446a0",
+    "due": "2026-12-26T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "B",
+  "made": "2026-12-25T09:39:27+02:00",
+  "passage": "3:185",
+  "ref": "3:185",
+  "reciter": "mishary-alafasy",
+  "duration": 36.9,
+  "clips": [
+   "pexels:10344364",
+   "pexels:30025721",
+   "pexels:31117953",
+   "pexels:30991021",
+   "pexels:31071158",
+   "pexels:36674796",
+   "pexels:39394633"
+  ],
+  "hook_style": "you",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "Everything you're chasing will end. Then what?",
+  "review": {
+   "score": 7,
+   "why": "A thought-provoking opening question paired with dramatic coastal scenery and moving recitation creates a compelling, reflective stop for viewers."
+  },
+  "footage_theme": "coast",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-26_B_3-185_mishary-alafasy.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b2e21e96a8dfd2bf7aed5a6",
+    "due": "2026-12-26T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b2e21e96a8dfd2bf7aed5b1",
+    "due": "2026-12-26T11:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "C",
+  "made": "2026-12-25T09:39:27+02:00",
+  "passage": "3:159",
+  "ref": "3:159",
+  "reciter": "abdulbasit-murattal",
+  "duration": 37.07,
+  "clips": [
+   "pexels:9245420",
+   "pexels:4250244",
+   "mixkit:4038",
+   "pexels:30560632",
+   "pexels:30560393",
+   "pexels:39054455",
+   "pexels:28315077"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "hadith",
+  "visual": "stock",
+  "hook": "A Bedouin pulled the cloak of the Prophet ﷺ",
+  "hadith": "bedouin-cloak",
+  "review": {
+   "score": 8,
+   "why": "The engaging hadith story paired with the Quranic recitation creates an effective narrative hook over beautiful night sky visuals."
+  },
+  "footage_theme": "night",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-26_C_3-159_abdulbasit-murattal.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b2e21ea3b7750b7ea768f56",
+    "due": "2026-12-26T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b2e21ebb153ef714d12fb55",
+    "due": "2026-12-26T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "E",
+  "made": "2026-12-25T09:39:27+02:00",
+  "passage": "2:186",
+  "ref": "2:186",
+  "reciter": "raad-alkurdi",
+  "duration": 31.63,
+  "clips": [
+   "pattern:hankin:emerald:771564",
+   "pattern:hankin:emerald:132491",
+   "pattern:hankin:emerald:269098"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "story",
+  "visual": "pattern",
+  "hook": "Wondering if Allah hears your dua?",
+  "story": "s-dua",
+  "review": {
+   "score": 6,
+   "why": "A relatable emotional hook combined with clean typography and soothing recitation encourages spiritual viewers to stop and listen."
+  },
+  "footage_theme": "hankin-emerald",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-26_E_2-186_raad-alkurdi.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b2e21eb1444d0e1aa3446c1",
+    "due": "2026-12-26T04:00:00.000Z"
+   }
+  }
  }
 ]
