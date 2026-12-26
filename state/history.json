@@ -10289,5 +10289,113 @@
     "due": "2026-12-26T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "A",
+  "made": "2026-12-26T09:15:47+02:00",
+  "passage": "54:1-5",
+  "ref": "54:1-5",
+  "reciter": "saad-alghamdi",
+  "duration": 38.77,
+  "clips": [
+   "pattern:hankin:midnight:995537",
+   "pattern:hankin:midnight:365502",
+   "pattern:hankin:midnight:209303"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "hadith",
+  "visual": "pattern",
+  "hook": "When the moon split in two",
+  "hadith": "moon-split",
+  "review": {
+   "score": 4,
+   "why": "An intriguing title and clear text presentation, but the static geometric background offers little visual engagement to retain casual scrollers."
+  },
+  "footage_theme": "hankin-midnight",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-27_A_54-1-5_saad-alghamdi.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b2f703673b72b98a403ad34",
+    "due": "2026-12-27T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b2f703773b72b98a403ad35",
+    "due": "2026-12-27T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "B",
+  "made": "2026-12-26T09:15:47+02:00",
+  "passage": "35:34-35",
+  "ref": "35:34-35",
+  "reciter": "fares-abbad",
+  "duration": 28.18,
+  "clips": [
+   "pexels:38542182",
+   "pexels:35118765",
+   "pexels:27694678",
+   "pexels:33356707",
+   "pexels:34515943",
+   "pexels:39408073"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "hadith",
+  "visual": "stock",
+  "hook": "Allah sent His greeting of peace to Khadijah",
+  "hadith": "khadijah-salam",
+  "review": {
+   "score": 6,
+   "why": "Serene Quran recitation paired with peaceful mountain landscapes and an inspiring Hadith caption creates a calming, reflective atmosphere."
+  },
+  "footage_theme": "fog",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-27_B_35-34-35_fares-abbad.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b2f70383b7750b7eae3929e",
+    "due": "2026-12-27T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b2f70383b7750b7eae3929f",
+    "due": "2026-12-27T11:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "E",
+  "made": "2026-12-26T09:15:47+02:00",
+  "passage": "39:73-75",
+  "ref": "39:73",
+  "reciter": "mishary-alafasy",
+  "duration": 28.53,
+  "clips": [
+   "pattern:hankin:midnight:577777",
+   "pattern:hankin:midnight:401148"
+  ],
+  "hook_style": "you",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "pattern",
+  "hook": "Imagine the gates of Paradise opening for you.",
+  "review": {
+   "score": 7,
+   "why": "Peaceful Quran recitation video with clear Arabic text and English translation. Ideal for Muslim audiences seeking spiritual reflection."
+  },
+  "footage_theme": "hankin-midnight",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-27_E_39-73-75_mishary-alafasy.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b2f70391190b2fe84ed6ccb",
+    "due": "2026-12-27T04:00:00.000Z"
+   }
+  }
  }
 ]
