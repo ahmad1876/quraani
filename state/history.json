@@ -10397,5 +10397,43 @@
     "due": "2026-12-27T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "C",
+  "made": "2026-12-26T20:04:06+02:00",
+  "passage": "23:115-118",
+  "ref": "23:115-116",
+  "reciter": "abdulbasit-murattal",
+  "duration": 27.48,
+  "clips": [
+   "nasa:exp65:940",
+   "nasa:exp65:1923",
+   "nasa:exp65:521",
+   "nasa:exp65:1293"
+  ],
+  "hook_style": "you",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "story",
+  "visual": "nasa",
+  "hook": "Ever wondered why you were created?",
+  "story": "s-repeat",
+  "review": {
+   "score": 8,
+   "why": "A relatable existential hook paired with stunning aurora footage and powerful Quran recitation makes this compelling to watch."
+  },
+  "footage_theme": "aurora",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-27_C_23-115-118_abdulbasit-murattal.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b30040c08ffecf39e92be49",
+    "due": "2026-12-27T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b30040d3b7750b7ea19f6c1",
+    "due": "2026-12-27T06:15:00.000Z"
+   }
+  }
  }
 ]
