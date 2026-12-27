@@ -10435,5 +10435,167 @@
     "due": "2026-12-27T06:15:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "A",
+  "made": "2026-12-27T09:10:34+02:00",
+  "passage": "55:1-13",
+  "ref": "55:1-12",
+  "reciter": "abdullah-aljuhany",
+  "duration": 40.27,
+  "clips": [
+   "pexels:10344364",
+   "pexels:30025721",
+   "pexels:35466391",
+   "pexels:34802046",
+   "pexels:28874103",
+   "pexels:30991021",
+   "pexels:36674796",
+   "pexels:28483365"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "live",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "The Most Merciful taught the Quran.",
+  "review": {
+   "score": 6,
+   "why": "Scenic coastal drone footage paired with beautiful Quran recitation creates a calming aesthetic, though a faint text ghosting artifact appears around 00:19."
+  },
+  "footage_theme": "coast",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-28_A_55-1-13_abdullah-aljuhany.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b30be65b240e18b874d3dd8",
+    "due": "2026-12-28T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b30be6537f76de5f0d0f97f",
+    "due": "2026-12-28T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "B",
+  "made": "2026-12-27T09:10:34+02:00",
+  "passage": "98:1-5",
+  "ref": "98:1-4",
+  "reciter": "maher-almuaiqly",
+  "duration": 43.68,
+  "clips": [
+   "pattern:hankin:emerald:421270",
+   "pattern:hankin:emerald:959360",
+   "pattern:hankin:emerald:453699"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "hadith",
+  "visual": "pattern",
+  "hook": "Allah told the Prophet ﷺ to recite this surah to one man",
+  "hadith": "ubayy-named",
+  "review": {
+   "score": 6,
+   "why": "It's a visually pleasing video, but targeted primarily to Quran listeners."
+  },
+  "footage_theme": "hankin-emerald",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-28_B_98-1-5_maher-almuaiqly.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b30be6608ffecf39ed23d42",
+    "due": "2026-12-28T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b30be6737f76de5f0d0f980",
+    "due": "2026-12-28T11:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "C",
+  "made": "2026-12-27T09:10:34+02:00",
+  "passage": "3:8",
+  "ref": "3:8",
+  "reciter": "saud-alshuraim",
+  "duration": 36.4,
+  "clips": [
+   "nasa:exp65:1691",
+   "nasa:exp65:2979",
+   "nasa:exp65:1203",
+   "nasa:exp65:1473",
+   "nasa:exp65:1419"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "reciters",
+  "visual": "nasa",
+  "hook": "Same ayah. 3 voices. Which one is yours?",
+  "voices": [
+   "saud-alshuraim",
+   "abdullah-aljuhany",
+   "salah-albudair"
+  ],
+  "voice_names": [
+   "Saud Al-Shuraim",
+   "Abdullah Al-Juhany",
+   "Salah Al-Budair"
+  ],
+  "review": {
+   "score": 8,
+   "why": "Engaging Quran recitation challenge with nice visuals and clear subtitles."
+  },
+  "footage_theme": "earth-from-space",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-28_C_3-8_saud-alshuraim.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b30be6837f76de5f0d0fbe4",
+    "due": "2026-12-28T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b30be687c55a0d325840980",
+    "due": "2026-12-28T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "E",
+  "made": "2026-12-27T09:10:34+02:00",
+  "passage": "1:1-7",
+  "ref": "1:1-6",
+  "reciter": "yasser-aldosari",
+  "duration": 32.54,
+  "clips": [
+   "pexels:30021340",
+   "pexels:35297804",
+   "pexels:29357783",
+   "pexels:19026990",
+   "pexels:11187863",
+   "pexels:29068078",
+   "pexels:5873317"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "The prayer we repeat in every rak'ah.",
+  "review": {
+   "score": 7,
+   "why": "Beautiful autumn forest visuals paired with serene Quran recitation and clear, elegant typography create an engaging, calming viewer experience."
+  },
+  "footage_theme": "autumn",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-28_E_1-1-7_yasser-aldosari.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b30be6937f76de5f0d0fbee",
+    "due": "2026-12-28T04:00:00.000Z"
+   }
+  }
  }
 ]
