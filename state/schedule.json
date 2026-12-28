@@ -1,10 +1,4 @@
 {
- "2026-11-28": {
-  "A": "2:285|abdullah-aljuhany",
-  "B": "95:1-5|maher-almuaiqly",
-  "C": "39:73|saad-alghamdi",
-  "E": "39:53|yasser-aldosari"
- },
  "2026-11-29": {
   "A": "13:28-29|ahmad-alnufais",
   "B": "2:255|saud-alshuraim",
@@ -194,5 +188,11 @@
   "B": "33:56|abdulbasit-mujawwad",
   "C": "114:1-6|abdulbasit-murattal",
   "E": "3:173-174|abdulrahman-alsudais"
+ },
+ "2026-12-30": {
+  "A": "67:1-4|abdullah-aljuhany",
+  "B": "110:1-3|ahmad-alnufais",
+  "C": "48:1-3|bandar-baleela",
+  "E": "4:41-42|abu-bakr-alshatri"
  }
 }
