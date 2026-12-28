@@ -10597,5 +10597,158 @@
     "due": "2026-12-28T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "A",
+  "made": "2026-12-28T10:05:00+02:00",
+  "passage": "3:133-136",
+  "ref": "3:133-134",
+  "reciter": "ahmed-alajmi",
+  "duration": 36.88,
+  "clips": [
+   "pexels:27400705",
+   "pexels:8832087",
+   "pexels:39528014",
+   "pexels:31600323",
+   "pexels:38475576",
+   "pexels:28074591",
+   "pexels:28074394"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "Hasten to forgiveness and a Garden as wide as the heavens and the earth.",
+  "review": {
+   "score": 8,
+   "why": "The soothing voice reciting Quran combined with beautiful waterfall scenery will captivate many viewers."
+  },
+  "footage_theme": "water",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-29_A_3-133-136_ahmed-alajmi.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b32201c292e10551fc5d3ec",
+    "due": "2026-12-29T17:45:00.000Z"
+   },
+   "youtube": {
+    "id": "6b32201dc62895d0de5a75bc",
+    "due": "2026-12-29T17:45:00.000Z"
+   }
+  },
+  "remake_of": "2026-12-21_A"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "B",
+  "made": "2026-12-28T10:05:00+02:00",
+  "passage": "33:56",
+  "ref": "33:56",
+  "reciter": "abdulbasit-mujawwad",
+  "duration": 37.24,
+  "clips": [
+   "pexels:18500172",
+   "pexels:27692774",
+   "pexels:39435019",
+   "pexels:32719391",
+   "pexels:34148219",
+   "pexels:38968068",
+   "pexels:30474698"
+  ],
+  "hook_style": "you",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "Allah and His angels send blessings on him. Will you?",
+  "review": {
+   "score": 7,
+   "why": "The video features serene Quran recitation over crashing ocean waves, appealing to those seeking peaceful spiritual content."
+  },
+  "footage_theme": "ocean",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-29_B_33-56_abdulbasit-mujawwad.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b32201ec62895d0de5a75be",
+    "due": "2026-12-29T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b32201f566862e1b5b6be5b",
+    "due": "2026-12-29T11:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "C",
+  "made": "2026-12-28T10:05:00+02:00",
+  "passage": "114:1-6",
+  "ref": "114:1-6",
+  "reciter": "abdulbasit-murattal",
+  "duration": 30.17,
+  "clips": [
+   "pexels:34802046",
+   "pexels:10344364",
+   "pexels:30991021",
+   "pexels:36674796",
+   "pexels:28874103",
+   "pexels:35230515"
+  ],
+  "hook_style": "you",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "Hearing whispers in your heart? Seek refuge.",
+  "review": {
+   "score": 7,
+   "why": "The video features a calm recitation of Surah An-Nas over peaceful nature visuals, appealing to a target audience seeking spiritual reflection."
+  },
+  "footage_theme": "coast",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-29_C_114-1-6_abdulbasit-murattal.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b3220215e47106afe5637ac",
+    "due": "2026-12-29T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b3220211ba997d51635fb81",
+    "due": "2026-12-29T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "E",
+  "made": "2026-12-28T10:05:00+02:00",
+  "passage": "3:173-174",
+  "ref": "3:173-174",
+  "reciter": "abdulrahman-alsudais",
+  "duration": 30.28,
+  "clips": [
+   "nasa:exp65:2836",
+   "nasa:exp65:2437",
+   "nasa:exp65:1293",
+   "nasa:exp65:521"
+  ],
+  "hook_style": "you",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "nasa",
+  "hook": "Scared of what people are planning?",
+  "review": {
+   "score": 6,
+   "why": "Peaceful Quran recitation with English translation over a starry aurora background. High quality and engaging for its target audience."
+  },
+  "footage_theme": "aurora",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-29_E_3-173-174_abdulrahman-alsudais.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b322023292e10551fc5d8d9",
+    "due": "2026-12-29T04:00:00.000Z"
+   }
+  }
  }
 ]
