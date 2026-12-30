@@ -10904,5 +10904,120 @@
     "due": "2026-12-30T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "A",
+  "made": "2026-12-30T09:58:46+02:00",
+  "passage": "93:1-11",
+  "ref": "93:1-10",
+  "reciter": "abdullah-almousa",
+  "duration": 43.68,
+  "clips": [
+   "ai:7133b459de281ec4",
+   "ai:2c4f2adb8d80667c",
+   "ai:bf7d1351e9717d0d",
+   "ai:784535388016b140",
+   "ai:088277c2c6c9cce9",
+   "ai:55cff4d97a7c27b8",
+   "ai:694801d791ba9fbf"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "story",
+  "visual": "ai",
+  "hook": "Your Lord has not forsaken you.",
+  "ai_visuals": true,
+  "story": "s-duha",
+  "review": {
+   "score": 9,
+   "why": "Peaceful nature scenery paired with melodious Quran recitation creates a calm, high-retention viewing experience."
+  },
+  "footage_theme": "hope",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-31_A_93-1-11_abdullah-almousa.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b34bd53816c717eb78a48d6",
+    "due": "2026-12-31T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "C",
+  "made": "2026-12-30T09:58:46+02:00",
+  "passage": "3:144-145",
+  "ref": "3:144",
+  "reciter": "ahmad-alnufais",
+  "duration": 40.58,
+  "clips": [
+   "ai:68dcec8d2a80f2d2",
+   "ai:e3d8f545c1c506ea",
+   "ai:8b38ad92b9ca6979",
+   "ai:2f28fbc7f8c8a907",
+   "ai:bfdc12d54afcfb77",
+   "ai:a2f4c48e394bcbea",
+   "ai:29847340a8b440a2"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "hadith",
+  "visual": "ai",
+  "hook": "The day the Prophet ﷺ died",
+  "ai_visuals": true,
+  "hadith": "abu-bakr-speech",
+  "review": {
+   "score": 8,
+   "why": "The strong emotional hook about the Prophet's passing combined with peaceful recitation and storytelling will captivate the target audience."
+  },
+  "footage_theme": "reminder",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-31_C_3-144-145_ahmad-alnufais.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b34bd55929979eff7ad4f2a",
+    "due": "2026-12-31T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b34bd55f825697b22a9c271",
+    "due": "2026-12-31T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "E",
+  "made": "2026-12-30T09:58:46+02:00",
+  "passage": "94:1-8",
+  "ref": "94:1-8",
+  "reciter": "salah-albudair",
+  "duration": 27.47,
+  "clips": [
+   "ai:5f318b4adb220cd9",
+   "ai:b3838d1efc1acb82",
+   "ai:13a13b516189ca5b",
+   "ai:ed7cc77f78d175a2",
+   "ai:31bc0df9f3e2fb9f"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "quiz",
+  "visual": "ai",
+  "hook": "Can you name this surah?",
+  "ai_visuals": true,
+  "review": {
+   "score": 7,
+   "why": "Engaging quiz prompt paired with soothing Quran recitation and serene landscape imagery encourages viewers to watch until the answer."
+  },
+  "footage_theme": "hope",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-31_E_94-1-8_salah-albudair.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b34bd5657756705bfab3700",
+    "due": "2026-12-31T04:00:00.000Z"
+   }
+  }
  }
 ]
