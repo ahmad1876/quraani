@@ -11019,5 +11019,239 @@
     "due": "2026-12-31T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "B",
+  "made": "2026-12-31T01:47:45+02:00",
+  "passage": "9:128-129",
+  "ref": "9:128-129",
+  "reciter": "khalifa-altunaiji",
+  "duration": 36.0,
+  "clips": [
+   "ai:121beff7ba952206",
+   "ai:956b2bf3d331b7d8",
+   "ai:bbfc756b56e461cd",
+   "ai:20f4cbce9b3c4653",
+   "ai:3be1d31a28b2db27",
+   "ai:f65f2095707a979f"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "hadith",
+  "visual": "ai",
+  "hook": "Aisha asked: \"Was any day harder for you than Uhud?\"",
+  "ai_visuals": true,
+  "hadith": "taif-mountains",
+  "review": {
+   "score": 8,
+   "why": "This engaging video features emotional Quran recitation, clean landscape visuals and translation captions that captivate viewers."
+  },
+  "footage_theme": "mercy",
+  "url": "https://ahmad1876.github.io/quraani/v/2026-12-31_B_9-128-129_khalifa-altunaiji.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b359f512d966fc1e3e788f5",
+    "due": "2026-12-31T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b359f52bb0f54f22d95ab0c",
+    "due": "2026-12-31T11:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "A",
+  "made": "2026-12-31T01:47:45+02:00",
+  "passage": "36:77-83",
+  "ref": "36:77-79",
+  "reciter": "khalid-aljalil",
+  "duration": 36.47,
+  "clips": [
+   "nasa:exp65:2555",
+   "nasa:exp65:2591",
+   "nasa:exp65:1983",
+   "nasa:exp65:2234",
+   "nasa:exp65:2313"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "live",
+  "format": "standard",
+  "visual": "nasa",
+  "hook": "The closing verses of Surah Yasin.",
+  "review": {
+   "score": 5,
+   "why": "Clean aesthetic and beautiful recitation, but the static text over earth scenery offers limited visual hook for casual scrollers."
+  },
+  "footage_theme": "night-from-space",
+  "url": "https://ahmad1876.github.io/quraani/v/2027-01-01_A_36-77-83_khalid-aljalil.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b359f536fcef7f14c410887",
+    "due": "2027-01-01T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "B",
+  "made": "2026-12-31T01:47:45+02:00",
+  "passage": "68:1-7",
+  "ref": "68:1-6",
+  "reciter": "ahmed-alajmi",
+  "duration": 39.1,
+  "clips": [
+   "ai:15e6ee80bb68a094",
+   "ai:9620c950685de9d7",
+   "ai:482877377f195ad3",
+   "ai:b3a7839607180d19",
+   "ai:69da86d80d92bbdd",
+   "ai:a880dad194837d4d",
+   "ai:2b1ecc45ac3737fd"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "hadith",
+  "visual": "ai",
+  "hook": "Ten years serving the Prophet ﷺ. Not one harsh word.",
+  "ai_visuals": true,
+  "hadith": "anas-ten-years",
+  "review": {
+   "score": 7,
+   "why": "A touching Hadith hook paired with serene nature visuals and clear Quran recitation effectively engages the target audience."
+  },
+  "footage_theme": "character",
+  "url": "https://ahmad1876.github.io/quraani/v/2027-01-01_B_68-1-7_ahmed-alajmi.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b359f54897ea29066ca4432",
+    "due": "2027-01-01T11:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "C",
+  "made": "2026-12-31T01:47:45+02:00",
+  "passage": "18:107-110",
+  "ref": "18:107-109",
+  "reciter": "ahmad-alnufais",
+  "duration": 38.43,
+  "clips": [
+   "nasa:exp65:2437",
+   "nasa:exp65:1293",
+   "nasa:exp65:940",
+   "nasa:exp65:521",
+   "nasa:exp65:1923"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "kahf",
+  "visual": "nasa",
+  "hook": "It's Friday. Have you read Surah Al-Kahf today?",
+  "review": {
+   "score": 7,
+   "why": "The Friday reminder hook combined with soothing recitation and beautiful aurora footage appeals strongly to the target audience."
+  },
+  "footage_theme": "aurora",
+  "url": "https://ahmad1876.github.io/quraani/v/2027-01-01_C_18-107-110_ahmad-alnufais.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b359f550ddb17bb3e25cc5e",
+    "due": "2027-01-01T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b359f556fcef7f14c41088d",
+    "due": "2027-01-01T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "E",
+  "made": "2026-12-31T01:47:45+02:00",
+  "passage": "94:5-6",
+  "ref": "94:5-6",
+  "reciter": "abdulbasit-murattal",
+  "duration": 32.27,
+  "clips": [
+   "pattern:hankin:emerald:190637",
+   "pattern:hankin:emerald:310609",
+   "pattern:hankin:emerald:471276"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "reciters",
+  "visual": "pattern",
+  "hook": "Same ayah. 4 voices. Which one is yours?",
+  "voices": [
+   "abdulbasit-murattal",
+   "fares-abbad",
+   "abdulrahman-alsudais",
+   "mishary-alafasy"
+  ],
+  "voice_names": [
+   "Abdul Basit Abdul Samad",
+   "Fares Abbad",
+   "Abdul Rahman Al-Sudais",
+   "Mishary Rashid Alafasy"
+  ],
+  "review": {
+   "score": 7,
+   "why": "Comparing four renowned reciters with an interactive hook encourages viewers to listen through and comment on their favorite."
+  },
+  "footage_theme": "hankin-emerald",
+  "url": "https://ahmad1876.github.io/quraani/v/2027-01-01_E_94-5-6_abdulbasit-murattal.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b359f565871fb99d5953dec",
+    "due": "2027-01-01T04:00:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "L",
+  "made": "2026-12-31T01:47:45+02:00",
+  "passage": "long:88:1-26",
+  "ref": "88:1-26",
+  "reciter": "mishary-alafasy",
+  "duration": 121.83,
+  "clips": [
+   "pexels:32043628",
+   "pexels:37617124",
+   "pexels:35575505",
+   "pexels:39111270",
+   "pexels:10053405",
+   "pexels:38786834",
+   "pexels:19680297",
+   "pexels:28172611",
+   "pexels:8745485",
+   "pexels:34677791"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "The full Surah Al-Ghashiyah.",
+  "review": {
+   "score": 6,
+   "why": "Peaceful nature scenery paired with soothing Quran recitation provides an engaging experience for listeners interested in Islamic content."
+  },
+  "footage_theme": "lake",
+  "url": "https://ahmad1876.github.io/quraani/v/2027-01-01_L_88-1-26_mishary-alafasy.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b359f585871fb99d5953df0",
+    "due": "2027-01-01T18:45:00.000Z"
+   }
+  }
  }
 ]

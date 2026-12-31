@@ -1,4 +1,4 @@
-# Quraani stats (updated 2026-12-30 09:58 SA time)
+# Quraani stats (updated 2026-12-31 01:47 SA time)
 
 Score = views (and a little likes) compared with a typical post of the same age on the same platform. 0 is typical, +0.7 is about twice the views, -0.7 about half. Posts count once they are 2 days old.
 
@@ -6,18 +6,17 @@ Score = views (and a little likes) compared with a typical post of the same age 
 
 | Platform | Posts with stats | Counted | Median views | Total views | Total likes |
 |---|---|---|---|---|---|
-| YouTube | 92 | 91 | 470 | 52287 | 4102 |
+| YouTube | 90 | 90 | 434 | 50266 | 3989 |
 | Instagram | 74 | 74 | (likes only) | - | 7686 |
 
 ## YouTube checks
 
-Channel on 2026-12-30: 777 subscribers (+41 in 7 days), 116411 views in all, 156 videos.
+Channel on 2026-12-30: 777 subscribers (+41 in 7 days), 116575 views in all, 156 videos.
 
 Shorts that got past YouTube's first test (more than 1500 views), by the week they were posted:
 
 | Week from | Shorts | Median views | Best | Past the first test |
 |---|---|---|---|---|
-| 2026-11-02 | 13 | 510 | 1488 | 0 (0%) |
 | 2026-11-09 | 14 | 928 | 1298 | 0 (0%) |
 | 2026-11-16 | 11 | 1010 | 1170 | 0 (0%) |
 | 2026-11-23 | 10 | 356 | 1040 | 0 (0%) |
@@ -25,6 +24,7 @@ Shorts that got past YouTube's first test (more than 1500 views), by the week th
 | 2026-12-07 | 12 | 35 | 134 | 0 (0%) |
 | 2026-12-14 | 6 | 67 | 287 | 0 (0%) |
 | 2026-12-21 | 7 | 1021 | 1321 | 0 (0%) |
+| 2026-12-28 | 1 | 2205 | 2205 | 1 (100%) |
 
 Posts of the last 21 days that did not go out, or that YouTube limits:
 
@@ -42,148 +42,148 @@ Posts of the last 21 days that did not go out, or that YouTube limits:
 
 | | Videos | Score | Weight now |
 |---|---|---|---|
-| hadith | 1 | +3.17 | 1.80 |
-| standard | 113 | +0.05 | 1.04 |
-| story | 2 | -1.55 | 0.61 |
-| reciters | 3 | -1.28 | 0.60 |
-| parable | 2 | -2.04 | 0.60 |
-| quiz | 3 | -2.66 | 0.60 |
+| hadith | 1 | +2.55 | 1.67 |
+| standard | 112 | +0.04 | 1.03 |
+| story | 2 | -1.61 | 0.60 |
+| reciters | 3 | -1.39 | 0.60 |
+| parable | 2 | -2.16 | 0.60 |
+| quiz | 3 | -2.71 | 0.60 |
 
 ## Background sources
 
 | | Videos | Score | Weight now |
 |---|---|---|---|
-| stock | 106 | +0.06 | 1.05 |
-| nasa | 5 | -0.49 | 0.78 |
-| pattern | 6 | -0.57 | 0.74 |
-| ai | 7 | -1.62 | 0.60 |
+| stock | 105 | +0.08 | 1.06 |
+| nasa | 5 | -0.70 | 0.71 |
+| pattern | 6 | -0.80 | 0.65 |
+| ai | 7 | -1.73 | 0.60 |
 
 ## Live and Arabic-only tests (since they started)
 
 | | Videos | Score | Weight now |
 |---|---|---|---|
-| Arabic only (no English) | 3 | +0.14 | 1.06 |
-| recorded live in the mosque | 19 | -0.43 | 0.74 |
-| standard video | 47 | -0.42 | 0.73 |
+| Arabic only (no English) | 3 | +0.16 | 1.06 |
+| recorded live in the mosque | 20 | -0.37 | 0.77 |
+| standard video | 47 | -0.49 | 0.69 |
 
 ## Opening line test (since it started)
 
 | | Videos | Score | Weight now |
 |---|---|---|---|
-| Arabic line (Arabic-only videos) | 3 | +0.14 | 1.06 |
-| the verse's own words | 51 | -0.09 | 0.94 |
-| a line that speaks to the viewer | 70 | -0.10 | 0.93 |
+| Arabic line (Arabic-only videos) | 3 | +0.16 | 1.06 |
+| the verse's own words | 52 | -0.07 | 0.95 |
+| a line that speaks to the viewer | 68 | -0.13 | 0.90 |
 
 ## Passage themes
 
 | | Videos | Score | Weight now |
 |---|---|---|---|
-| mulk | 4 | +0.98 | 1.56 |
-| protection | 3 | +0.75 | 1.35 |
-| jannah | 12 | +0.42 | 1.31 |
-| purpose | 2 | +0.81 | 1.30 |
-| ikhlas | 1 | +1.14 | 1.26 |
+| rahman | 2 | +1.40 | 1.57 |
+| mulk | 4 | +0.92 | 1.52 |
+| protection | 3 | +0.77 | 1.36 |
+| purpose | 2 | +0.85 | 1.31 |
+| ikhlas | 1 | +1.19 | 1.27 |
+| jannah | 12 | +0.34 | 1.24 |
 | reflection | 1 | +0.86 | 1.19 |
-| fatiha | 9 | +0.28 | 1.18 |
 | maryam | 1 | +0.82 | 1.18 |
 | parents | 1 | +0.77 | 1.17 |
-| akhirah | 10 | +0.16 | 1.10 |
-| dhikr | 2 | +0.29 | 1.10 |
-| names | 1 | +0.36 | 1.07 |
-| peace | 3 | +0.13 | 1.05 |
-| hope | 9 | +0.06 | 1.03 |
-| tawakkul | 6 | +0.00 | 1.00 |
-| marriage | 2 | -0.14 | 0.96 |
-| tawheed | 4 | -0.16 | 0.93 |
+| fatiha | 9 | +0.20 | 1.13 |
+| dhikr | 2 | +0.34 | 1.12 |
+| akhirah | 10 | +0.17 | 1.11 |
+| names | 1 | +0.41 | 1.08 |
+| hope | 9 | +0.02 | 1.01 |
+| marriage | 2 | -0.10 | 0.97 |
 | sabr | 4 | -0.19 | 0.92 |
-| rahman | 1 | -0.52 | 0.90 |
+| tawheed | 4 | -0.19 | 0.92 |
+| tawakkul | 5 | -0.22 | 0.90 |
+| peace | 2 | -0.38 | 0.89 |
 | taha | 1 | -0.66 | 0.88 |
 | nasr | 1 | -0.75 | 0.86 |
-| trust | 2 | -0.57 | 0.83 |
-| dunya | 1 | -0.96 | 0.82 |
+| trust | 2 | -0.53 | 0.84 |
+| dunya | 1 | -0.93 | 0.83 |
 | guidance | 1 | -0.99 | 0.82 |
-| dua | 17 | -0.30 | 0.82 |
 | salah | 1 | -1.03 | 0.81 |
-| yasin | 4 | -0.75 | 0.71 |
-| kahf | 4 | -0.83 | 0.69 |
-| shukr | 2 | -1.28 | 0.66 |
-| reminder | 9 | -0.74 | 0.64 |
+| dua | 17 | -0.31 | 0.81 |
+| yasin | 4 | -0.77 | 0.70 |
+| kahf | 4 | -0.84 | 0.68 |
+| shukr | 2 | -1.22 | 0.68 |
+| reminder | 9 | -0.73 | 0.64 |
 
 ## Reciters
 
 | | Videos | Score | Weight now |
 |---|---|---|---|
-| abdulbasit-murattal | 9 | +0.56 | 1.40 |
-| saad-alghamdi | 6 | +0.56 | 1.35 |
-| ahmad-alnufais | 2 | +0.92 | 1.34 |
-| abu-bakr-alshatri | 1 | +0.98 | 1.22 |
+| abdulbasit-murattal | 9 | +0.53 | 1.37 |
+| abdullah-aljuhany | 12 | +0.37 | 1.27 |
+| saad-alghamdi | 6 | +0.44 | 1.26 |
+| abu-bakr-alshatri | 1 | +1.01 | 1.22 |
+| ahmad-alnufais | 1 | +0.91 | 1.20 |
 | hani-alrifai | 1 | +0.82 | 1.18 |
-| mishary-alafasy | 9 | +0.24 | 1.15 |
-| abdullah-aljuhany | 11 | +0.18 | 1.12 |
-| salah-albudair | 3 | +0.22 | 1.09 |
-| raad-alkurdi | 3 | +0.21 | 1.09 |
-| abdulrahman-alossi | 1 | +0.37 | 1.08 |
-| abdulrahman-alsudais | 7 | +0.13 | 1.08 |
-| maher-almuaiqly | 11 | +0.10 | 1.07 |
-| nasser-alqatami | 5 | +0.05 | 1.02 |
-| abdulbasit-mujawwad | 7 | +0.01 | 1.01 |
+| mishary-alafasy | 9 | +0.26 | 1.17 |
+| raad-alkurdi | 3 | +0.27 | 1.11 |
+| maher-almuaiqly | 11 | +0.14 | 1.09 |
+| abdulrahman-alossi | 1 | +0.42 | 1.09 |
+| nasser-alqatami | 5 | +0.08 | 1.04 |
+| abdulrahman-alsudais | 7 | +0.06 | 1.03 |
+| salah-albudair | 3 | +0.02 | 1.01 |
+| abdulbasit-mujawwad | 7 | -0.01 | 0.99 |
 | minshawi | 5 | -0.08 | 0.96 |
 | yasser-aldosari | 10 | -0.15 | 0.91 |
-| saud-alshuraim | 5 | -0.28 | 0.87 |
-| wadee-alyamani | 1 | -0.96 | 0.82 |
-| mansour-alsalimi | 3 | -0.57 | 0.80 |
-| idris-abkar | 8 | -0.51 | 0.74 |
-| fares-abbad | 4 | -0.77 | 0.70 |
-| haitham-aldukhain | 2 | -1.16 | 0.69 |
-| mahmoud-alhusary | 3 | -1.05 | 0.66 |
-| khalid-aljalil | 5 | -1.49 | 0.60 |
-| ahmed-alajmi | 2 | -2.34 | 0.60 |
+| saud-alshuraim | 5 | -0.31 | 0.86 |
+| wadee-alyamani | 1 | -0.93 | 0.83 |
+| mansour-alsalimi | 3 | -0.58 | 0.79 |
+| idris-abkar | 8 | -0.60 | 0.71 |
+| haitham-aldukhain | 2 | -1.19 | 0.68 |
+| mahmoud-alhusary | 3 | -1.04 | 0.66 |
+| fares-abbad | 3 | -1.32 | 0.60 |
+| khalid-aljalil | 5 | -1.50 | 0.60 |
+| ahmed-alajmi | 2 | -2.41 | 0.60 |
 
 ## Footage moods
 
 | | Videos | Score | Weight now |
 |---|---|---|---|
-| aurora | 2 | +2.63 | 1.80 |
-| night | 2 | +1.61 | 1.67 |
-| jannah | 1 | +2.48 | 1.64 |
-| autumn | 3 | +1.07 | 1.53 |
-| lake | 13 | +0.47 | 1.35 |
-| sunset | 8 | +0.39 | 1.25 |
-| fog | 6 | +0.39 | 1.23 |
-| canyon | 3 | +0.39 | 1.17 |
-| cloudsea | 8 | +0.24 | 1.15 |
-| sunrise | 3 | +0.35 | 1.15 |
-| forest | 6 | +0.22 | 1.12 |
-| tropic | 1 | +0.43 | 1.09 |
-| golden | 5 | +0.10 | 1.05 |
-| hills | 2 | +0.15 | 1.05 |
-| hankin-midnight | 3 | +0.05 | 1.02 |
-| ocean | 5 | +0.01 | 1.00 |
-| coast | 5 | -0.04 | 0.98 |
-| snow | 7 | -0.14 | 0.93 |
-| desert | 5 | -0.24 | 0.89 |
-| blossom | 3 | -0.33 | 0.88 |
-| hankin-dusk | 1 | -0.69 | 0.87 |
-| glacier | 4 | -0.60 | 0.76 |
+| aurora | 2 | +2.26 | 1.80 |
+| night | 2 | +1.43 | 1.58 |
+| jannah | 1 | +2.19 | 1.55 |
+| autumn | 3 | +1.09 | 1.55 |
+| coast | 6 | +0.52 | 1.32 |
+| lake | 12 | +0.42 | 1.31 |
+| sunset | 8 | +0.38 | 1.24 |
+| fog | 6 | +0.40 | 1.24 |
+| sunrise | 3 | +0.41 | 1.18 |
+| cloudsea | 8 | +0.28 | 1.18 |
+| canyon | 3 | +0.33 | 1.14 |
+| tropic | 1 | +0.46 | 1.09 |
+| forest | 6 | +0.12 | 1.07 |
+| golden | 5 | +0.12 | 1.06 |
+| hills | 2 | +0.17 | 1.06 |
+| ocean | 5 | +0.03 | 1.01 |
+| snow | 7 | -0.12 | 0.94 |
+| desert | 5 | -0.20 | 0.90 |
+| hankin-midnight | 3 | -0.26 | 0.90 |
+| hankin-dusk | 1 | -0.84 | 0.84 |
+| glacier | 4 | -0.59 | 0.76 |
 | storm | 5 | -0.57 | 0.75 |
-| akhirah | 1 | -1.60 | 0.73 |
+| blossom | 2 | -0.94 | 0.74 |
 | water | 9 | -0.53 | 0.73 |
-| hankin-teal | 2 | -1.46 | 0.63 |
-| fatiha | 1 | -2.48 | 0.61 |
-| earth-from-space | 1 | -2.64 | 0.60 |
-| reminder | 1 | -2.78 | 0.60 |
-| kahf | 1 | -2.90 | 0.60 |
-| mountains | 3 | -1.52 | 0.60 |
-| reflection | 2 | -2.04 | 0.60 |
-| night-from-space | 2 | -2.55 | 0.60 |
+| akhirah | 1 | -1.70 | 0.71 |
+| fatiha | 1 | -2.54 | 0.60 |
+| hankin-teal | 2 | -1.59 | 0.60 |
+| earth-from-space | 1 | -2.72 | 0.60 |
+| reminder | 1 | -2.83 | 0.60 |
+| kahf | 1 | -2.95 | 0.60 |
+| mountains | 3 | -1.53 | 0.60 |
+| reflection | 2 | -2.16 | 0.60 |
+| night-from-space | 2 | -2.65 | 0.60 |
 
 ## Gemini review score against real results
 
 | Gemini score | Posts | Score |
 |---|---|---|
-| 1-5 | 6 | -0.62 |
-| 6-7 | 24 | -1.24 |
-| 8-10 | 3 | +1.46 |
+| 1-5 | 6 | -0.86 |
+| 6-7 | 25 | -1.19 |
+| 8-10 | 3 | +1.11 |
 
 ## Posting times (SA time)
 
@@ -192,18 +192,18 @@ Posts of the last 21 days that did not go out, or that YouTube limits:
 | Instagram | 08:15 | 25 | -0.14 |
 | Instagram | 13:15 | 24 | -0.17 |
 | Instagram | 19:45 | 25 | +0.38 |
-| YouTube | 16:15 | 38 | -0.13 |
+| YouTube | 16:15 | 37 | -0.12 |
 | YouTube | 19:45 | 53 | +0.09 |
 
 ## Best and weakest posts
 
 | Platform | Date | Passage | Reciter | Mood | Views | Score |
 |---|---|---|---|---|---|---|
-| YouTube | 2026-12-27 | 54:1-5 | saad-alghamdi | hankin-midnight | 992 | +3.17 |
-| YouTube | 2026-12-25 | 1:1-7 | abdulrahman-alsudais | lake | 1056 | +2.72 |
-| YouTube | 2026-12-22 | 67:1-5 | salah-albudair | aurora | 1321 | +2.63 |
-| YouTube | 2026-12-24 | 36:55-58 | abdullah-aljuhany | aurora | 1021 | +2.63 |
-| YouTube | 2026-12-21 | 3:133-136 | abdulbasit-mujawwad | jannah | 1045 | +2.48 |
+| YouTube | 2026-12-28 | 55:1-13 | abdullah-aljuhany | coast | 2205 | +3.27 |
+| YouTube | 2026-12-27 | 54:1-5 | saad-alghamdi | hankin-midnight | 995 | +2.55 |
+| Instagram | 2026-11-06 | long:2:255-257 | nasser-alqatami | forest | 345 | +2.34 |
+| YouTube | 2026-12-22 | 67:1-5 | salah-albudair | aurora | 1321 | +2.30 |
+| YouTube | 2026-12-25 | 1:1-7 | abdulrahman-alsudais | lake | 1056 | +2.26 |
+| YouTube | 2026-11-05 | 2:286 | saud-alshuraim | desert | 9 | -3.45 |
 | Instagram | 2026-11-04 | 50:16-22 | fares-abbad | glacier | 1 | -3.52 |
 | Instagram | 2026-11-09 | 19:2-6 | abdullah-aljuhany | snow | 1 | -3.52 |
-| YouTube | 2026-11-05 | 2:286 | saud-alshuraim | desert | 9 | -3.58 |
