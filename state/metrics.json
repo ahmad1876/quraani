@@ -1,40 +1,4 @@
 {
- "6ae59375a1145743498eee61": {
-  "platform": "instagram",
-  "due": "2026-11-01T06:15:00+00:00",
-  "date": "2026-11-01",
-  "slot": "C",
-  "passage": "20:25-28",
-  "theme": "dua",
-  "reciter": "abdulbasit-mujawwad",
-  "mood": "blossom",
-  "duration": 34.4,
-  "link": "https://www.instagram.com/reel/DfMEOsXjAEX/",
-  "video": null,
-  "hook_style": "verse",
-  "follow_along": true,
-  "remake_of": null,
-  "fetched": "2026-11-15T07:50:19+00:00",
-  "m": {}
- },
- "6ae59375406ab8a018a39b1d": {
-  "platform": "tiktok",
-  "due": "2026-11-01T04:00:00+00:00",
-  "date": "2026-11-01",
-  "slot": "E",
-  "passage": "19:16-21",
-  "theme": "maryam",
-  "reciter": "abdulrahman-alsudais",
-  "mood": "water",
-  "duration": 43.38,
-  "link": "https://www.tiktok.com/@calmquraan.daily/video/7703047955829247240?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-  "video": null,
-  "hook_style": "you",
-  "follow_along": true,
-  "remake_of": null,
-  "fetched": "2026-11-15T07:50:19+00:00",
-  "m": {}
- },
  "6ae59372ceb491e585e10f81": {
   "platform": "instagram",
   "due": "2026-11-01T17:45:00+00:00",
@@ -8210,7 +8174,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 6,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b2234a37015302f3323c98a": {
@@ -8232,7 +8196,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b22349e3926306790497c83": {
@@ -8330,7 +8294,7 @@
   "format": "standard",
   "visual": "pattern",
   "review_score": 4,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b23936c9e2b71323a23b356": {
@@ -8352,7 +8316,7 @@
   "format": "kahf",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b23936df2e4ce8c6e6bbf0b": {
@@ -8374,7 +8338,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b2393697f34d5a51fe42b82": {
@@ -8493,7 +8457,7 @@
   "format": "standard",
   "visual": "nasa",
   "review_score": 7,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b24d876b91efb23171c30c0": {
@@ -8515,7 +8479,7 @@
   "format": "hadith",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b24d87487fe2d6a44727456": {
@@ -8603,7 +8567,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b24d8734242b7afb63288bb": {
@@ -8635,7 +8599,7 @@
   "format": "reciters",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b2623c0d0c4ec9f2a3fc6e8": {
@@ -8657,7 +8621,7 @@
   "format": "standard",
   "visual": "pattern",
   "review_score": 4,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b2623c1b69b913abba7fd48": {
@@ -8679,7 +8643,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b2623bf26775268ff2fce0e": {
@@ -8745,7 +8709,7 @@
   "format": "standard",
   "visual": "pattern",
   "review_score": 5,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b2623be26775268ff2fce0a": {
@@ -8768,7 +8732,7 @@
   "format": "standard",
   "visual": "pattern",
   "review_score": 5,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {
    "views": 36,
    "likes": 0,
@@ -8776,7 +8740,7 @@
   },
   "yt": {
    "public": true,
-   "checked": "2026-12-30T07:58:48+00:00"
+   "checked": "2026-12-31T07:56:57+00:00"
   }
  },
  "6b2623be26775268ff2fce0c": {
@@ -8798,7 +8762,7 @@
   "format": "standard",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b2775b5cdca2b4c2a65400e": {
@@ -8820,7 +8784,7 @@
   "format": "hadith",
   "visual": "pattern",
   "review_score": 4,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b2775b6425e7504c48683f1": {
@@ -8842,7 +8806,7 @@
   "format": "reciters",
   "visual": "pattern",
   "review_score": 5,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b2775b1425e7504c486811a": {
@@ -8983,7 +8947,7 @@
   "format": "hadith",
   "visual": "ai",
   "review_score": 6,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b28db1369ca630ae281f658": {
@@ -9005,7 +8969,7 @@
   "format": "hadith",
   "visual": "pattern",
   "review_score": 6,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b28db0e0a2e7b2b42cb43a3": {
@@ -9146,7 +9110,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 7,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b2a2a4d63db521ce1316adb": {
@@ -9168,7 +9132,7 @@
   "format": "parable",
   "visual": "ai",
   "review_score": 8,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b2a2a4a63db521ce1316ad7": {
@@ -9309,7 +9273,7 @@
   "format": "standard",
   "visual": "nasa",
   "review_score": 7,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b2b7bb2b381c8984ad38b1f": {
@@ -9331,7 +9295,7 @@
   "format": "quiz",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b2b7bab57461fe6141f7e8d": {
@@ -9472,7 +9436,7 @@
   "format": "kahf",
   "visual": "ai",
   "review_score": 8,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b2cd07ff4651c6202e24537": {
@@ -9494,7 +9458,7 @@
   "format": "standard",
   "visual": "nasa",
   "review_score": 6,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b2cd07ba67e7d5caa7bc78c": {
@@ -9635,7 +9599,7 @@
   "format": "hadith",
   "visual": "stock",
   "review_score": 8,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b2e21eb1444d0e1aa3446c1": {
@@ -9648,7 +9612,7 @@
   "reciter": "raad-alkurdi",
   "mood": "hankin-emerald",
   "duration": 31.63,
-  "link": "https://tiktok.com/@calmquraan.daily/video/7723457703107939585",
+  "link": "https://www.tiktok.com/@calmquraan.daily/video/7723457703107939585?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
   "video": null,
   "hook_style": "you",
   "follow_along": false,
@@ -9657,7 +9621,7 @@
   "format": "story",
   "visual": "pattern",
   "review_score": 6,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b2e21e76a8dfd2bf7aed5a4": {
@@ -9767,7 +9731,7 @@
   "reciter": "mishary-alafasy",
   "mood": "coast",
   "duration": 36.9,
-  "link": "https://tiktok.com/@calmquraan.daily/video/7723685704340868372",
+  "link": "https://www.tiktok.com/@calmquraan.daily/video/7723685704340868372?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
   "video": null,
   "hook_style": "you",
   "follow_along": true,
@@ -9776,7 +9740,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b2f70391190b2fe84ed6ccb": {
@@ -9789,7 +9753,7 @@
   "reciter": "mishary-alafasy",
   "mood": "hankin-midnight",
   "duration": 28.53,
-  "link": "https://tiktok.com/@calmquraan.daily/video/7723828788013894933",
+  "link": "https://www.tiktok.com/@calmquraan.daily/video/7723828788013894933?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
   "video": null,
   "hook_style": "you",
   "follow_along": true,
@@ -9798,7 +9762,7 @@
   "format": "standard",
   "visual": "pattern",
   "review_score": 7,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b30040d3b7750b7ea19f6c1": {
@@ -9820,7 +9784,7 @@
   "format": "story",
   "visual": "nasa",
   "review_score": 8,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b2f703673b72b98a403ad34": {
@@ -9930,7 +9894,7 @@
   "reciter": "fares-abbad",
   "mood": "fog",
   "duration": 28.18,
-  "link": "https://tiktok.com/@calmquraan.daily/video/7724056748255989010",
+  "link": "https://www.tiktok.com/@calmquraan.daily/video/7724056748255989010?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
   "video": null,
   "hook_style": "verse",
   "follow_along": false,
@@ -9939,7 +9903,7 @@
   "format": "hadith",
   "visual": "stock",
   "review_score": 6,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b30be687c55a0d325840980": {
@@ -9961,7 +9925,7 @@
   "format": "reciters",
   "visual": "nasa",
   "review_score": 8,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b30be6937f76de5f0d0fbee": {
@@ -9974,7 +9938,7 @@
   "reciter": "yasser-aldosari",
   "mood": "autumn",
   "duration": 32.54,
-  "link": "https://tiktok.com/@calmquraan.daily/video/7724199990444313877",
+  "link": "https://www.tiktok.com/@calmquraan.daily/video/7724199990444313877?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
   "video": null,
   "hook_style": "verse",
   "follow_along": true,
@@ -9983,7 +9947,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b30be65b240e18b874d3dd8": {
@@ -10124,7 +10088,7 @@
   "format": "standard",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b322023292e10551fc5d8d9": {
@@ -10137,7 +10101,7 @@
   "reciter": "abdulrahman-alsudais",
   "mood": "aurora",
   "duration": 30.28,
-  "link": "https://tiktok.com/@calmquraan.daily/video/7724571201313525044",
+  "link": "https://www.tiktok.com/@calmquraan.daily/video/7724571201313525044?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
   "video": null,
   "hook_style": "you",
   "follow_along": true,
@@ -10146,7 +10110,7 @@
   "format": "standard",
   "visual": "nasa",
   "review_score": 6,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b32201c292e10551fc5d3ec": {
@@ -10266,7 +10230,7 @@
   "format": "hadith",
   "visual": "nasa",
   "review_score": 7,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b32f2c4f01cea63a0ba4d1c": {
@@ -10279,7 +10243,7 @@
   "reciter": "abu-bakr-alshatri",
   "mood": "lake",
   "duration": 35.77,
-  "link": "https://tiktok.com/@calmquraan.daily/video/7724942259514281222",
+  "link": "https://www.tiktok.com/@calmquraan.daily/video/7724942259514281222?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
   "video": null,
   "hook_style": "verse",
   "follow_along": true,
@@ -10288,7 +10252,7 @@
   "format": "hadith",
   "visual": "stock",
   "review_score": 7,
-  "fetched": "2026-12-30T07:58:47+00:00",
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  },
  "6b32f2beb998d6803b097c66": {
@@ -10387,6 +10351,50 @@
   "visual": "nasa",
   "review_score": 7,
   "fetched": "2026-12-30T23:47:46+00:00",
+  "m": {}
+ },
+ "6b34bd55f825697b22a9c271": {
+  "platform": "instagram",
+  "due": "2026-12-31T06:15:00+00:00",
+  "date": "2026-12-31",
+  "slot": "C",
+  "passage": "3:144-145",
+  "theme": "",
+  "reciter": "ahmad-alnufais",
+  "mood": "reminder",
+  "duration": 40.58,
+  "link": "https://www.instagram.com/reel/Dhmj3rcIFeU/",
+  "video": null,
+  "hook_style": "verse",
+  "follow_along": false,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "hadith",
+  "visual": "ai",
+  "review_score": 8,
+  "fetched": "2026-12-31T07:56:56+00:00",
+  "m": {}
+ },
+ "6b34bd5657756705bfab3700": {
+  "platform": "tiktok",
+  "due": "2026-12-31T04:00:00+00:00",
+  "date": "2026-12-31",
+  "slot": "E",
+  "passage": "94:1-8",
+  "theme": "hope",
+  "reciter": "salah-albudair",
+  "mood": "hope",
+  "duration": 27.47,
+  "link": "https://tiktok.com/@calmquraan.daily/video/7725313304528178484",
+  "video": null,
+  "hook_style": "verse",
+  "follow_along": false,
+  "remake_of": null,
+  "variant": "standard",
+  "format": "quiz",
+  "visual": "ai",
+  "review_score": 7,
+  "fetched": "2026-12-31T07:56:56+00:00",
   "m": {}
  }
 }
