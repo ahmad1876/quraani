@@ -11253,5 +11253,150 @@
     "due": "2027-01-01T18:45:00.000Z"
    }
   }
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "A",
+  "made": "2027-01-01T10:14:38+02:00",
+  "passage": "67:1-5",
+  "ref": "67:1-3",
+  "reciter": "saad-alghamdi",
+  "duration": 36.84,
+  "clips": [
+   "pattern:hankin:midnight:544989",
+   "pattern:hankin:midnight:448230",
+   "pattern:hankin:midnight:926200"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "pattern",
+  "hook": "Why did Allah create life and death?",
+  "review": {
+   "score": 7,
+   "why": "It features beautiful Quran recitation with clear Arabic text and English translation, appealing to spiritual viewers."
+  },
+  "footage_theme": "hankin-midnight",
+  "url": "https://ahmad1876.github.io/quraani/v/2027-01-02_A_67-1-5_saad-alghamdi.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b37641d4ded4d9c91d717a6",
+    "due": "2027-01-02T17:45:00.000Z"
+   }
+  },
+  "remake_of": "2026-12-22_A"
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "B",
+  "made": "2027-01-01T10:14:38+02:00",
+  "passage": "2:285-286",
+  "ref": "2:285",
+  "reciter": "maher-almuaiqly",
+  "duration": 34.73,
+  "clips": [
+   "pattern:hankin:midnight:2626",
+   "pattern:hankin:midnight:437764",
+   "pattern:hankin:midnight:108756"
+  ],
+  "hook_style": "you",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "pattern",
+  "hook": "Say it with the believers: we hear and we obey.",
+  "review": {
+   "score": 6,
+   "why": "Peaceful Quran recitation with clear Arabic text and English translation, appealing to Islamic audiences, but lacks dynamic visual elements."
+  },
+  "footage_theme": "hankin-midnight",
+  "url": "https://ahmad1876.github.io/quraani/v/2027-01-02_B_2-285-286_maher-almuaiqly.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b37641e392b2fb2d396abda",
+    "due": "2027-01-02T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b37641f57624d7ef7a1ff69",
+    "due": "2027-01-02T11:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "C",
+  "made": "2027-01-01T10:14:38+02:00",
+  "passage": "30:21",
+  "ref": "30:21",
+  "reciter": "ahmad-alnufais",
+  "duration": 31.9,
+  "clips": [
+   "ai:7e15aec8cc8ffe07",
+   "ai:6dd8d20c196afa35",
+   "ai:c283e10a479f4d78",
+   "ai:e71469237b463c4f",
+   "ai:5b6c09ca8fcd65da"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "story",
+  "visual": "ai",
+  "hook": "He placed between you love and mercy.",
+  "ai_visuals": true,
+  "story": "s-tea",
+  "review": {
+   "score": 6,
+   "why": "It features beautiful nature backdrops and serene Quran recitation with English translation, appealing to those seeking spiritual reflections."
+  },
+  "footage_theme": "marriage",
+  "url": "https://ahmad1876.github.io/quraani/v/2027-01-02_C_30-21_ahmad-alnufais.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b37641f85d68a419c18497c",
+    "due": "2027-01-02T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b3764204ded4d9c91d717d0",
+    "due": "2027-01-02T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "E",
+  "made": "2027-01-01T10:14:38+02:00",
+  "passage": "1:1-7",
+  "ref": "1:1-6",
+  "reciter": "mansour-alsalimi",
+  "duration": 34.37,
+  "clips": [
+   "pexels:39820716",
+   "pexels:35867202",
+   "pexels:33771154",
+   "pexels:34382652",
+   "pexels:28172611",
+   "pexels:34688655",
+   "pexels:36600222"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "The prayer we repeat in every rak'ah.",
+  "review": {
+   "score": 7,
+   "why": "A compelling hook paired with serene landscape visuals and a soothing Quran recitation creates a calming, high-retention experience for viewers."
+  },
+  "footage_theme": "lake",
+  "url": "https://ahmad1876.github.io/quraani/v/2027-01-02_E_1-1-7_mansour-alsalimi.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b3764217dc5efb2731dfc59",
+    "due": "2027-01-02T04:00:00.000Z"
+   }
+  }
  }
 ]
