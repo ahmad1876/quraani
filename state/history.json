@@ -11398,5 +11398,163 @@
     "due": "2027-01-02T04:00:00.000Z"
    }
   }
+ },
+ {
+  "date": "2027-01-03",
+  "slot": "A",
+  "made": "2027-01-02T09:43:09+02:00",
+  "passage": "3:190-194",
+  "ref": "3:190-192",
+  "reciter": "abdullah-aljuhany",
+  "duration": 40.33,
+  "clips": [
+   "pattern:hankin:teal:419280",
+   "pattern:hankin:teal:329782",
+   "pattern:hankin:teal:898943"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "live",
+  "format": "standard",
+  "visual": "pattern",
+  "hook": "In the creation of the heavens and the earth are signs.",
+  "review": {
+   "score": 7,
+   "why": "Peaceful Quran recitation with clear Arabic text and English translation. Good for Islamic content."
+  },
+  "footage_theme": "hankin-teal",
+  "url": "https://ahmad1876.github.io/quraani/v/2027-01-03_A_3-190-194_abdullah-aljuhany.mp4",
+  "posts": {
+   "instagram": {
+    "id": "6b38ae5c4ded4d9c91652342",
+    "due": "2027-01-03T17:45:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2027-01-03",
+  "slot": "B",
+  "made": "2027-01-02T09:43:09+02:00",
+  "passage": "12:101",
+  "ref": "12:101",
+  "reciter": "mishary-alafasy",
+  "duration": 29.24,
+  "clips": [
+   "pexels:29308777",
+   "pexels:35289378",
+   "pexels:11111245",
+   "pexels:16487657",
+   "pexels:29142356",
+   "pexels:34588136"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "standard",
+  "visual": "stock",
+  "hook": "Let me die a Muslim and join me with the righteous.",
+  "review": {
+   "score": 6,
+   "why": "Peaceful Quran recitation paired with crisp autumn scenery and clear subtitles creates a calming, reflective viewing experience."
+  },
+  "footage_theme": "autumn",
+  "url": "https://ahmad1876.github.io/quraani/v/2027-01-03_B_12-101_mishary-alafasy.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b38ae5c392b2fb2d32679be",
+    "due": "2027-01-03T18:45:00.000Z"
+   },
+   "instagram": {
+    "id": "6b38ae5d7dc5efb273ae8122",
+    "due": "2027-01-03T11:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2027-01-03",
+  "slot": "C",
+  "made": "2027-01-02T09:43:09+02:00",
+  "passage": "111:1-5",
+  "ref": "111:1-5",
+  "reciter": "ahmad-alnufais",
+  "duration": 31.23,
+  "clips": [
+   "nasa:exp65:1593",
+   "nasa:exp65:1923",
+   "nasa:exp65:521",
+   "nasa:exp65:1293"
+  ],
+  "hook_style": "verse",
+  "follow_along": false,
+  "variant": "standard",
+  "format": "hadith",
+  "visual": "nasa",
+  "hook": "The Prophet ﷺ climbed As-Safa and called the clans of Quraysh",
+  "hadith": "safa-warning",
+  "review": {
+   "score": 8,
+   "why": "Engaging Quran recitation video with clear subtitles and beautiful background visuals."
+  },
+  "footage_theme": "aurora",
+  "url": "https://ahmad1876.github.io/quraani/v/2027-01-03_C_111-1-5_ahmad-alnufais.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b38ae5d57624d7ef733d326",
+    "due": "2027-01-03T10:15:00.000Z"
+   },
+   "instagram": {
+    "id": "6b38ae5e6f411e80c7ed2627",
+    "due": "2027-01-03T06:15:00.000Z"
+   }
+  }
+ },
+ {
+  "date": "2027-01-03",
+  "slot": "E",
+  "made": "2027-01-02T09:43:09+02:00",
+  "passage": "67:1",
+  "ref": "67:1",
+  "reciter": "saad-alghamdi",
+  "duration": 39.34,
+  "clips": [
+   "pexels:26840109",
+   "pexels:18500172",
+   "pexels:29285421",
+   "pexels:36159020",
+   "pexels:31359190",
+   "mixkit:44373",
+   "pexels:6734777",
+   "pexels:30474698"
+  ],
+  "hook_style": "verse",
+  "follow_along": true,
+  "variant": "standard",
+  "format": "reciters",
+  "visual": "stock",
+  "hook": "Same ayah. 4 voices. Which one is yours?",
+  "voices": [
+   "saad-alghamdi",
+   "ahmad-alnufais",
+   "ahmed-alajmi",
+   "yasser-aldosari"
+  ],
+  "voice_names": [
+   "Saad Al-Ghamdi",
+   "Ahmad Al-Nufais",
+   "Ahmed Al-Ajmi",
+   "Yasser Al-Dosari"
+  ],
+  "review": {
+   "score": 7,
+   "why": "Engaging Quran recitation video with beautiful ocean background and clear Arabic and English text."
+  },
+  "footage_theme": "ocean",
+  "url": "https://ahmad1876.github.io/quraani/v/2027-01-03_E_67-1_saad-alghamdi.mp4",
+  "posts": {
+   "tiktok": {
+    "id": "6b38ae5e7dc5efb273ae812c",
+    "due": "2027-01-03T04:00:00.000Z"
+   }
+  }
  }
 ]
